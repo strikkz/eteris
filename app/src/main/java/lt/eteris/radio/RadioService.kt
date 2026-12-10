@@ -42,8 +42,6 @@ import kotlinx.coroutines.guava.future
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
-import java.net.HttpURLConnection
-import java.net.URL
 
 @OptIn(UnstableApi::class)
 class RadioService : MediaLibraryService() {
@@ -249,7 +247,7 @@ class RadioService : MediaLibraryService() {
          */
         override fun onMetadata(metadata: Metadata) {
             val st = StationRepository.byId(player.currentMediaItem?.mediaId) ?: return
-            if (st.id in websiteSources) return          // these stations' streams carry no song info
+            if (NowPlaying.sourceFor(st) != null) return     // these stations' songs come from their websites
             val raw = trackTitle(metadata) ?: return
             val song = cleanTitle(raw, st)
             if (song.isNotEmpty() && staleTitles[st.id] == song) {          // known stuck title: hide it at once
@@ -266,15 +264,6 @@ class RadioService : MediaLibraryService() {
     }
 
     // ---------- Song titles ----------
-
-    /**
-     * Stations whose stream has no song info, but whose website shows what is on air.
-     * Found by checking the stations' sites (Power Hit Radio sends an empty title in the stream).
-     */
-    private val websiteSources = mapOf(
-        "powerhit" to "https://powerhitradio.tv3.lt/Pwr/lastSong/",
-        "powergold" to "https://powerhitradio.tv3.lt/Pwr/lastSong/?gold=1",
-    )
 
     /** Last song from the stream and when it appeared (to notice a stuck title). */
     private var streamSong: String? = null
@@ -326,10 +315,10 @@ class RadioService : MediaLibraryService() {
         if (!player.playWhenReady && !force) return
         val st = StationRepository.byId(player.currentMediaItem?.mediaId) ?: return
 
-        val url = websiteSources[st.id]
-        if (url != null) {
+        val source = NowPlaying.sourceFor(st)
+        if (source != null) {
             scope.launch {
-                val song = withContext(Dispatchers.IO) { fetchWebsiteSong(url) } ?: return@launch
+                val song = withContext(Dispatchers.IO) { source() } ?: return@launch
                 if (player.currentMediaItem?.mediaId == st.id) setSong(st, cleanTitle(song, st))
             }
             return
@@ -342,30 +331,6 @@ class RadioService : MediaLibraryService() {
             streamSong = null
             setSong(st, "")
         }
-    }
-
-    private fun fetchWebsiteSong(url: String): String? = try {
-        val conn = URL(url).openConnection() as HttpURLConnection
-        conn.connectTimeout = 8000
-        conn.readTimeout = 8000
-        conn.setRequestProperty("User-Agent", StationRepository.USER_AGENT)
-        conn.setRequestProperty("X-Requested-With", "XMLHttpRequest")
-        try {
-            if (conn.responseCode != 200) null
-            else {
-                val o = JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
-                val artist = o.optString("artistName", "").trim()
-                val title = o.optString("songTitle", "").trim()
-                when {
-                    artist.isNotEmpty() && title.isNotEmpty() -> "$artist - $title"
-                    else -> o.optString("song", "").trim()
-                }
-            }
-        } finally {
-            conn.disconnect()
-        }
-    } catch (_: Exception) {
-        null
     }
 
     /** Shows the song as title (artist = station) in the app, notification and Android Auto. */

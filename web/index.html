@@ -785,7 +785,7 @@ async function start(){
       hls.loadSource(v.url); hls.attachMedia(audio);
     } else { audio.src = v.url; }
     await audio.play();
-    if(!v.hls) npStart(st, v);
+    npStart(st, v);
   }catch(e){
     if(e && e.name === "NotAllowedError"){ wantPlay = false; S.status = "paused"; render(); }
     else if(e && e.name === "AbortError"){ /* a newer start() took over */ }
@@ -808,7 +808,7 @@ function toggle(){
     wantPlay = true;
     // A live stream paused for a while is restarted, so it plays "now" and not from the old buffer.
     if(S.status === "error" || !audio.src || Date.now() - pausedAt > 15000 || hls){ variantIdx = S.status === "error" ? 0 : variantIdx; start(); }
-    else { audio.play().catch(() => start()); if(S.cur.vars[variantIdx] && !S.cur.vars[variantIdx].hls) npStart(S.cur, S.cur.vars[variantIdx]); }
+    else { audio.play().catch(() => start()); if(S.cur.vars[variantIdx]) npStart(S.cur, S.cur.vars[variantIdx]); }
   }
 }
 function step(d){
@@ -878,8 +878,45 @@ const NPM = {
   },
 };
 const npMethod = {};
+/* Stations whose stream has no song, but whose website says it (and allows other sites to ask). */
+async function rdsLrt(station){
+  const j = await (await tfetch("https://www.lrt.lt/api/json/rds?station=" + station)).json();
+  const tm = e => { const m = /(\d{4})\.(\d\d)\.(\d\d) (\d\d):(\d\d)/.exec(e.dt || ""); return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:00`).getTime() : 0; };
+  const l = (j.rds || []).slice().sort((a, b) => tm(b) - tm(a)); if(!l.length) return "";
+  // dt is Vilnius time: compare with the clock in Vilnius. An entry older than 15 minutes means talk is on air.
+  const now = new Date(new Date().toLocaleString("sv-SE", {timeZone: "Europe/Vilnius"}).replace(" ", "T")).getTime();
+  if(now - tm(l[0]) > 15 * 60000) return "";
+  let x = String(l[0].song || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
+  if(x.startsWith("-")) return x.replace(/^-\s*/, "");
+  const i = x.indexOf("-"); return i > 0 ? x.slice(0, i).trim() + " - " + x.slice(i + 1).trim() : x;
+}
+async function radio3(station){
+  const j = await (await tfetch("https://radio3.tv3.lt/metadata.php?station=" + station)).json();
+  if(j.status !== "success") return null; const ti = (j.title || "").trim();
+  if(!ti || /^tiesiogin/i.test(ti)) return ""; return j.artist ? `${j.artist} - ${ti}` : ti;
+}
+function emg(code){
+  return new Promise(res => {
+    let ws; const done = x => { try{ ws.close(); }catch{} res(x); }; const tm = setTimeout(() => done(null), 9000);
+    try{ ws = new WebSocket("wss://meta.hostingradio.ru/emg/ws?format=native"); }catch{ clearTimeout(tm); res(null); return; }
+    ws.onopen = () => ws.send(JSON.stringify({fetch: {current: [code]}}));
+    ws.onmessage = e => { clearTimeout(tm); let c = null; try{ c = JSON.parse(e.data)[code]?.current; }catch{} done(c ? (c.artist && c.title ? `${c.artist} - ${c.title}` : c.title || "") : null); };
+    ws.onerror = () => { clearTimeout(tm); done(null); };
+  });
+}
+function siteSource(st){
+  const m = {"3": () => radio3("extra_fm"), lrtopus: () => rdsLrt("opus"), lrtklasika: () => rdsLrt("klasika")}[st.id];
+  if(m) return m;
+  if(norm(st.name) === "europaplus" || st.vars.some(v => /europaplus/i.test(v.url))) return () => emg("europaplus");
+  return null;
+}
 function npStart(st, v){
-  const tok = NP.token; let methods = npMethod[st.id] ? [npMethod[st.id]] : ["icecast", "shoutcast", "icy"]; let misses = 0;
+  const tok = NP.token; const site = siteSource(st);
+  if(site){
+    const loop = async () => { if(tok !== NP.token) return; try{ const x = await site(); if(tok !== NP.token) return; if(x != null) setSong(x); }catch{} NP.timer = setTimeout(loop, 20000); };
+    loop(); return;
+  }
+  if(v.hls) return; let methods = npMethod[st.id] ? [npMethod[st.id]] : ["icecast", "shoutcast", "icy"]; let misses = 0;
   const loop = async () => {
     if(tok !== NP.token) return; let found = false;
     for(const m of methods){
