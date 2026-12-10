@@ -1,0 +1,26 @@
+JS /_nuxt/NeR8ErEw.js: ,"");r(this,"runtime",0);r(this,"startTime","");r(this,"title","Больше Музыки!");r(this,"type",3)}}class B{constructor(e){r(this,"current",new g);r(this,"next",[]);r(this,"previous",[]);e&&(this.current=e.current,this.next=e.next,e.previous&&(this.previous=e.previous.reverse()))}get currentTrack(){var e;return this.current.title?this.current:((e=this.previous)==null?void 0:e[0])||new g}}class P{}const T=y("history",()=>{const t=b(null);let e;const a=[];function f(){const o=w();e=new WebSocket(o.public.socketUrl),t.value=new P,e.onopen=()=>{a.forEach(n=>e.send(n)),a.length=0},e.onmessage=n=>{const c=JSON.parse(n.data);Object.keys(c).forEach(h=>{const m=h,p=c[m];!t.value||!p||(t.value[m]=new B(p))})},e.onclose=()=>{setTimeout(f,3e3)}}const l=[];function u(o){const n=JSON.stringify(o);(e==null?void 0:e.readyState)===WebSocket.OPEN?e.send(n):a.push(n)}function s(o,n="current"){let c=[];switch(n){case"current":c=o.filter(h=>!l.includes(h)),l.push(...c);break;case"full":c=o;break;default:c=[]}c.length&&u({fetch:{[n]:c},subscribe:{[n]:c}})}function i(o){const n=l.filter(c=>c!==o);u({unsubscribe:n}),l.length=0,l.push(o)}return{history:t,connect:f,send:u,fetchAndSubscribeHistory:s,unsubs
+
+JS /_nuxt/NeR8ErEw.js: e",0);r(this,"startTime","");r(this,"title","Больше Музыки!");r(this,"type",3)}}class B{constructor(e){r(this,"current",new g);r(this,"next",[]);r(this,"previous",[]);e&&(this.current=e.current,this.next=e.next,e.previous&&(this.previous=e.previous.reverse()))}get currentTrack(){var e;return this.current.title?this.current:((e=this.previous)==null?void 0:e[0])||new g}}class P{}const T=y("history",()=>{const t=b(null);let e;const a=[];function f(){const o=w();e=new WebSocket(o.public.socketUrl),t.value=new P,e.onopen=()=>{a.forEach(n=>e.send(n)),a.length=0},e.onmessage=n=>{const c=JSON.parse(n.data);Object.keys(c).forEach(h=>{const m=h,p=c[m];!t.value||!p||(t.value[m]=new B(p))})},e.onclose=()=>{setTimeout(f,3e3)}}const l=[];function u(o){const n=JSON.stringify(o);(e==null?void 0:e.readyState)===WebSocket.OPEN?e.send(n):a.push(n)}function s(o,n="current"){let c=[];switch(n){case"current":c=o.filter(h=>!l.includes(h)),l.push(...c);break;case"full":c=o;break;default:c=[]}c.length&&u({fetch:{[n]:c},subscribe:{[n]:c}})}function i(o){const n=l.filter(c=>c!==o);u({unsubscribe:n}),l.length=0,l.push(o)}return{history:t,connect:f,send:u,fetchAndSubscribeHistory:s,unsubscribeAllHistory:i}}
+
+JS /_nuxt/NeR8ErEw.js: title?this.current:((e=this.previous)==null?void 0:e[0])||new g}}class P{}const T=y("history",()=>{const t=b(null);let e;const a=[];function f(){const o=w();e=new WebSocket(o.public.socketUrl),t.value=new P,e.onopen=()=>{a.forEach(n=>e.send(n)),a.length=0},e.onmessage=n=>{const c=JSON.parse(n.data);Object.keys(c).forEach(h=>{const m=h,p=c[m];!t.value||!p||(t.value[m]=new B(p))})},e.onclose=()=>{setTimeout(f,3e3)}}const l=[];function u(o){const n=JSON.stringify(o);(e==null?void 0:e.readyState)===WebSocket.OPEN?e.send(n):a.push(n)}function s(o,n="current"){let c=[];switch(n){case"current":c=o.filter(h=>!l.includes(h)),l.push(...c);break;case"full":c=o;break;default:c=[]}c.length&&u({fetch:{[n]:c},subscribe:{[n]:c}})}function i(o){const n=l.filter(c=>c!==o);u({unsubscribe:n}),l.length=0,l.push(o)}return{history:t,connect:f,send:u,fetchAndSubscribeHistory:s,unsubscribeAllHistory:i}});function W(){const t=H(),e=I(),a=T();C(()=>t.isPlaying,s=>{s&&e.pauseAllMedia("channel")});function f(s,i=!1){t.isPlayingAds||!s||(t.selectedChannel=s,a.fetchAndSubscribeHistory([s.code]),i?t.playChannel():t.stop())}const l=d(()=>{var n;const s=(n=t.selectedChannel)==null?void 0:n.code;if(!s)return null;const{histo
+
+
+PL https://hls-02-europaplus.emgsound.ru/11/192/playlist.m3u8
+#EXTM3U
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=196400,AVERAGE-BANDWIDTH=195900,CODECS="mp4a.40.2"
+playlist.m3u8?hlssid=ca6914995d514d7bac8f45e3658af373
+
+  seg https://hls-02-europaplus.emgsound.ru/11/192/playlist.m3u8?hlssid=ca6914995d514d7bac8f45e3658af373 len=644 head=b'#EXTM3U\n#EXT-X-V'
+
+PL https://hls-02-europaplus.emgsound.ru/11/playlist.m3u8
+#EXTM3U
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=116400,AVERAGE-BANDWIDTH=115900,CODECS="mp4a.40.2"
+112/playlist.m3u8?hlssid=c27bbd7c77b84917a398f820f355c63a
+#EXT-X-STREAM-INF:BANDWIDTH=68400,AVERAGE-BANDWIDTH=67900,CODECS="mp4a.40.5"
+64/playlist.m3u8?hlssid=c27bbd7c77b84917a398f820f355c63a
+#EXT-X-STREAM-INF:BANDWIDTH=36400,AVERAGE-BANDWIDTH=35900,CODECS="mp4a.40.29"
+32/playlist.m3u8?hlssid=c27bbd7c77b84917a398f820f355c63a
+
+  seg https://hls-02-europaplus.emgsound.ru/11/32/playlist.m3u8?hlssid=c27bbd7c77b84917a398f820f355c63a len=371 head=b'#EXTM3U\n#EXT-X-V'
