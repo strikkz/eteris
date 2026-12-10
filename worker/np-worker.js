@@ -59,7 +59,7 @@ async function icy(address, hops = 0) {
   const u = new URL(address);
   if (!/^https?:$/.test(u.protocol) || hops > 3) return null;
   const tls = u.protocol === "https:";
-  const sock = connect({ hostname: u.hostname, port: +(u.port || (tls ? 443 : 80)) }, { secureTransport: tls ? "on" : "off" });
+  const sock = connect({ hostname: u.hostname, port: +(u.port || (tls ? 443 : 80)) }, { secureTransport: tls ? "on" : "off", allowHalfOpen: false });
   try {
     const w = sock.writable.getWriter();
     await w.write(new TextEncoder().encode(
@@ -87,7 +87,7 @@ async function icy(address, hops = 0) {
     while (buf.length < mi + 1 + len) await more();
     const meta = buf.slice(mi + 1, mi + 1 + len);
     let txt;
-    try { txt = new TextDecoder("utf-8", { fatal: true }).decode(meta); } catch { txt = new TextDecoder("windows-1257").decode(meta); }
+    try { txt = new TextDecoder("utf-8", { fatal: true, ignoreBOM: false }).decode(meta); } catch { txt = new TextDecoder("windows-1257").decode(meta); }
     const m = /StreamTitle='([\s\S]*?)';/.exec(txt);
     return m ? m[1] : "";
   } finally {
