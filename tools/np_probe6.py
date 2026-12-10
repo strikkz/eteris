@@ -7,14 +7,18 @@ async def ws(origin):
     try:
         kw = {"origin": origin} if origin else {}
         async with websockets.connect("wss://meta.hostingradio.ru/emg/ws?format=native", user_agent_header=UA, ssl=ctx, **kw) as w:
-            await w.send(json.dumps({"fetch": {"current": ["ep"]}, "subscribe": {"current": ["ep"]}}))
+            codes = ["europaplus", "eplus", "11", "ep_main", "europa", "europa_plus", "ep_top40", "eplusMsk", "main", "EP", "ep256", "europaplus256"]
+            await w.send(json.dumps({"fetch": {"current": codes}}))
             t0 = time.time()
             while time.time() - t0 < 15:
                 try: m = await asyncio.wait_for(w.recv(), 15 - (time.time() - t0))
                 except asyncio.TimeoutError: break
                 out.write(f"WS[{origin}] {str(m)[:2500]}\n")
     except Exception as e: out.write(f"WS[{origin}] ERR {e}\n")
-asyncio.run(ws("https://europaplus.ru")); asyncio.run(ws(None)); asyncio.run(ws("https://strikkz.github.io"))
+asyncio.run(ws("https://europaplus.ru"))
+for q in ["?channel=ep", "?channel_id=1", "?channel=1", "?code=ep", "?station=ep", "?channel_code=ep"]:
+    try: out.write(f"PL {q} " + urllib.request.urlopen(urllib.request.Request("https://admin.europaplus.ru/api/playlist" + q, headers={"User-Agent": UA}), timeout=15, context=ctx).read(600).decode() + "\n")
+    except Exception as e: out.write(f"PL {q} ERR {e}\n")
 # channel list: codes
 try:
     j = json.loads(urllib.request.urlopen(urllib.request.Request("https://admin.europaplus.ru/api/channels", headers={"User-Agent": UA}), timeout=15, context=ctx).read())
