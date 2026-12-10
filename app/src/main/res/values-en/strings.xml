@@ -122,4 +122,6 @@
     <string name="downloading_update">Downloading… %1$d%%</string>
     <string name="update_failed">Download failed. Please try again.</string>
     <string name="allow_install">Allow BANGA to install apps, then tap “Update” again.</string>
+    <string name="announce">Announce the station</string>
+    <string name="announce_hint">When you switch stations from the steering wheel or the car screen, its name is spoken</string>
 </resources>

@@ -25,6 +25,9 @@ object Settings {
     fun setAutoplay(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("autoplay", on).apply()
     fun wifiOnly(ctx: Context) = prefs(ctx).getBoolean("wifi_only", false)
     fun setWifiOnly(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("wifi_only", on).apply()
+    /** Say the station name when it is switched from the car or the steering wheel. */
+    fun announce(ctx: Context) = prefs(ctx).getBoolean("announce", true)
+    fun setAnnounce(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("announce", on).apply()
 }
 
 /**

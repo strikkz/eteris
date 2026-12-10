@@ -46,6 +46,7 @@ fun SettingsScreen(app: AppState, onBack: () -> Unit) {
     val ctx = LocalContext.current
     var autoplay by remember { mutableStateOf(Settings.autoplay(ctx)) }
     var wifiOnly by remember { mutableStateOf(Settings.wifiOnly(ctx)) }
+    var announce by remember { mutableStateOf(Settings.announce(ctx)) }
     val currentLang = remember { AppCompatDelegate.getApplicationLocales().toLanguageTags().substringBefore('-') }
 
     LazyColumn(
@@ -92,6 +93,9 @@ fun SettingsScreen(app: AppState, onBack: () -> Unit) {
             }
             ToggleRow(stringResource(R.string.only_wifi), stringResource(R.string.only_wifi_hint), wifiOnly) {
                 wifiOnly = it; Settings.setWifiOnly(ctx, it)
+            }
+            ToggleRow(stringResource(R.string.announce), stringResource(R.string.announce_hint), announce) {
+                announce = it; Settings.setAnnounce(ctx, it)
             }
         }
 

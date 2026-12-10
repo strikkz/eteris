@@ -47,6 +47,10 @@ import org.json.JSONObject
 class RadioService : MediaLibraryService() {
 
     companion object {
+        private val STEP_COMMANDS = setOf(
+            Player.COMMAND_SEEK_TO_NEXT, Player.COMMAND_SEEK_TO_PREVIOUS,
+            Player.COMMAND_SEEK_TO_NEXT_MEDIA_ITEM, Player.COMMAND_SEEK_TO_PREVIOUS_MEDIA_ITEM,
+        )
         /** Android's own session token; the Android Auto car screens register it to show the playback bar. */
         @Volatile var sessionCompatToken: android.support.v4.media.session.MediaSessionCompat.Token? = null
 
@@ -167,6 +171,8 @@ class RadioService : MediaLibraryService() {
     }
 
     override fun onDestroy() {
+        announcerInstance?.release()
+        announcerInstance = null
         sessionCompatToken = null
         SleepTimer.onFire = null
         StationRepository.removeListener(repoListener)
@@ -219,6 +225,10 @@ class RadioService : MediaLibraryService() {
                 retries = 0
             }
             val id = mediaItem?.mediaId
+            if (SystemClock.elapsedRealtime() < announceUntil && id != null && !PodcastRepository.isEpisode(id)) {
+                StationRepository.byId(id)?.let { announcer().say(it.name) }
+            }
+            announceUntil = 0L
             if (id != null && !PodcastRepository.isEpisode(id)) {
                 StationRepository.setLast(this@RadioService, id)
                 // Radio always at normal speed (a podcast may have been sped up).
@@ -531,7 +541,26 @@ class RadioService : MediaLibraryService() {
         return null
     }
 
+    /** Set when the car or a steering-wheel button asks for the next/previous station: its name is then said aloud. */
+    private var announceUntil = 0L
+    private var announcerInstance: Announcer? = null
+    private fun announcer() = announcerInstance ?: Announcer(this, player).also { announcerInstance = it }
+
     private inner class LibraryCallback : MediaLibrarySession.Callback {
+
+        @Deprecated("Deprecated in Media3")
+        override fun onPlayerCommandRequest(
+            session: MediaSession,
+            controller: MediaSession.ControllerInfo,
+            playerCommand: Int,
+        ): Int {
+            if (playerCommand in STEP_COMMANDS && controller.packageName != packageName && Settings.announce(this@RadioService)) {
+                announceUntil = SystemClock.elapsedRealtime() + 3000
+                announcer()
+            }
+            @Suppress("DEPRECATION")
+            return super.onPlayerCommandRequest(session, controller, playerCommand)
+        }
 
         override fun onConnect(
             session: MediaSession,

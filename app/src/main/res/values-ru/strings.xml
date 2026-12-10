@@ -122,4 +122,6 @@
     <string name="downloading_update">Загрузка… %1$d%%</string>
     <string name="update_failed">Не удалось загрузить. Попробуйте ещё раз.</string>
     <string name="allow_install">Разрешите BANGA устанавливать приложения и нажмите «Обновить» ещё раз.</string>
+    <string name="announce">Объявлять станцию</string>
+    <string name="announce_hint">При переключении кнопками на руле или на экране машины название станции произносится голосом</string>
 </resources>

@@ -122,4 +122,6 @@
     <string name="downloading_update">Завантаження… %1$d%%</string>
     <string name="update_failed">Не вдалося завантажити. Спробуйте ще раз.</string>
     <string name="allow_install">Дозвольте BANGA встановлювати застосунки і натисніть «Оновити» ще раз.</string>
+    <string name="announce">Оголошувати станцію</string>
+    <string name="announce_hint">Під час перемикання кнопками на кермі чи на екрані авто назва станції звучить голосом</string>
 </resources>
