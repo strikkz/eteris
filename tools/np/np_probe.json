@@ -1,0 +1,3687 @@
+[
+ {
+  "key": "m1",
+  "name": "Radijo stotis M-1",
+  "clicks": 36,
+  "home": "https://m-1.15min.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "CHARLIE PUTH - DECEMBER 25TH",
+    "url": "https://stream.m-1.fm/m1/aacp64",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "CHARLIE PUTH - DECEMBER 25TH",
+    "url": "https://stream.m-1.fm/m1/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus",
+   "/naujienos/edgaras-zaltauskas-apie-muzikos-prodiuserio-darba-ir-uzkulisius-nebutinai-populiari-daina-gera-daina",
+   "/naujienos/edgaras-zaltauskas-apie-muzikos-prodiuserio-darba-ir-uzkulisius-nebutinai-populiari-daina-gera-daina\\",
+   "/naujienos/m1-kalediniame-vaizdo-klipe-gabrielius-vagelis-sventinis-gerumas-ir-uzuomina-apie-2-naujas-eterio-zvaigzdes",
+   "/naujienos/m1-kalediniame-vaizdo-klipe-gabrielius-vagelis-sventinis-gerumas-ir-uzuomina-apie-2-naujas-eterio-zvaigzdes\\",
+   "/naujienos/paulius-vaitiekunas-apie-garsuji-dedes-personaza-jis-toks-pat-kaip-ir-gyvenimas",
+   "/naujienos/paulius-vaitiekunas-apie-garsuji-dedes-personaza-jis-toks-pat-kaip-ir-gyvenimas\\",
+   "/puslapis/projektai",
+   "/tinklalaides/nuogas-m1/epizodas/marijus-berenis-tada-tomazui-sakiau-palauk-atnesiu-tau-kibira-pavemk-eteryje",
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "PianoPlayerTracking\\",
+   "api\\",
+   "apie-mus\\",
+   "currentSong\\",
+   "fetchMeta\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8?DVR\\"
+  ]
+ },
+ {
+  "key": "relaxfmlietuva",
+  "name": "RELAX FM Lietuva",
+  "clicks": 32,
+  "home": "https://relaxfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "ROBBIE WILLIAMS - The Road To Mandalay",
+    "url": "https://stream1.relaxfm.lt/relaxfm128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "ETERYJE",
+   "https://api.w.org/",
+   "rfm-art-marquee-track",
+   "rfm-sticky-meta-block"
+  ]
+ },
+ {
+  "key": "zipfm",
+  "name": "ZipFM",
+  "clicks": 24,
+  "home": "https://zipfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "ALESSO, NATE SMITH - I Like It",
+    "url": "https://stream2.zipfm.lt/zipfm128.mp3"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "ALESSO, NATE SMITH - I Like It",
+    "url": "https://stream1.zipfm.lt/zipfm128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus/",
+   "api/network-now-playing.php",
+   "api/web-vitals.php",
+   "apie-mus",
+   "builder-track-art",
+   "builder-track-copy",
+   "builder-track-list",
+   "builder-track-time",
+   "compact-player-meta",
+   "data/pages/zipfm/apie-mus.json",
+   "https://open.spotify.com/track/06koLOMoWCzyqO4NbniQ1g?si=351d4be3ce464868",
+   "https://open.spotify.com/track/4HuHoYjNcbGIHFpRVbRj2T",
+   "meta",
+   "nowPlayingEndpoint",
+   "site-secondary-menu-track",
+   "track_collection",
+   "track_history"
+  ]
+ },
+ {
+  "key": "m1plius",
+  "name": "M-1 Plius",
+  "clicks": 22,
+  "home": "http://www.pliusas.fm/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "BON JOVI - Born To Be My Baby",
+    "url": "http://radio.m-1.fm/m1plius/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "BON JOVI - Born To Be My Baby",
+    "url": "https://radio.m-1.fm/m1plius/aacp64",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e1.data.lt",
+    "icy": "BON JOVI - Born To Be My Baby",
+    "url": "https://radio.m-1.fm/m1plius/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus",
+   "/puslapis/projektai",
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "PianoPlayerTracking\\",
+   "api\\",
+   "apie-mus\\",
+   "currentSong\\",
+   "fetchMeta\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8\\",
+   "laidos-api\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "ziniuradijas64kbpsmp3",
+  "name": "Žinių radijas [64 kbps MP3]",
+  "clicks": 18,
+  "home": "http://www.ziniuradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.0",
+    "icy": "",
+    "url": "http://netradio.ziniur.lt/ziniur_64.mp3",
+    "icecast": [
+     [
+      "easyfm.mp3",
+      null
+     ],
+     [
+      "easyfm_archive.mp3",
+      null
+     ],
+     [
+      "ziniu_archive.mp3",
+      null
+     ],
+     [
+      "ziniur.mp3",
+      null
+     ],
+     [
+      "ziniur_192.mp3",
+      null
+     ],
+     [
+      "ziniur_64.mp3",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-ziniu-radija/",
+   "/assets/Uploads/Episodes/Images/_resampled/FillWyI1OTUiLCIzMzAiXQ/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slams",
+   "/laidos/apie-tave",
+   "/laidos/apie-tave/aklumas-blogam-elgesiui-kodel-leidziames-skaudinami?video=1",
+   "/laidos/apie-tave/kaip-masto-labai-samoningi-zmones?soundtrack=1",
+   "/laidos/apie-tave/kaip-masto-labai-samoningi-zmones?video=1",
+   "/laidos/apie-tave/kaip-samoningiau-pazvelgti-i-problema-su-kuria-susidureme?video=1",
+   "/laidos/atviras-pokalbis/ziemos-darganos-politikoje-ar-bus-pugu?soundtrack=1",
+   "/laidos/atviras-pokalbis/zmogaus-teisiu-diena-kiek-dar-neapykantos-jauciame-kitokiems?soundtrack=1",
+   "/laidos/dienos-klausimas/ka-reiskia-buti-pasirengus-krizei?soundtrack=1",
+   "/laidos/dienos-klausimas/kilo-produktu-reklamos-skandalas-kaip-apsaugoti-vartotojus?soundtrack=1",
+   "/laidos/dienos-klausimas/leisti-140-kmh-greiti-autostradoje-protinga?soundtrack=1",
+   "/laidos/dienos-klausimas/susitikimas-su-minsku-derybos-su-pekinu-ar-lietuva-keicia-uzsienio-politikos-kursa?soundtrack=1",
+   "/laidos/ekonominiai-pietus/ar-dirbtinis-intelektas-2027-metais-samdys-zmones?video=1",
+   "/laidos/ekspertai-pataria/saudyklos-kaimynysteje-tarp-teises-ir-triuksmo?soundtrack=1",
+   "/laidos/euranet-plius/gyvenu-europoje-kokie-issukiai-laukia-lietuvos-per-pirmininkavima-es-tarybai?soundtrack=1",
+   "/laidos/euranet-plius/kas-jeigu-kas-yra-zaidybinimas-ir-kodel-jis-veikia?soundtrack=1",
+   "/laidos/ivykiai-ir-komentarai/kilo-skandalas-ar-burgaila-islips-sausas?soundtrack=1",
+   "/laidos/kulturos-sunkiasvoriai/juozas-zikaras-zmogiskumo-ir-patriotizmo-pavyzdys-i-dalis?soundtrack=1",
+   "/laidos/lekiam-i/lekiam-i-niujorka-su-prokofjeva-vyras-del-jos-i-kaima-ji-del-jo-i-niujorka?soundtrack=1",
+   "/laidos/mokslas-suprantamai/ar-jaunimas-bukeja?soundtrack=1",
+   "/laidos/mokslas-suprantamai/neurologas-atsake-kas-labiausiai-naikina-musu-smegenis?soundtrack=1",
+   "/laidos/mokslas-suprantamai/neuromokslininke-papildu-ir-prietaisu-gerai-savijautai-niekas-netikrina",
+   "/laidos/partnerio-turinys/atsarginis-elektros-saltinis-namams-kokiais-atvejais-verta-apie-ji-pagalvoti",
+   "/laidos/persona-grata/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slamsta?video=1",
+   "/laidos/piko-minutes/tesla-issukis-siautejantys-keleiviai?soundtrack=1",
+   "/laidos/pozicija/ekonomikos-ministras-apie-kilo-skandala-tokie-atvejai-daro-labai-didele-zala?video=1",
+   "/laidos/pozicija/kaip-kilo-skandala-ir-santykius-su-taivanieciais-mato-ekonomikos-ministras?soundtrack=1",
+   "/laidos/pozicija/verslas-praso-nedidinti-mokesciu-ar-valdzia-vel-kurcia?soundtrack=1",
+   "/laidos/radijo-lentyna/savaites-knygu-apzvalga-437?soundtrack=1",
+   "/laidos/renkuosi-knyga/d-szalay-kunas-bookerio-premija-apdovanotas-kurinys?soundtrack=1",
+   "/laidos/sekmes-receptai/kaip-nedidelei-imonei-pasiruosti-krizei?soundtrack=1",
+   "/laidos/sekmes-receptai/kibernetinis-saugumas-prasideda-nuo-zmogaus?soundtrack=1",
+   "/laidos/sekmes-receptai/nuo-starlink-iki-finansinio-rezervo-kaip-verslas-ruosiasi-rimtai-krizei?soundtrack=1",
+   "/laidos/sekmes-receptai/priedanga-yra-bet-ar-i-ja-pateksime?soundtrack=1",
+   "/laidos/stipri-kariuomene/scenarijus-krize-kur-taves-reikes-labiausiai-ir-kas-tai-nuspres?soundtrack=1",
+   "/laidos/sveikatos-laikas/su-kuo-lengviau-rasti-bendra-kalba-su-gydytoju-ar-di?soundtrack=1",
+   "/laidos/talentai-po-priedanga/blevyzgavotos-penklines-kureja-visos-jos-vasaros-lyg-deja-vu?soundtrack=1",
+   "/laidos/talentai-po-priedanga/kas-labiau-atsiperka-investicija-i-nekilnojamaji-turta-ar-i-save?soundtrack=1",
+   "/laidos/talentai-po-priedanga/vaikinas-su-kostiumu-kodel-xxi-amziuje-jis-gyvena-tarpukario-ritmu?soundtrack=1"
+  ]
+ },
+ {
+  "key": "lietus",
+  "name": "Radio Lietus",
+  "clicks": 16,
+  "home": "https://lietus.15min.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "LIETUS - VISOS LIETUVOS MUZIKA",
+    "url": "https://stream.m-1.fm/lietus/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus",
+   "/puslapis/projektai",
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "PianoPlayerTracking\\",
+   "api\\",
+   "apie-mus\\",
+   "currentSong\\",
+   "fetchMeta\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8\\",
+   "laidos-api\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "radiocentras",
+  "name": "Radiocentras",
+  "clicks": 16,
+  "home": "https://rc.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "KATY PERRY, SKIP MARLEY - Chained To The Rhythm",
+    "url": "https://stream2.rc.lt/rc128.mp3"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "MUSE - Starlight",
+    "url": "https://stream2.rockfm.lt/crf128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus/",
+   "Eteryje",
+   "api/network-now-playing.php",
+   "api/web-vitals.php",
+   "apie-mus",
+   "builder-track-actions",
+   "builder-track-art",
+   "builder-track-meta",
+   "builder-track-time",
+   "compact-player-meta",
+   "data/pages/rc/apie-mus.json",
+   "https://open.spotify.com/track/2FQrifJ1N335Ljm3TjTVVf",
+   "https://open.spotify.com/track/4vEUY73dVOg97Ajbqq9zgV",
+   "https://open.spotify.com/track/5pUXQ6xEQlQWQnvvf56IRs",
+   "meta",
+   "nowPlayingEndpoint",
+   "rc-track-artist",
+   "site-secondary-menu-track",
+   "track_history"
+  ]
+ },
+ {
+  "key": "easyfm",
+  "name": "Easy FM",
+  "clicks": 14,
+  "home": "https://www.ziniuradijas.lt/easy-fm/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx/1.6.2",
+    "icy": "",
+    "url": "https://netradio.ziniur.lt/easyfm.mp3",
+    "icecast": [
+     [
+      "easyfm.mp3",
+      null
+     ],
+     [
+      "easyfm_archive.mp3",
+      null
+     ],
+     [
+      "ziniu_archive.mp3",
+      null
+     ],
+     [
+      "ziniur.mp3",
+      null
+     ],
+     [
+      "ziniur_192.mp3",
+      null
+     ],
+     [
+      "ziniur_64.mp3",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/assets/api-pGHKsqnP.js"
+  ]
+ },
+ {
+  "key": "powerhitradiolt",
+  "name": "Power Hit Radio LT",
+  "clicks": 14,
+  "home": "https://powerhitradio.tv3.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://n02a-eu.rcs.revma.com/f31w7e0fveuvv"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "",
+    "url": "https://ice.leviracloud.eu/phr192-mp3"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-pwr",
+   "/apie-pwr/laidu-vedejai",
+   "/apie-pwr/reklama",
+   "/pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34",
+   "CONSENT_API_READY",
+   "mp-timetable-3"
+  ]
+ },
+ {
+  "key": "",
+  "name": "Радио Лента",
+  "clicks": 12,
+  "home": "https://worldreport.today/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "",
+    "url": "https://stream1.unknownclient.com/radio-lenta.mp3"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "cloudflare",
+    "icy": "Nomin-Erdene Bat-Huyag - Buryad Amarshalgyn duun",
+    "url": "https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250"
+   }
+  ],
+  "found": true,
+  "home_err": "<urlopen error timed out>"
+ },
+ {
+  "key": "laluna",
+  "name": "Laluna [MP3]",
+  "clicks": 12,
+  "home": "http://laluna.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "Ant Bangos",
+    "url": "http://radio.m-1.fm/laluna/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "Ant Bangos",
+    "url": "http://radio.m-1.fm/laluna/high",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "Ant Bangos",
+    "url": "https://radio.m-1.fm/laluna/mp3",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus",
+   "/puslapis/projektai",
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "PianoPlayerTracking\\",
+   "api\\",
+   "apie-mus\\",
+   "currentSong\\",
+   "fetchMeta\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/dance_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/laluna_lounge_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/lietus_lab_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m-1dance_workout_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1_hitai_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_drive_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/m-1_audio2/m1plius_love_audio.stream/playlist.m3u8\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8?DVR\\",
+   "https://video.m-1.fm/pliusas/smil:pliusas.smil/playlist.m3u8\\",
+   "laidos-api\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "ziniuradijas",
+  "name": "Žinių Radijas",
+  "clicks": 11,
+  "home": "http://www.ziniuradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.0",
+    "icy": "",
+    "url": "http://netradio.ziniur.lt:8000/ziniur.mp3",
+    "icecast": [
+     [
+      "easyfm.mp3",
+      null
+     ],
+     [
+      "easyfm_archive.mp3",
+      null
+     ],
+     [
+      "ziniu_archive.mp3",
+      null
+     ],
+     [
+      "ziniur.mp3",
+      null
+     ],
+     [
+      "ziniur_192.mp3",
+      null
+     ],
+     [
+      "ziniur_64.mp3",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-ziniu-radija/",
+   "/assets/Uploads/Episodes/Images/_resampled/FillWyI1OTUiLCIzMzAiXQ/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slams",
+   "/laidos/apie-tave",
+   "/laidos/apie-tave/aklumas-blogam-elgesiui-kodel-leidziames-skaudinami?video=1",
+   "/laidos/apie-tave/kaip-masto-labai-samoningi-zmones?soundtrack=1",
+   "/laidos/apie-tave/kaip-masto-labai-samoningi-zmones?video=1",
+   "/laidos/apie-tave/kaip-samoningiau-pazvelgti-i-problema-su-kuria-susidureme?video=1",
+   "/laidos/atviras-pokalbis/ziemos-darganos-politikoje-ar-bus-pugu?soundtrack=1",
+   "/laidos/atviras-pokalbis/zmogaus-teisiu-diena-kiek-dar-neapykantos-jauciame-kitokiems?soundtrack=1",
+   "/laidos/dienos-klausimas/ka-reiskia-buti-pasirengus-krizei?soundtrack=1",
+   "/laidos/dienos-klausimas/kilo-produktu-reklamos-skandalas-kaip-apsaugoti-vartotojus?soundtrack=1",
+   "/laidos/dienos-klausimas/leisti-140-kmh-greiti-autostradoje-protinga?soundtrack=1",
+   "/laidos/dienos-klausimas/susitikimas-su-minsku-derybos-su-pekinu-ar-lietuva-keicia-uzsienio-politikos-kursa?soundtrack=1",
+   "/laidos/ekonominiai-pietus/ar-dirbtinis-intelektas-2027-metais-samdys-zmones?video=1",
+   "/laidos/ekspertai-pataria/saudyklos-kaimynysteje-tarp-teises-ir-triuksmo?soundtrack=1",
+   "/laidos/euranet-plius/gyvenu-europoje-kokie-issukiai-laukia-lietuvos-per-pirmininkavima-es-tarybai?soundtrack=1",
+   "/laidos/euranet-plius/kas-jeigu-kas-yra-zaidybinimas-ir-kodel-jis-veikia?soundtrack=1",
+   "/laidos/ivykiai-ir-komentarai/kilo-skandalas-ar-burgaila-islips-sausas?soundtrack=1",
+   "/laidos/kulturos-sunkiasvoriai/juozas-zikaras-zmogiskumo-ir-patriotizmo-pavyzdys-i-dalis?soundtrack=1",
+   "/laidos/lekiam-i/lekiam-i-niujorka-su-prokofjeva-vyras-del-jos-i-kaima-ji-del-jo-i-niujorka?soundtrack=1",
+   "/laidos/mokslas-suprantamai/ar-jaunimas-bukeja?soundtrack=1",
+   "/laidos/mokslas-suprantamai/neurologas-atsake-kas-labiausiai-naikina-musu-smegenis?soundtrack=1",
+   "/laidos/mokslas-suprantamai/neuromokslininke-papildu-ir-prietaisu-gerai-savijautai-niekas-netikrina",
+   "/laidos/partnerio-turinys/atsarginis-elektros-saltinis-namams-kokiais-atvejais-verta-apie-ji-pagalvoti",
+   "/laidos/persona-grata/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slamsta?video=1",
+   "/laidos/piko-minutes/tesla-issukis-siautejantys-keleiviai?soundtrack=1",
+   "/laidos/pozicija/ekonomikos-ministras-apie-kilo-skandala-tokie-atvejai-daro-labai-didele-zala?video=1",
+   "/laidos/pozicija/kaip-kilo-skandala-ir-santykius-su-taivanieciais-mato-ekonomikos-ministras?soundtrack=1",
+   "/laidos/pozicija/verslas-praso-nedidinti-mokesciu-ar-valdzia-vel-kurcia?soundtrack=1",
+   "/laidos/radijo-lentyna/savaites-knygu-apzvalga-437?soundtrack=1",
+   "/laidos/renkuosi-knyga/d-szalay-kunas-bookerio-premija-apdovanotas-kurinys?soundtrack=1",
+   "/laidos/sekmes-receptai/kaip-nedidelei-imonei-pasiruosti-krizei?soundtrack=1",
+   "/laidos/sekmes-receptai/kibernetinis-saugumas-prasideda-nuo-zmogaus?soundtrack=1",
+   "/laidos/sekmes-receptai/nuo-starlink-iki-finansinio-rezervo-kaip-verslas-ruosiasi-rimtai-krizei?soundtrack=1",
+   "/laidos/sekmes-receptai/priedanga-yra-bet-ar-i-ja-pateksime?soundtrack=1",
+   "/laidos/stipri-kariuomene/scenarijus-krize-kur-taves-reikes-labiausiai-ir-kas-tai-nuspres?soundtrack=1",
+   "/laidos/sveikatos-laikas/su-kuo-lengviau-rasti-bendra-kalba-su-gydytoju-ar-di?soundtrack=1",
+   "/laidos/talentai-po-priedanga/blevyzgavotos-penklines-kureja-visos-jos-vasaros-lyg-deja-vu?soundtrack=1",
+   "/laidos/talentai-po-priedanga/kas-labiau-atsiperka-investicija-i-nekilnojamaji-turta-ar-i-save?soundtrack=1",
+   "/laidos/talentai-po-priedanga/vaikinas-su-kostiumu-kodel-xxi-amziuje-jis-gyvena-tarpukario-ritmu?soundtrack=1"
+  ]
+ },
+ {
+  "key": "lrtopus",
+  "name": "LRT Opus",
+  "clicks": 9,
+  "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-opus",
+  "streams": [
+   {
+    "ctype": "application/vnd.apple.mpegurl",
+    "cors": "*",
+    "server": "nginx/1.26.3",
+    "hls": true,
+    "hls_id3": "no-id3",
+    "url": "https://stream-live.lrt.lt/opus/master.m3u8"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "https://apie.lrt.lt",
+   "https://apie.lrt.lt/kontaktai/portalas-kontaktai",
+   "https://apie.lrt.lt/kontaktai/rasykite-mums",
+   "https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai",
+   "https://apie.lrt.lt/privatumo-politika",
+   "https://archyvai.lrt.lt/paveldas/apie\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "palangastreetradio",
+  "name": "Palanga Street Radio",
+  "clicks": 9,
+  "home": "https://palanga.live/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.0-kh10",
+    "icy": "Palanga Street Radio - BALTIC STORIES (REPLAYS)",
+    "url": "https://stream.palanga.live:8443/palanga128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "lrtradijas",
+  "name": "LRT Radijas",
+  "clicks": 8,
+  "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas",
+  "streams": [
+   {
+    "ctype": "application/vnd.apple.mpegurl",
+    "cors": "*",
+    "server": "nginx/1.26.3",
+    "hls": true,
+    "hls_id3": "no-id3",
+    "url": "https://stream-live.lrt.lt/radijas/master.m3u8"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "MetadataBoundary\\",
+   "Next.Metadata\\",
+   "https://apie.lrt.lt",
+   "https://apie.lrt.lt/kontaktai/portalas-kontaktai",
+   "https://apie.lrt.lt/kontaktai/rasykite-mums",
+   "https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai",
+   "https://apie.lrt.lt/privatumo-politika",
+   "https://archyvai.lrt.lt/paveldas/apie\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "powerhitradiolithuania",
+  "name": "PowerHitRadio Lithuania",
+  "clicks": 7,
+  "home": "https://powerhitradio.tv3.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://stream.rcs.revma.com/f31w7e0fveuvv"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-pwr",
+   "/apie-pwr/laidu-vedejai",
+   "/apie-pwr/reklama",
+   "/pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34",
+   "CONSENT_API_READY",
+   "mp-timetable-3"
+  ]
+ },
+ {
+  "key": "pukas2",
+  "name": "Pukas 2",
+  "clicks": 7,
+  "home": "https://pukas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Röyksopp - What Else Is There (Radio Edit) [n6]",
+    "url": "http://217.20.120.23:8000/stream",
+    "icecast": [
+     [
+      "autodj",
+      "Röyksopp - What Else Is There (Radio Edit) [n6]"
+     ],
+     [
+      "live",
+      null
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Pukas2",
+    "url": "http://217.20.120.23:8074/stream",
+    "icecast": [
+     [
+      "live",
+      "Pukas2"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://pukas.lt/apie-mus/",
+   "https://www.youtube.com/playlist?list=PLgDclwjgx2FjaZ9ICTOnauIZ-AH18sM0x"
+  ]
+ },
+ {
+  "key": "powergoldlt",
+  "name": "Power Gold LT",
+  "clicks": 6,
+  "home": "https://powerhitradio.tv3.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://n12-eu.rcs.revma.com/asdpz3qfbhuvv"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-pwr",
+   "/apie-pwr/laidu-vedejai",
+   "/apie-pwr/reklama",
+   "/pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34",
+   "CONSENT_API_READY",
+   "mp-timetable-3"
+  ]
+ },
+ {
+  "key": "m1dance",
+  "name": "M-1 Dance ",
+  "clicks": 6,
+  "home": "https://radio.m-1.fm/m-1dance/aac",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "m-1-e2.data.lt",
+    "icy": "",
+    "url": "https://radio.m-1.fm/m-1dance/aac",
+    "icecast": [
+     [
+      "aac-play",
+      "Ant Bangos"
+     ],
+     [
+      "high",
+      "Ant Bangos"
+     ],
+     [
+      "lounge",
+      "Future Pyramid - La Isla Bonita"
+     ],
+     [
+      "mp3",
+      "Ant Bangos"
+     ],
+     [
+      "LAB",
+      "Edgaras Lubys   - Saule, sese (feat Jurga)"
+     ],
+     [
+      "aac-play",
+      "LIETUS - VISOS LIETUVOS MUZIKA"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "�m_lT��E8Կ\u0011�\u001dx[�U|\u0014;api������m��.�+tʺ�$b㩶�k�N߇霄"
+  ]
+ },
+ {
+  "key": "christmasradio",
+  "name": "Christmas Radio",
+  "clicks": 4,
+  "home": "https://zeno.fm/radio/christmas-radio-MV/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": "The Ditties - Christmas Swing",
+    "url": "https://stream.zeno.fm/xevy5qiypbqvv"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   ",botDetection:true,pageMetaRobots:{}},",
+   ",contentApiUrl:",
+   "--tracking-tight",
+   "--tracking-wide",
+   "--tracking-wider",
+   "--tracking-widest",
+   "/api/",
+   "HTMLMetaElement.prototype,",
+   "https://api.btloader.com/",
+   "https://content-api.zeno.fm",
+   "https:\\u002F\\u002Faudioad.zenomedia.com\\u002Fvast\\u002F4.1?apiKey=yBKVI1Me6K7LrRjMSs2FVqdxKuo1LYa0VnFO&contentId=fc324cb2-4e9e-41a3-aff6-7229650c5b37&",
+   "metaLogo",
+   "seoMeta"
+  ]
+ },
+ {
+  "key": "neringafmthesoundtrackofendlessholidays",
+  "name": "Neringa FM – The soundtrack of endless holidays",
+  "clicks": 4,
+  "home": "https://neringafm.lt/listen-neringa-fm-online/",
+  "streams": [
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "cc-web/1.6.3",
+    "icy": "I've heard it ON - Neringa FM",
+    "url": "https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "clickTrackerInit",
+   "https://api.w.org/",
+   "https://neringafm.lt/apie-neringa-fm/",
+   "https://neringafm.lt/our-playlist-newcomers/"
+  ]
+ },
+ {
+  "key": "radio3",
+  "name": "Radio 3 ",
+  "clicks": 4,
+  "home": "https://radio3.tv3.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": "Shakespears Sister - Hello - Turn Your Radio On",
+    "url": "https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "CONSENT_API_READY",
+   "live-track-rating",
+   "liveTrackInfo",
+   "stickyTrackInfo",
+   "top-tracks-grid",
+   "topTracks",
+   "track-info",
+   "track-list",
+   "track-title",
+   "trackArtist",
+   "trackHistory",
+   "trackModal",
+   "trackTitle"
+  ]
+ },
+ {
+  "key": "gerasfm",
+  "name": "Geras FM",
+  "clicks": 4,
+  "home": "https://www.gerasfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Lupe Fiasco - Superstar (Feat. Matthew Santos)",
+    "url": "http://stream.goldfm.lt/gerasfm.aac",
+    "icecast": [
+     [
+      "gerasfm.aac",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "gerasfm.mp3",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "goldfm.aac",
+      "Falco - Der Kommissar"
+     ],
+     [
+      "goldfm.mp3",
+      "Falco - Der Kommissar"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "apiSettings",
+   "apie-mus",
+   "http://www.gerasfm.lt/#apie-mus",
+   "https://api.w.org/",
+   "https://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.cache.js?ver=6.3.15",
+   "https://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.js?ver=6.3.15",
+   "https://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.md5.js?ver=6.3.15",
+   "lbg-lastfm_api-js",
+   "lbg-lastfm_api_cache-js",
+   "lbg-lastfm_api_md5-js"
+  ]
+ },
+ {
+  "key": "pukoradijas",
+  "name": "Puko Radijas",
+  "clicks": 4,
+  "home": "https://pukas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Pukas-Kaunas",
+    "url": "http://212.95.45.82:8000/stream",
+    "icecast": [
+     [
+      "live",
+      "Pukas-Kaunas"
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://pukas.lt/apie-mus/",
+   "https://www.youtube.com/playlist?list=PLgDclwjgx2FjaZ9ICTOnauIZ-AH18sM0x"
+  ]
+ },
+ {
+  "key": "neringafm",
+  "name": "Neringa FM",
+  "clicks": 4,
+  "home": "https://neringafm.lt/listen-neringa-fm-online/",
+  "streams": [
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "I've heard it ON - Neringa FM",
+    "url": "http://radio.15min.lt:8000/neringafm",
+    "icecast": [
+     [
+      "neringafm",
+      "I've heard it ON - Neringa FM"
+     ]
+    ],
+    "icecast_cors": ""
+   },
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "I've heard it ON - Neringa FM",
+    "url": "http://185.11.24.72:8000/neringafm",
+    "icecast": [
+     [
+      "neringafm",
+      "I've heard it ON - Neringa FM"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "clickTrackerInit",
+   "https://api.w.org/",
+   "https://neringafm.lt/apie-neringa-fm/",
+   "https://neringafm.lt/our-playlist-newcomers/"
+  ]
+ },
+ {
+  "key": "startfm942mhzvilniusmp3",
+  "name": "Start FM 94.2 MHz Vilnius [MP3]",
+  "clicks": 3,
+  "home": "http://www.startfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)",
+    "url": "http://eteris.startfm.lt/startfm.mp3",
+    "icecast": [
+     [
+      "startfm.m4a",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ],
+     [
+      "startfm.mp3",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ],
+     [
+      "startfm_low.aacp",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.mixcloud.com/startfmvilnius/cloudcasts/?limit=30",
+   "mc-meta",
+   "now-playing-strip",
+   "np-track"
+  ]
+ },
+ {
+  "key": "truckersrave",
+  "name": "Truckers Rave",
+  "clicks": 3,
+  "home": "https://radio.eugenijus.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "Detest & Tripped - Revolution",
+    "url": "https://myradio24.org/eugenijus"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Vmeste v1.8",
+    "icy": "Detest & Tripped - Revolution",
+    "url": "http://live.eugenijus.lt:9000/eugenijus"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "now-playing.php",
+   "station-meta",
+   "sticky-track",
+   "track-list"
+  ]
+ },
+ {
+  "key": "vilniusfm",
+  "name": "Vilnius fm",
+  "clicks": 3,
+  "home": "https://vilniusfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "*",
+    "server": "nginx/1.18.0 (Ubuntu)",
+    "icy": "03.Ten Walls feat. Beatrich - Last Night",
+    "url": "https://stream.vilniusfm.lt/stream",
+    "icecast": [
+     [
+      "stream",
+      "03.Ten Walls feat. Beatrich - Last Night"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "#track-info",
+   ",nextTrack",
+   ",title:track.name,sources:[{src:track.url,type:",
+   "ALL_TRACKS.length===0",
+   "JSON_TRACK_LIST_URL",
+   "[...history,...playlist,currentTrackIndex]",
+   "add_suggestions_rest_api_url",
+   "all_disabled_by_api",
+   "analytics_disabled_by_api",
+   "apie",
+   "bing_disabled_by_api",
+   "currentTrackIndex",
+   "currentTrackIndex!==-1",
+   "do_not_track_medical_param",
+   "externalID_disabled_by_api",
+   "floatingButtonsClickTracking",
+   "get_suggestions_rest_api_url",
+   "https://api.w.org/",
+   "https://vilniusfm.lt/apie-mus/",
+   "https://vilniusfm.lt/wp-content/now%20playing%202/nowplaying.txt",
+   "https://www.raftcapital.eu/",
+   "meta_ldu",
+   "pinterest_disabled_by_api",
+   "playlist[0]",
+   "reddit_disabled_by_api",
+   "removeMetadata",
+   "rest_api_url",
+   "serverApiEnabled",
+   "track-info",
+   "track_cookie_for_subdomains",
+   "tracking_analytics",
+   "updateNowPlayingLite,15000"
+  ]
+ },
+ {
+  "key": "xradio",
+  "name": "X-RADIO",
+  "clicks": 3,
+  "home": "http://185.8.60.5:8000/;",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "",
+    "icy": "",
+    "url": "http://185.8.60.5:8000/;",
+    "shoutcast": ""
+   }
+  ],
+  "found": false,
+  "home_hits": []
+ },
+ {
+  "key": "powergold",
+  "name": "Power Gold",
+  "clicks": 3,
+  "home": "https://powerhitradio.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://stream.powerhitradio.lt/PHR_GOLD_AAC"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-pwr",
+   "/apie-pwr/laidu-vedejai",
+   "/apie-pwr/reklama",
+   "/pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34",
+   "CONSENT_API_READY",
+   "mp-timetable-3"
+  ]
+ },
+ {
+  "key": "power",
+  "name": "-=PoWeR=-",
+  "clicks": 3,
+  "home": "https://powerradio.webstarts.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "cc-web/1.6.3",
+    "icy": "Benny Blanco, BTS, Snoop Dogg - Bad Decisions (Ayur Tsyrenov DFM Remix)",
+    "url": "https://cast1.my-control-panel.com/proxy/eventas/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "cc_recenttracks_list",
+   "http://panel5.serverhostingcenter.com:2199/system/recenttracks.js",
+   "https://cast1.asurahosting.com:2199/system/recenttracks.js"
+  ]
+ },
+ {
+  "key": "radior",
+  "name": "Radio R",
+  "clicks": 3,
+  "home": "https://radior.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "KAYA - Nebesa",
+    "url": "https://stream1.relaxfm.lt/rrb128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "api",
+   "cookiebot-wp-consent-level-api-integration-js-extra",
+   "floatingButtonsClickTracking",
+   "https://api.spreaker.com/v2/episodes/76697361/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76697361/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76697362/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76697362/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916649/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916649/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916650/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916650/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916651/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916651/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916652/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916652/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916653/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916653/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916654/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916654/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76943777/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76943777/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76960099/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76960099/play.mp3",
+   "https://api.w.org/",
+   "https://radior.lt/wp-content/uploads/radior-now-playing/",
+   "https://radior.lt/wp-json/radior/v1/now-playing/",
+   "https://radior.lt/wp-json/radior/v1/onairhome?template=photo",
+   "https://radior.lt/wp-json/radior/v1/onairhome?template=text",
+   "news-card__meta",
+   "nowPlayingBase",
+   "nowPlayingFallback",
+   "persistent-player__track",
+   "persistent-player__track-artist",
+   "persistent-player__track-artwork",
+   "persistent-player__track-copy",
+   "persistent-player__track-title",
+   "radior-onairhome__body",
+   "radior-onairhome__label",
+   "radior-onairhome__media",
+   "radior-onairhome__subtitle"
+  ]
+ },
+ {
+  "key": "pulsas",
+  "name": "Pulsas",
+  "clicks": 3,
+  "home": "https://pulsas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "rocketstreamingserver",
+    "icy": "Ryto Impulsas - Mes Mylime Hitus!",
+    "url": "https://pulsas.lt/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "+t.metaSiteId+",
+   "/_api/one-app-session-web/v3/businesses",
+   "/_api/v1/access-tokens",
+   "/_api/v2/dynamicmodel",
+   "/api/",
+   "Sentry.moduleMetadataIntegration",
+   "\\/\\/_api\\/wix-code-public-dispatcher-ng\\/siteview",
+   "\\/_api\\/communities-blog-api-web",
+   "\\/_api\\/communities-blog-node-api",
+   "\\/_api\\/members\\/v1\\/santa-members",
+   "\\/_api\\/paywall-server",
+   "\\/_api\\/wix-laboratory-server",
+   "_api",
+   "_window_wixEmbedsAPI=window.wixEmbedsAPI",
+   "apiAggregatorBaseUrl",
+   "apiBaseUrl",
+   "apiBaseUrlClient",
+   "apiExperimentsBaseUrlClient",
+   "apiPaywallBaseUrl",
+   "apiPlatformizedBaseUrl",
+   "apiPlatformizedBaseUrlClient",
+   "appDefIdToIsMigratedToGetPlatformApi",
+   "componentsqaapi",
+   "enableTestApi",
+   "fb_admins_meta_tag",
+   "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+   "https://panorama.wixapps.net/api/v1/bulklog",
+   "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%2C",
+   "https:\\/\\/apps.wix.com\\/_api\\/communities-blog-node-api",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_\\/gridAppId_\\/filePath_\\/fileType_js\\/compression_gzip\\/depToken_3938\\/bundlerRuntimeExperiments_",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_e67c73b8-9bbc-4597-b21e-3a8d204b9493\\/gridAppId_21056c2c-144a-488f-912d-5fb0e1262beb\\/filePath_\\/",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_e67c73b8-9bbc-4597-b21e-3a8d204b9493\\/gridAppId_71869e96-79b7-49b9-b6f9-e32bcf00ac52\\/filePath_\\/",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_e67c73b8-9bbc-4597-b21e-3a8d204b9493\\/gridAppId_85cf4569-f2e7-4e68-94c6-ede2719090ed\\/filePath_\\/",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_e67c73b8-9bbc-4597-b21e-3a8d204b9493\\/gridAppId_85cf4569-f2e7-4e68-94c6-ede2719090ed\\/filePath_pu",
+   "https:\\/\\/bundler-velo.parastorage.com\\/v_metaSiteId_e67c73b8-9bbc-4597-b21e-3a8d204b9493\\/gridAppId_9cd056c2-0ac6-492c-a87e-9077d75d5345\\/filePath_\\/",
+   "https:\\/\\/members.wixapps.net\\/_api\\/members-area\\/app\\/members",
+   "https:\\/\\/progallery.wixapps.net\\/_api\\/gallery\\/clone",
+   "https:\\/\\/www.pulsas.lt\\/_api\\/cloud-data",
+   "https:\\/\\/www.pulsas.lt\\/_api\\/members\\/v1\\/santa-members",
+   "https:\\/\\/www.pulsas.lt\\/_api\\/v1\\/access-tokens"
+  ]
+ },
+ {
+  "key": "radijostotiskelyje",
+  "name": "Radijo Stotis Kelyje",
+  "clicks": 3,
+  "home": "https://radijaskelyje.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "cc-web/1.6.3",
+    "icy": "Kelyje Kaunas",
+    "url": "https://solid55.streamupsolutions.com/proxy/opcubjpd/stream"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "cc-web/1.6.3",
+    "icy": "Kelyje Klaipeda",
+    "url": "https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "https://radijaskelyje.lt/apie-mus/",
+   "https://radijaskelyje.lt/mabs/onair.php?station=",
+   "metadataInterval",
+   "zemelapis"
+  ]
+ },
+ {
+  "key": "relaxfmsenti",
+  "name": "Relax FM Senti",
+  "clicks": 2,
+  "home": "https://relaxfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "ATLANTA - KAŽKUR PIETUOSE (SU MARIUS NARBUTIS)",
+    "url": "https://klausyk.radijas.lt/listen/sentimentai/live"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "ETERYJE",
+   "https://api.w.org/",
+   "rfm-art-marquee-track",
+   "rfm-sticky-meta-block"
+  ]
+ },
+ {
+  "key": "upsoradijas",
+  "name": "Upso Radijas",
+  "clicks": 2,
+  "home": "https://upsas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "      July Child       -       Thinkin Of U",
+    "url": "https://klausyk.upsoradijas.lt/upsas_320",
+    "icecast": [
+     [
+      "upsas_128",
+      "      July Child       -       Thinkin Of U"
+     ],
+     [
+      "upsas_320",
+      "      July Child       -       Thinkin Of U"
+     ],
+     [
+      "upsas_64",
+      "      July Child       -       Thinkin Of U"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "key": "tavobalsaslt",
+  "name": "Tavo Balsas LT",
+  "clicks": 2,
+  "home": "https://tavobalsas.fm/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast",
+    "icy": "Eteryje Vidas. Studijos tel: 0657 54374",
+    "url": "https://c18.radioboss.fm:8529/stream",
+    "icecast": [
+     [
+      "128",
+      "Eteryje Vidas. Studijos tel: 0657 54374"
+     ],
+     [
+      "autodj",
+      "Eteryje Vidas. Studijos tel: 0657 54374"
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "api",
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "https://c18.radioboss.fm/playlist/529/128.m3u",
+   "https://tavobalsas.fm/apie-mus/",
+   "icon-playlist",
+   "papildyta"
+  ]
+ },
+ {
+  "key": "radiorenergy",
+  "name": "RADIOR ENERGY",
+  "clicks": 2,
+  "home": "https://radior.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "ZIVERT - TEBE (RMX)",
+    "url": "https://klausyk.radijas.lt/listen/energy/live"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "api",
+   "cookiebot-wp-consent-level-api-integration-js-extra",
+   "floatingButtonsClickTracking",
+   "https://api.spreaker.com/v2/episodes/76697361/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76697361/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76697362/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76697362/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916649/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916649/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916650/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916650/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916651/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916651/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916652/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916652/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916653/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916653/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76916654/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76916654/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76943777/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76943777/play.mp3",
+   "https://api.spreaker.com/v2/episodes/76960099/download.mp3",
+   "https://api.spreaker.com/v2/episodes/76960099/play.mp3",
+   "https://api.w.org/",
+   "https://radior.lt/wp-content/uploads/radior-now-playing/",
+   "https://radior.lt/wp-json/radior/v1/now-playing/",
+   "https://radior.lt/wp-json/radior/v1/onairhome?template=photo",
+   "https://radior.lt/wp-json/radior/v1/onairhome?template=text",
+   "news-card__meta",
+   "nowPlayingBase",
+   "nowPlayingFallback",
+   "persistent-player__track",
+   "persistent-player__track-artist",
+   "persistent-player__track-artwork",
+   "persistent-player__track-copy",
+   "persistent-player__track-title",
+   "radior-onairhome__body",
+   "radior-onairhome__label",
+   "radior-onairhome__media",
+   "radior-onairhome__subtitle"
+  ]
+ },
+ {
+  "key": "megafm",
+  "name": "Mega fm",
+  "clicks": 2,
+  "home": "https://megafm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": "www.manomuzika.nkk.lt - Remember Me (Official Video Edit)",
+    "url": "https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus",
+   "on-air-card",
+   "on-air-divider",
+   "on-air-loading",
+   "on-air-results-link",
+   "on-air-top",
+   "unstable_apiOnly"
+  ]
+ },
+ {
+  "key": "beveikradijas",
+  "name": "BEVEIK RADIJAS",
+  "clicks": 2,
+  "home": "https://beveikradijas.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "ACTUAL VILLAINS - The Worst Part (Here's To You)",
+    "url": "https://halo.streamerr.co/listen/beveikradijas/radio.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "hazepubradio",
+  "name": "Haze Pub Radio",
+  "clicks": 2,
+  "home": "https://kalaver.in/rocks/",
+  "streams": [
+   {
+    "err": "HTTP Error 403: Forbidden",
+    "url": "https://live.leproradio.com/rocks.ogg"
+   }
+  ],
+  "found": false,
+  "home_err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "key": "monstersfm",
+  "name": "Monsters FM",
+  "clicks": 2,
+  "home": "https://zeno.fm/radio/monsters-fm/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": " - ",
+    "url": "https://stream.zeno.fm/cwnt2qyr2zhvv"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   ",botDetection:true,pageMetaRobots:{}},",
+   ",contentApiUrl:",
+   "--tracking-tight",
+   "--tracking-wide",
+   "--tracking-wider",
+   "--tracking-widest",
+   "/api/",
+   "HTMLMetaElement.prototype,",
+   "https://api.btloader.com/",
+   "https://content-api.zeno.fm",
+   "https:\\u002F\\u002Faudioad.zenomedia.com\\u002Fvast\\u002F4.1?apiKey=yBKVI1Me6K7LrRjMSs2FVqdxKuo1LYa0VnFO&contentId=agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllb",
+   "metaLogo",
+   "seoMeta"
+  ]
+ },
+ {
+  "key": "estakada99",
+  "name": "estakada99",
+  "clicks": 2,
+  "home": "https://e99.live/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "Slowdive - Dagger",
+    "url": "https://live.e99.live/main"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "Now playing"
+  ]
+ },
+ {
+  "key": "vaikuradijas",
+  "name": "Vaikų radijas",
+  "clicks": 2,
+  "home": "http://www.vaikuradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "O lia lia ir ˛vaig˛des - Zuikis",
+    "url": "http://88.119.151.74:8001/vaikuradijas",
+    "icecast": [
+     [
+      "new XFM",
+      "Unspoken - Higher"
+     ],
+     [
+      "vaikuradijas",
+      "Lauros studija - Apie nai nai nai"
+     ],
+     [
+      "xfm",
+      "Sondae - Take Over Me\r"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://vaikuradijas.lt/apie-mus/",
+   "https://vaikuradijas.lt/apie-mus/musu-komanda/",
+   "https://vaikuradijas.lt/wp-content1AS/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.2",
+   "isWpConsentApiActive",
+   "wp-statistics-tracker-js",
+   "wp-statistics-tracker-js-extra"
+  ]
+ },
+ {
+  "key": "superfm",
+  "name": "Super FM",
+  "clicks": 2,
+  "home": "http://www.superfmradio.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "Anne-Marie - 2002 /2018.04/",
+    "url": "http://82.140.131.217:8000/superfm.mp3",
+    "icecast": [
+     [
+      "ehr",
+      "Tate McRae - Housewife /2026.10/ "
+     ],
+     [
+      "ehr2",
+      "Tate McRae - Housewife /2026.10/ "
+     ],
+     [
+      "ehr_m",
+      null
+     ],
+     [
+      "superfm.mp3",
+      "Anne-Marie - 2002 /2018.04/"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/_astro/TrackFeedback.astro_astro_type_script_index_0_lang.C-wyPoI5.js"
+  ]
+ },
+ {
+  "key": "powerhit",
+  "name": "Power Hit",
+  "clicks": 2,
+  "home": "https://ice2.powerhitradio.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://ice2.powerhitradio.lt/PHR_AAC"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-pwr",
+   "/apie-pwr/laidu-vedejai",
+   "/apie-pwr/reklama",
+   "/pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34",
+   "CONSENT_API_READY",
+   "mp-timetable-3"
+  ]
+ },
+ {
+  "key": "kelyjekaunas",
+  "name": "Kelyje Kaunas",
+  "clicks": 2,
+  "home": "https://www.radijaskelyje.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Kelyje Kaunas",
+    "url": "http://212.95.45.82:8014/stream",
+    "icecast": [
+     [
+      "stream",
+      "Kelyje Kaunas"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "https://radijaskelyje.lt/apie-mus/",
+   "https://radijaskelyje.lt/mabs/onair.php?station=",
+   "metadataInterval",
+   "zemelapis"
+  ]
+ },
+ {
+  "key": "mrpl",
+  "name": "MRPL",
+  "clicks": 2,
+  "home": "https://mrpl.babrai.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "openresty",
+    "icy": "Laura Durdey - Meet Me In The Snow",
+    "url": "https://mrpl.babrai.com/stream"
+   },
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "openresty",
+    "icy": "Laura Durdey - Meet Me In The Snow",
+    "url": "https://mrpl.babrai.com/stream.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/nowplaying",
+   "crypto-meta",
+   "currency-meta",
+   "https://zyghosting.online/api",
+   "market-meta",
+   "mrpl:nowplaying",
+   "player-meta",
+   "usfuel-meta"
+  ]
+ },
+ {
+  "key": "relaxfm100hitu",
+  "name": "Relax FM 100 Hitu",
+  "clicks": 1,
+  "home": "https://100hitu.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "KATAŽINA, INDRĖ BAREIKIENĖ - NUO ŠIOL KITAIP",
+    "url": "https://klausyk.radijas.lt/listen/100hitu/live"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "rfm-sticky-meta-block"
+  ]
+ },
+ {
+  "key": "zipfmiskasetes",
+  "name": "Zip FM is Kasetes ",
+  "clicks": 1,
+  "home": "https://zipfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "2 FOR GOOD - YOU AND ME",
+    "url": "https://klausyk.radijas.lt/listen/is-kasetes/live"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/apie-mus/",
+   "api/network-now-playing.php",
+   "api/web-vitals.php",
+   "apie-mus",
+   "builder-track-art",
+   "builder-track-copy",
+   "builder-track-list",
+   "builder-track-time",
+   "compact-player-meta",
+   "data/pages/zipfm/apie-mus.json",
+   "https://open.spotify.com/track/06koLOMoWCzyqO4NbniQ1g?si=351d4be3ce464868",
+   "https://open.spotify.com/track/4HuHoYjNcbGIHFpRVbRj2T",
+   "meta",
+   "nowPlayingEndpoint",
+   "site-secondary-menu-track",
+   "track_collection",
+   "track_history"
+  ]
+ },
+ {
+  "key": "audiomasteringlt",
+  "name": "Audiomastering.lt",
+  "clicks": 1,
+  "home": "https://radio.audiomastering.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast",
+    "icy": "Savage Rehab - Neck Funk (feat. Saxxon & Balistik)",
+    "url": "http://radio.audiomastering.lt:8000/hq",
+    "icecast": [
+     [
+      "guest",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "hq",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "live",
+      null
+     ],
+     [
+      "ogg",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "pure",
+      null
+     ],
+     [
+      "radiovilnius-mp3",
+      "„Sukasi planetos“"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "on_air.php"
+  ]
+ },
+ {
+  "key": "marijosradijas",
+  "name": "Marijos radijas",
+  "clicks": 1,
+  "home": "http://www.marijosradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "",
+    "url": "http://stream.marijosradijas.lt:8001/marijosradijas.mp3",
+    "icecast": [
+     [
+      "AV_baznycia",
+      null
+     ],
+     [
+      "AV_koplycia",
+      null
+     ],
+     [
+      "dg.mp3",
+      null
+     ],
+     [
+      "marijosradijas.mp3",
+      null
+     ],
+     [
+      "mazoji.mp3",
+      null
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "/apie-mus/apie-marijos-radija.html",
+   "/apie-mus/radijo-dazniai.html",
+   "/apie-mus/savanoryste.html",
+   "news-meta",
+   "now-playing",
+   "track-info",
+   "track-length",
+   "track-position"
+  ]
+ },
+ {
+  "key": "leproradio",
+  "name": "Leproradio",
+  "clicks": 1,
+  "home": "https://leproradio.com/",
+  "streams": [
+   {
+    "err": "HTTP Error 403: Forbidden",
+    "url": "https://live.leproradio.com/bender.ogg"
+   }
+  ],
+  "found": false,
+  "home_err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "key": "relaxfm",
+  "name": "Relax FM",
+  "clicks": 1,
+  "home": "https://relaxfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.5.0",
+    "icy": "LIETUVIŠKOS MUZIKOS NAMAI",
+    "url": "https://stream4.radijas.lt/relaxfm",
+    "icecast": [
+     [
+      "fiesta",
+      "FONSECA, SILVESTRE DANGOND - Cartagena"
+     ],
+     [
+      "radior",
+      "KAYA - Nebesa"
+     ],
+     [
+      "rc",
+      "Skamba gerai!"
+     ],
+     [
+      "relaxfm",
+      "LIETUVIŠKOS MUZIKOS NAMAI"
+     ],
+     [
+      "rockfm",
+      "MUSE - Starlight"
+     ],
+     [
+      "zipfm",
+      "Daugiau muzikos!"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "ETERYJE",
+   "https://api.w.org/",
+   "rfm-art-marquee-track",
+   "rfm-sticky-meta-block"
+  ]
+ },
+ {
+  "key": "xfmradijas",
+  "name": "XFM Radijas",
+  "clicks": 1,
+  "home": "http://xfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "Sondae - Take Over Me\r",
+    "url": "http://88.119.151.74:8001/xfm",
+    "icecast": [
+     [
+      "new XFM",
+      "Unspoken - Higher"
+     ],
+     [
+      "vaikuradijas",
+      "Lauros studija - Apie nai nai nai"
+     ],
+     [
+      "xfm",
+      "Sondae - Take Over Me\r"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "ETERYJE",
+   "api",
+   "https://api.w.org/",
+   "https://challenges.cloudflare.com/turnstile/v0/api.js",
+   "https://radiostation.pro/docs/api/",
+   "https://www.youtube.com/@XFMradijas/playlists",
+   "https://xfm.lt/apie-dangu-ir-zeme/",
+   "track",
+   "xfm-onair",
+   "xfm-onair__label",
+   "xfm-onair__lamp",
+   "xfm-onair__next",
+   "xfm-onair__show",
+   "xfm-onair__time",
+   "xfm-player__meta",
+   "xfm-track",
+   "xfm-track__art",
+   "xfm-track__body",
+   "xfm-track__date",
+   "xfm-track__link",
+   "xfm-track__play",
+   "xfm-track__show",
+   "xfm-track__title",
+   "xfm-tracks",
+   "xfm-tracks__list",
+   "xfm-tracks__more"
+  ]
+ },
+ {
+  "key": "zzzrockzzz",
+  "name": "zzz-rock-zzz",
+  "clicks": 1,
+  "home": "http://www.zzz-rock-zzz.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "",
+    "icy": "billyjoelVEVO - Billy Joel - We Didn't Start the Fire (Official Video)",
+    "url": "https://play.radioking.io/zzz-rock-zzz"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://widget.radioking.io/current-track/build/script.min.js",
+   "https://widget.radioking.io/played-tracks/build/script.min.js",
+   "rk-current-track-widget",
+   "rk-played-tracks-widget"
+  ]
+ },
+ {
+  "key": "radiovilnius",
+  "name": "Radio Vilnius",
+  "clicks": 1,
+  "home": "https://radiovilnius.live/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast",
+    "icy": "Lietuviškos muzikos archyvai - „Sukasi planetos“",
+    "url": "https://transliacija.audiomastering.lt/radiovilnius-mp3",
+    "icecast": [
+     [
+      "guest",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "hq",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "live",
+      null
+     ],
+     [
+      "ogg",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "pure",
+      null
+     ],
+     [
+      "radiovilnius-mp3",
+      "„Sukasi planetos“"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://radiovilnius.live/tag/metal/",
+   "metadata"
+  ]
+ },
+ {
+  "key": "lifechillmusic",
+  "name": "Life Chill Music",
+  "clicks": 1,
+  "home": "https://www.lifechillmusic.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "cc-web/1.6.3",
+    "icy": "Dave Koz - Christmas (Baby Come Home) ft. Haley Reinhart",
+    "url": "https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1"
+   }
+  ],
+  "found": true,
+  "home_err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+ },
+ {
+  "key": "pmrltworldmusicradio",
+  "name": "pmr.lt - world music radio",
+  "clicks": 1,
+  "home": "https://pmr.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Rio Mira - Andarele",
+    "url": "http://pmr.lt/streams/pmr-1"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "mantraradio",
+  "name": "Mantra Radio",
+  "clicks": 1,
+  "home": "https://mantraradio.eu/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "cc-web/1.6.3",
+    "icy": "Bada Haridas - Sadhu Sanga Retreat 2015 - 03",
+    "url": "https://whsh4u-panel.com/proxy/gsedemag?mp=/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "_trackPageview"
+  ]
+ },
+ {
+  "key": "radioznadwilii",
+  "name": "Radio Znad Wilii",
+  "clicks": 1,
+  "home": "https://zw.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "https://zw.lt",
+    "server": "Icecast 2.5.0",
+    "icy": " WIKTORIA KIDA, KSIEGA ZYWIOLOW  OCEANY",
+    "url": "https://plays.zw.lt/zw128"
+   }
+  ],
+  "found": true,
+  "home_err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "key": "pmrlt",
+  "name": "PMR.lt",
+  "clicks": 1,
+  "home": "https://pmr.lt/en",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Rio Mira - Andarele",
+    "url": "https://stream.pmr.lt/pmr.mp3",
+    "icecast": [
+     [
+      "pmr.aac",
+      "Rio Mira - Andarele"
+     ],
+     [
+      "pmr.mp3",
+      "Rio Mira - Andarele"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "lrtklasika",
+  "name": "LRT Klasika",
+  "clicks": 1,
+  "home": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika",
+  "streams": [
+   {
+    "ctype": "application/vnd.apple.mpegurl",
+    "cors": "*",
+    "server": "nginx/1.26.3",
+    "hls": true,
+    "hls_id3": "no-id3",
+    "url": "https://stream-live.lrt.lt/klasika/master.m3u8"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "MetadataBoundary\\",
+   "Next.MetadataOutlet\\",
+   "Next.Metadata\\",
+   "https://apie.lrt.lt",
+   "https://apie.lrt.lt/kontaktai/portalas-kontaktai",
+   "https://apie.lrt.lt/kontaktai/rasykite-mums",
+   "https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai",
+   "https://apie.lrt.lt/privatumo-politika",
+   "https://archyvai.lrt.lt/paveldas/apie\\",
+   "meta\\"
+  ]
+ },
+ {
+  "key": "pmr",
+  "name": "PMR",
+  "clicks": 1,
+  "home": "https://pmr.lt/",
+  "streams": [
+   {
+    "ctype": "audio/aacp",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Rio Mira - Andarele",
+    "url": "https://pmr.lt/streams/pmr-3"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "playradio",
+  "name": "Play Radio",
+  "clicks": 1,
+  "home": "https://n08.radiojar.com/d9cm273ystzuv",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": "Fall Out Boy & Walter Schreifels - Doomsday Generation (Slacker For The Ages) ",
+    "url": "https://n08.radiojar.com/d9cm273ystzuv"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "mazeikiuaidas",
+  "name": "Mažeikių Aidas",
+  "clicks": 1,
+  "home": "",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.2",
+    "icy": "Mazeikiu Aidas",
+    "url": "http://maidas.kli.lt:8000/admin.mp3",
+    "icecast": [
+     [
+      "admin.mp3",
+      "Mazeikiu Aidas"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true
+ },
+ {
+  "key": "rdtk",
+  "name": "Радио RDTK",
+  "clicks": 1,
+  "home": "https://rdtk.me/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.0-kh15",
+    "icy": " - Дмитрий Семёнов - Что происходит внутри русскоязычной общины.mp3",
+    "url": "https://rdtk.out.airtime.pro/rdtk_a"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb0hLevxqe0BYhsawa3tMJqG",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb1HaF_JPiQvg2y8NKbUnN8i",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb1IPje7xQt1Pxk4f6cbcx2z",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb1m4MIhOJNo3qS-QR3Tk5tB",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb1mGM8tTxdNpP0r3lVRrxhy",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb3FvgqttFpFvLnOjCUQF9j3",
+   "https://www.youtube.com/playlist?list=PLCVK_uXQQxb3GwRRA6U33MJobUUyldBDW",
+   "https://youtube.com/playlist?list=PLI5cIBNmNm1o&#038;si=X3HtJ6vcVe5QWOGY"
+  ]
+ },
+ {
+  "key": "positiveimpactradio",
+  "name": "Positive Impact Radio",
+  "clicks": 1,
+  "home": "",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.0-kh22 (Streaming.Center)",
+    "icy": "Shuffle Play of cool mixes: The Rarity Project - Pilgrim of Boon Paradigm",
+    "url": "https://ec6.yesstreaming.net:1215/stream",
+    "icecast": [
+     [
+      "stream",
+      "Shuffle Play of cool mixes: The Rarity Project - Pilgrim of Boon Paradigm"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true
+ },
+ {
+  "key": "manofmlt",
+  "name": "MANO FM LT",
+  "clicks": 1,
+  "home": "http://manofm.lt/new/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Apache/2.4.18 (Ubuntu)",
+    "icy": "MANO FM 94,4 MHz - KAUNO NAUJIENOS",
+    "url": "http://stream.manofm.lt/listen?"
+   }
+  ],
+  "found": true,
+  "home_err": "HTTP Error 404: Not Found"
+ },
+ {
+  "key": "taktasfm",
+  "name": "Taktas FM",
+  "clicks": 1,
+  "home": "https://taktasfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast",
+    "icy": "Žemaitukai - Rinkis mane",
+    "url": "https://c20.radioboss.fm:8752/stream",
+    "icecast": [
+     [
+      "autodj",
+      "Žemaitukai - Rinkis mane"
+     ],
+     [
+      "stream",
+      null
+     ],
+     [
+      "live",
+      "Žemaitukai - Rinkis mane"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/api/listener-games.php",
+   "/api/poll-vote.php",
+   "/apie/?lang=lt",
+   "[data-onair-message-link]",
+   "home-write-onair",
+   "https://c20.radioboss.fm/playlist/752/stream.m3u",
+   "https://c20.radioboss.fm/playlist/752/stream.pls",
+   "onair-actions",
+   "onair-games",
+   "status.onAir",
+   "stickyTrack",
+   "v2-onair",
+   "v2-onair-faces",
+   "v2-onair-link",
+   "v2-onair-text",
+   "v2-track",
+   "v2-track-art",
+   "v2-track-meta",
+   "v2-track-text",
+   "v2-tracks"
+  ]
+ },
+ {
+  "key": "radiomaria",
+  "name": "Radio Maria",
+  "clicks": 1,
+  "home": "https://streamer.marijosradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "",
+    "url": "http://streamer.marijosradijas.lt:8001/marijosradijas.mp3",
+    "icecast": [
+     [
+      "AV_baznycia",
+      null
+     ],
+     [
+      "AV_koplycia",
+      null
+     ],
+     [
+      "dg.mp3",
+      null
+     ],
+     [
+      "marijosradijas.mp3",
+      null
+     ],
+     [
+      "mazoji.mp3",
+      null
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": false,
+  "home_err": "<urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "key": "startfm",
+  "name": "Start FM",
+  "clicks": 1,
+  "home": "https://eteris.startfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)",
+    "url": "https://eteris.startfm.lt/startfm.mp3",
+    "icecast": [
+     [
+      "startfm.m4a",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ],
+     [
+      "startfm.mp3",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ],
+     [
+      "startfm_low.aacp",
+      "﻿Gusto - Disco's Revenge (Mole Hole Radio Edit)"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "mazeikiaifm",
+  "name": "Mazeikiai FM",
+  "clicks": 1,
+  "home": "https://www.facebook.com/Mazeikiai.FM/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.5.0",
+    "icy": "Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile ",
+    "url": "http://91.211.246.42:8000/Mazeikiai",
+    "icecast": [
+     [
+      "Kapsai-HD",
+      "ï»¿Radijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 "
+     ],
+     [
+      "Mazeikiai",
+      "Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile "
+     ],
+     [
+      "XXL-FM",
+      "03. Muzikine premjera Radijo stotis XXL FM"
+     ],
+     [
+      "XXL-FM2",
+      "03. Muzikine premjera Radijo stotis XXL FM"
+     ],
+     [
+      "manofm",
+      "MANO FM 94,4 MHz - KAUNO NAUJIENOS"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_err": "HTTP Error 400: Bad Request"
+ },
+ {
+  "key": "mrplclassics",
+  "name": "MRPL Classics",
+  "clicks": 1,
+  "home": "https://mrpl.babrai.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "openresty",
+    "icy": "Birut&#279; Tamulevi&#269;ien&#279; Gudaityt&#279; - Gra&#382;&#363;s broliukai pasidabin&#303;",
+    "url": "https://mrpl.babrai.com/classics.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/nowplaying",
+   "crypto-meta",
+   "currency-meta",
+   "https://zyghosting.online/api",
+   "market-meta",
+   "mrpl:nowplaying",
+   "player-meta",
+   "usfuel-meta"
+  ]
+ },
+ {
+  "key": "liuteronuradijas",
+  "name": "Liuteronų radijas",
+  "clicks": 1,
+  "home": "https://radijas.liuteronai.lt/public/liuteronu_radijas",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "Gieda ansamblis „Adoremus“, vadovė Renata Kreimerė - Mergelės vardas buvo Marija (Gabriel’s Message)",
+    "url": "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/static/vite_dist/functions-dataTable-useApiItemProvider-DgdmcE5t.js",
+   "/static/vite_dist/useApi-MvYx6ZdH-Dt2ulf6N.js",
+   "/static/vite_dist/useApiRouter-CAe0Aw1s.js",
+   "/static/vite_dist/useNowPlaying-B9kZV7bp.js",
+   "Playlist",
+   "\\/api\\/station\\/1\\/requests",
+   "\\/public\\/liuteronu_radijas\\/playlist.pls",
+   "apiCsrf",
+   "downloadPlaylistUri",
+   "now-playing",
+   "nowPlayingProps",
+   "showPlaylistButton",
+   "showTrackProgress"
+  ]
+ },
+ {
+  "key": "europeanhitradio",
+  "name": "European Hit Radio",
+  "clicks": 1,
+  "home": "https://europeanhitradio.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "Tate McRae - Housewife /2026.10/",
+    "url": "https://stream.ehr.lt:8443/ehr",
+    "icecast": [
+     [
+      "ehr",
+      "Tate McRae - Housewife /2026.10/"
+     ],
+     [
+      "superfm",
+      "Anne-Marie - 2002 /2018.04/"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "/_astro/TrackFeedback.astro_astro_type_script_index_0_lang.C-wyPoI5.js"
+  ]
+ },
+ {
+  "key": "utenosradijas",
+  "name": "Utenos Radijas",
+  "clicks": 1,
+  "home": "https://utenosradijas.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "Leona Lewis - One More Sleep",
+    "url": "https://gyvai.ursrv.eu/stream",
+    "icecast": [
+     [
+      "stream",
+      "Leona Lewis - One More Sleep"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "bar-track",
+   "recent-tracks",
+   "show-onair"
+  ]
+ },
+ {
+  "key": "mantinhodancepulsefm",
+  "name": "Mantinho Dance Pulse FM",
+  "clicks": 1,
+  "home": "https://mantinhodancepulsefm.com/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "*",
+    "server": "nginx",
+    "icy": "James Hype - 1000 Track DJ Set - World Record Attempt - Project 1000",
+    "url": "https://mira.streamerr.co/listen/mantinhodancepulsefm/radio.aac"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "api",
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "https://mira.streamerr.co/api/nowplaying/25",
+   "https://open.spotify.com/track/1WZUnKBvBoW077Itlm2wRd?si=b82f1fcc2fea4716",
+   "metadata",
+   "proradio-itemmetas",
+   "proradio-onair-tag",
+   "proradio-onair-tag--next",
+   "proradio_widgets-onair-2",
+   "qtmplayer-playlist",
+   "qtmplayer-playlist-large",
+   "qtmplayer-playlistcontainer",
+   "qtmplayer-track-minicue",
+   "qtmplayer-trackitem",
+   "qtmplayerTrackAdv",
+   "qtmplayerTrackControl",
+   "qtmplayer__playlistbtn",
+   "qtmplayer__playlistmaster",
+   "qtmplayer__track",
+   "qtmplayer__trackcontainer",
+   "qtmplayer__vtrack",
+   "track"
+  ]
+ },
+ {
+  "key": "topfmlt",
+  "name": "TOP FM LT",
+  "clicks": 0,
+  "home": "https://topfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "Fran Ares & ADMRO - HOUSE NATION",
+    "url": "https://radio.topfm.lt/listen/topfm/topfm-320"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "apie",
+   "img-slider-track",
+   "modalSliderTrack",
+   "on-air-strip",
+   "player-meta",
+   "player-meta-text"
+  ]
+ },
+ {
+  "key": "manofm",
+  "name": "Mano FM",
+  "clicks": 0,
+  "home": "http://klausyk.manofm.lt:8000/Icecast2",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.2",
+    "icy": "MANO FM 94,4 MHz - KAUNO NAUJIENOS",
+    "url": "http://klausyk.manofm.lt:8000/Icecast2",
+    "icecast": [
+     [
+      "Icecast2",
+      "MANO FM 94,4 MHz - KAUNO NAUJIENOS"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "radijomusikii",
+  "name": "Radijo Musikii",
+  "clicks": 0,
+  "home": "https://www.radijo-musikii.net/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "",
+    "url": "https://stream.radijo-musikii.net/radio/8000/radio.mp3"
+   }
+  ],
+  "found": false,
+  "home_hits": []
+ },
+ {
+  "key": "radiomoon",
+  "name": "RADIO MOON",
+  "clicks": 0,
+  "home": "http://193.70.34.27:20330/kdime",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "",
+    "icy": null,
+    "url": "http://193.70.34.27:20330/kdime"
+   }
+  ],
+  "found": false,
+  "home_hits": []
+ },
+ {
+  "key": "radijostotisradio3",
+  "name": "Radijo stotis Radio3",
+  "clicks": 0,
+  "home": "https://radio3.tv3.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "",
+    "icy": "",
+    "url": "https://stream.rcs.revma.com/8cwskd80zxcwv"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "CONSENT_API_READY",
+   "live-track-rating",
+   "liveTrackInfo",
+   "stickyTrackInfo",
+   "top-tracks-grid",
+   "topTracks",
+   "track-info",
+   "track-list",
+   "track-title",
+   "trackArtist",
+   "trackHistory",
+   "trackModal",
+   "trackTitle"
+  ]
+ },
+ {
+  "key": "draugystesradijas",
+  "name": "Draugystės radijas",
+  "clicks": 0,
+  "home": "",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.0-kh15-ac1",
+    "icy": "Palėpių vaikai - Nelauk,nesulauksi",
+    "url": "http://213.226.189.174:8000/radio.mp3",
+    "icecast": [
+     [
+      "radio.mp3",
+      "Nelauk,nesulauksi"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true
+ },
+ {
+  "key": "jazzfm",
+  "name": "Jazz FM",
+  "clicks": 0,
+  "home": "https://jazzfm.lt/",
+  "streams": [
+   {
+    "ctype": "application/vnd.apple.mpegurl",
+    "cors": "*",
+    "server": "WowzaStreamingEngine/4.7.7",
+    "hls": true,
+    "hls_id3": "no-id3 (ID3 hdr)",
+    "url": "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "https://api.w.org/"
+  ]
+ },
+ {
+  "key": "coolradio",
+  "name": "COOL RADIO",
+  "clicks": 0,
+  "home": "https://stations.radioboss.fm/r/coolradio",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast",
+    "icy": "Alessia Cara - Scars To Your Beautiful",
+    "url": "https://c34.radioboss.fm:9058/stream",
+    "icecast": [
+     [
+      "autodj",
+      "Alessia Cara - Scars To Your Beautiful"
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "enableLinkTracking",
+   "https://www.djsoft.net/api/process_data",
+   "setTrackerUrl",
+   "trackPageView"
+  ]
+ },
+ {
+  "key": "radijostotisfm99",
+  "name": "Radijo stotis FM99",
+  "clicks": 0,
+  "home": "https://fm99.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "nginx/1.20.1",
+    "icy": "REKLAMA",
+    "url": "https://securestream.casthost.net:8617/fm99",
+    "icecast": [
+     [
+      "fm99",
+      "REKLAMA"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://challenges.cloudflare.com/turnstile/v0/api.js",
+   "https://fm99.lt/apie-mus/",
+   "https://fm99.lt/apie-mus/kontaktai/",
+   "https://fm99.lt/apie-mus/reklama/",
+   "mc4wp-forms-api-js",
+   "metadata",
+   "now_playing"
+  ]
+ },
+ {
+  "key": "patejagoradijas",
+  "name": "Patejago Radijas",
+  "clicks": 0,
+  "home": "https://www.patejago.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "RUSLANAS KIRILKINAS - JEI GALI, ATLEISK",
+    "url": "https://radio.patejago.lt/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "apie",
+   "dabar-eteryje",
+   "hero-meta",
+   "index.php#apie",
+   "meta",
+   "rb-track",
+   "track-artist",
+   "track-name"
+  ]
+ },
+ {
+  "key": "radijoklubas",
+  "name": "Radijo Klubas",
+  "clicks": 0,
+  "home": "https://www.didzdvaris.lt/radijo-klubas/",
+  "streams": [
+   {
+    "ctype": "audio/aac",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "",
+    "url": "http://didzdvaris.vinlita.lt:8009/stream.aac",
+    "icecast": [
+     [
+      "stream.aac",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "api",
+   "fusion-meta-info",
+   "fusion-single-line-meta",
+   "https://api.w.org/",
+   "https://www.didzdvaris.lt/informacija-apie-komisijas-ir-darbo-grupes/",
+   "https://www.didzdvaris.lt/kontaktai/apie-gimnazija/",
+   "https://www.didzdvaris.lt/puslapio-struktura/"
+  ]
+ },
+ {
+  "key": "autopostasradio",
+  "name": "AUTOPOSTAS RADIO",
+  "clicks": 0,
+  "home": "https://autopostas.lt/radijas2/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "nginx",
+    "icy": "Sonny Fodera - Sonny Fodera & Jazzy - All This Time [Official Lyric Video]",
+    "url": "https://185.80.131.47/listen/autopostas/radio.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://autopostas.lt/apie-mus/",
+   "navigator.doNotTrack==="
+  ]
+ },
+ {
+  "key": "criminaltribe",
+  "name": "Criminal Tribe",
+  "clicks": 0,
+  "home": "",
+  "streams": [
+   {
+    "err": "HTTP Error 403: Forbidden",
+    "url": "https://live.leproradio.com/criminal.ogg"
+   }
+  ],
+  "found": false
+ },
+ {
+  "key": "fredfilmradio24lietuviukalba",
+  "name": "Fred Film Radio-24 lietuvių kalba",
+  "clicks": 0,
+  "home": "https://www.fred.fm/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "cc-web/1.6.3",
+    "icy": "2020 VENICE 27 TIMES CINEMA - Pijus Mačiulskis - Lietuva",
+    "url": "https://s10.webradio-hosting.com/proxy/fredradiolt/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "ai-track",
+   "ai_tcfapi_found=!0,",
+   "api",
+   "data-ai-tracking",
+   "fallback-tracking",
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "meta",
+   "qtmplayer-playlist",
+   "qtmplayer-playlistcontainer",
+   "qtmplayer-track-minicue",
+   "qtmplayer-trackitem",
+   "qtmplayerTrackAdv",
+   "qtmplayerTrackControl",
+   "qtmplayer__playlistbtn",
+   "qtmplayer__playlistmaster",
+   "qtmplayer__track",
+   "qtmplayer__trackcontainer",
+   "qtmplayer__vtrack",
+   "track"
+  ]
+ },
+ {
+  "key": "frquenceprotestante",
+  "name": "Fréquence Protestante",
+  "clicks": 0,
+  "home": "https://frequenceprotestante.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast",
+    "icy": "",
+    "url": "https://freqpro.streamakaci.com/frequenceprotestante.mp3"
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "allowTracking",
+   "apiUrl",
+   "api_nonce",
+   "buy_track",
+   "download_track",
+   "https://api.w.org/",
+   "https://frequenceprotestante.com/wp-content/plugins/mailchimp-for-woocommerce/blocks/build/pixel-tracking.js?ver=ab97fb72a1cb3221f208",
+   "https://frequenceprotestante.com/wp-content/plugins/mailchimp-for-woocommerce/public/js/mailchimp-woocommerce-pixel-tracking.js?ver=6.4",
+   "https://meet.jit.si/external_api.js?ver=5.1.2",
+   "https://player.audiomeans.fr/player-v2/linterview-culturelle-2ff4da0a/episodes/59f723f5-66dd-4d62-bb7c-20776c3ea808?mp=0&amp;leadin=0&amp;embed=0&amp;",
+   "https://tracker.metricool.com/resources/be.js",
+   "jeg_meta_date",
+   "jeg_post_meta",
+   "mailchimp-woocommerce-pixel-tracking-blocks-js",
+   "mailchimp-woocommerce-pixel-tracking-js",
+   "mailchimp-woocommerce-pixel-tracking-js-extra",
+   "mc4wp-forms-api-js",
+   "open_track_lyrics",
+   "toggle_track_repeat",
+   "{&quot;accord&quot;:&quot;no&quot;,&quot;bottom_nav&quot;:&quot;no&quot;,&quot;cal_id&quot;:&quot;&quot;,&quot;cal_init_nonajax&quot;:&quot;no&quot;,&"
+  ]
+ },
+ {
+  "key": "rockradio",
+  "name": "Rock Radio",
+  "clicks": 0,
+  "home": "https://rockradio.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Unknown - Cafe del Mar Chill Luxury Lounge",
+    "url": "http://65.21.202.84:8026/stream",
+    "icecast": [
+     [
+      "autodj",
+      "Unknown - Cafe del Mar Chill Luxury Lounge"
+     ],
+     [
+      "live",
+      null
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_err": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "key": "radioaudiomasteringlt",
+  "name": "radio.audiomastering.lt",
+  "clicks": 0,
+  "home": "https://radio.audiomastering.lt/",
+  "streams": [
+   {
+    "ctype": "audio/ogg",
+    "cors": "",
+    "server": "Icecast",
+    "icy": null,
+    "url": "https://transliacija.audiomastering.lt/pure",
+    "icecast": [
+     [
+      "guest",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "hq",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "live",
+      null
+     ],
+     [
+      "ogg",
+      "Neck Funk (feat. Saxxon & Balistik)"
+     ],
+     [
+      "pure",
+      null
+     ],
+     [
+      "radiovilnius-mp3",
+      "„Sukasi planetos“"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": false,
+  "home_hits": [
+   "on_air.php"
+  ]
+ },
+ {
+  "key": "tau",
+  "name": "Tau",
+  "clicks": 0,
+  "home": "http://www.tau.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.3.2",
+    "icy": "ENISA - BLAME IT ON ME",
+    "url": "http://radijas.tau.lt:8000/stream"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "_trackPageview",
+   "https://www.jaunareklama.lt/lt/internetiniu-svetainiu-puslapiu-kurimas.htm",
+   "https://www.tau.lt/lt/apie-mus.htm",
+   "https://www.tau.lt/lt/apie-mus/brandbook.htm",
+   "https://www.tau.lt/lt/apie-mus/musu-veikla.htm",
+   "https://www.tau.lt/lt/apie-mus/privatumo-politika.htm",
+   "lt/apie-mus/brandbook.htm",
+   "lt/apie-mus/privatumo-politika.htm",
+   "playlist",
+   "playlist__list_links",
+   "playlist__list_txt",
+   "playlist__url_all"
+  ]
+ },
+ {
+  "key": "radiofiesta",
+  "name": "Radio Fiesta",
+  "clicks": 0,
+  "home": "https://radiofiesta.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.4.4",
+    "icy": "FONSECA, SILVESTRE DANGOND - Cartagena",
+    "url": "https://stream2.radiofiesta.lt/rfs128.mp3"
+   }
+  ],
+  "found": true,
+  "home_hits": []
+ },
+ {
+  "key": "kapsai",
+  "name": "Kapsai",
+  "clicks": 0,
+  "home": "https://www.facebook.com/radijaskapsai/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "Icecast 2.5.0",
+    "icy": "﻿Radijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 ",
+    "url": "http://91.211.246.42:8000/Kapsai-HD",
+    "icecast": [
+     [
+      "Kapsai-HD",
+      "ï»¿Radijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 "
+     ],
+     [
+      "Mazeikiai",
+      "Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile "
+     ],
+     [
+      "XXL-FM",
+      "03. Muzikine premjera Radijo stotis XXL FM"
+     ],
+     [
+      "XXL-FM2",
+      "03. Muzikine premjera Radijo stotis XXL FM"
+     ],
+     [
+      "manofm",
+      "MANO FM 94,4 MHz - KAUNO NAUJIENOS"
+     ]
+    ],
+    "icecast_cors": "*"
+   }
+  ],
+  "found": true,
+  "home_err": "HTTP Error 400: Bad Request"
+ },
+ {
+  "key": "kelyjeklaipeda",
+  "name": "Kelyje Klaipėda ",
+  "clicks": 0,
+  "home": "https://www.radijaskelyje.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.4.4",
+    "icy": "Kelyje Klaipeda",
+    "url": "http://212.95.45.82:8024/stream",
+    "icecast": [
+     [
+      "live",
+      "Kelyje Klaipeda"
+     ],
+     [
+      "stream",
+      null
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "floatingButtonsClickTracking",
+   "https://api.w.org/",
+   "https://radijaskelyje.lt/apie-mus/",
+   "https://radijaskelyje.lt/mabs/onair.php?station=",
+   "metadataInterval",
+   "zemelapis"
+  ]
+ },
+ {
+  "key": "geras2fm",
+  "name": "Geras2 FM",
+  "clicks": 0,
+  "home": "http://www.gerasfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Lupe Fiasco - Superstar (Feat. Matthew Santos)",
+    "url": "https://stream.goldfm.lt/gerasfm.mp3",
+    "icecast": [
+     [
+      "gerasfm.aac",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "gerasfm.mp3",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "goldfm.aac",
+      "Falco - Der Kommissar"
+     ],
+     [
+      "goldfm.mp3",
+      "Falco - Der Kommissar"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "apiSettings",
+   "apie-mus",
+   "http://www.gerasfm.lt/#apie-mus",
+   "http://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.cache.js?ver=6.3.15",
+   "http://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.js?ver=6.3.15",
+   "http://www.gerasfm.lt/wp-content/plugins/lbg-audio6-html5-shoutcast_history/audio6_html5_radio_history/js/lastfm.api.md5.js?ver=6.3.15",
+   "https://api.w.org/",
+   "lbg-lastfm_api-js",
+   "lbg-lastfm_api_cache-js",
+   "lbg-lastfm_api_md5-js"
+  ]
+ },
+ {
+  "key": "goldfm",
+  "name": "Gold FM",
+  "clicks": 0,
+  "home": "http://goldfm.lt/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "",
+    "server": "Icecast 2.5.0",
+    "icy": "Falco - Der Kommissar",
+    "url": "https://stream.goldfm.lt/goldfm.mp3",
+    "icecast": [
+     [
+      "gerasfm.aac",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "gerasfm.mp3",
+      "Lupe Fiasco - Superstar (Feat. Matthew Santos)"
+     ],
+     [
+      "goldfm.aac",
+      "Falco - Der Kommissar"
+     ],
+     [
+      "goldfm.mp3",
+      "Falco - Der Kommissar"
+     ]
+    ],
+    "icecast_cors": ""
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "https://api.w.org/",
+   "https://goldfm.lt/apie-mus/",
+   "https://goldfm.lt/wp-content/themes/radio-gold-fm/js/mep-feature-playlist.js?ver=1",
+   "mep-feature-playlist-js-js"
+  ]
+ },
+ {
+  "key": "powerlt",
+  "name": "Power LT",
+  "clicks": 0,
+  "home": "https://powerradio.yourwebsitespace.com/",
+  "streams": [
+   {
+    "ctype": "audio/mpeg",
+    "cors": "*",
+    "server": "",
+    "icy": "Benny Blanco, BTS, Snoop Dogg - Bad Decisions (Ayur Tsyrenov DFM Remix)",
+    "url": "http://cast1.my-control-panel.com:8527/;",
+    "shoutcast": "Ember Island - Need You (D!Avolo Remix)"
+   }
+  ],
+  "found": true,
+  "home_hits": [
+   "cc_recenttracks_list",
+   "http://panel5.serverhostingcenter.com:2199/system/recenttracks.js",
+   "https://cast1.asurahosting.com:2199/system/recenttracks.js"
+  ]
+ }
+]

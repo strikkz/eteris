@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://startfm.lt/">
+  <meta name="description" content="START FM 94.2 – Vilniaus universiteto radijas. Klausykis gyvai internetu, laidų archyvas ir eterio kamera.">
+  <title>START FM 94.2</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0a0a;
+      --surface: #111;
+      --border: #222;
+      --green: #1dff8c;
+      --text: #fff;
+      --muted: #666;
+      --player-h: 90px;
+    }
+
+    html { background: var(--bg); }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Barlow', sans-serif;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-y: auto;
+      overflow-x: hidden;
+      overscroll-behavior-y: auto;
+      display: flex;
+      flex-direction: column;
+      padding-top: var(--player-h);
+    }
+
+    /* ── MAIN (logo + buttons) ── */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Logo centred in remaining space */
+    .logo-area {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-area img {
+      width: min(80vw, 320px);
+      max-height: 28vh;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 4px 32px rgba(29,255,140,0.10));
+      cursor: pointer;
+      transition: opacity 0.12s;
+    }
+    .logo-area img:hover { opacity: 0.85; }
+    .logo-area img:active { opacity: 0.7; }
+
+    /* Buttons stacked at bottom */
+    .btn-area {
+      padding: 0 1rem max(1.25rem, env(safe-area-inset-bottom, 1.25rem));
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    /* ── ACTION BUTTONS ── */
+    .action-btn {
+      width: 100%;
+      padding: 1.4rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(1.3rem, 5vw, 1.6rem);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      transition: background 0.12s, border-color 0.12s, color 0.12s;
+    }
+    .action-btn svg { width: 22px; height: 22px; fill: var(--muted); flex-shrink: 0; transition: fill 0.12s; }
+    .action-btn .btn-arrow { margin-left: auto; fill: var(--border); width: 18px; height: 18px; }
+    .action-btn:hover { background: var(--green); border-color: var(--green); color: #000; }
+    .action-btn:hover svg { fill: #000; }
+
+    /* ── TOP PLAYER BAR ── */
+    .top-player {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+    }
+
+    .now-playing-strip {
+      background: var(--green);
+      height: var(--player-h);
+      display: flex;
+      align-items: center;
+      gap: 0;
+      position: relative;
+    }
+
+    /* Play button — large like LibreTime */
+    .play-btn {
+      width: var(--player-h);
+      height: var(--player-h);
+      background: var(--green);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: opacity 0.12s;
+    }
+    .play-btn:hover { opacity: 0.82; }
+    .play-btn:active { opacity: 0.65; }
+    .play-btn svg { width: 36px; height: 36px; fill: #000; }
+    .play-btn .icon-pause { display: none; }
+    .play-btn.playing .icon-play { display: none; }
+    .play-btn.playing .icon-pause { display: block; }
+
+    /* Now-playing text block */
+    .np-text {
+      flex: 1;
+      min-width: 0;
+      padding: 0 0.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.15rem;
+      overflow: hidden;
+    }
+    .np-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(0,0,0,0.5);
+    }
+    .np-ticker-wrap {
+      overflow: hidden;
+      width: 100%;
+    }
+    .np-track {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1rem, 4vw, 1.25rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #000;
+      display: inline-flex;
+      flex-wrap: nowrap;
+    }
+    .np-track.scrolling {
+      will-change: transform;
+    }
+    .np-seg {
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-right: 3rem;
+    }
+
+    /* Live dot */
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #000;
+      opacity: 0.2;
+      transition: opacity 0.3s;
+      margin-right: 0.5rem;
+      flex-shrink: 0;
+    }
+    .live-dot.on { opacity: 1; animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    /* Volume button + popup */
+    .vol-wrap {
+      position: relative;
+      flex-shrink: 0;
+    }
+    .vol-btn {
+      width: var(--player-h);
+      height: var(--player-h);
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .vol-btn svg { width: 24px; height: 24px; fill: rgba(0,0,0,0.6); transition: fill 0.12s; }
+    .vol-btn:hover svg, .vol-btn.active svg { fill: #000; }
+    .vol-btn.muted svg.icon-vol-on  { display: none; }
+    .vol-btn:not(.muted) svg.icon-vol-off { display: none; }
+
+    .vol-popup {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 50%;
+      background: #000;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+      width: 56px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.15s, transform 0.15s;
+      transform: translateX(-50%) translateY(-6px);
+      z-index: 300;
+    }
+    .vol-popup.open {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(-50%) translateY(0);
+    }
+    .vol-popup-pct {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      color: var(--green);
+    }
+    .vol-slider-wrap {
+      position: relative;
+      width: 8px;
+      height: 110px;
+    }
+    input[type="range"].vol-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 110px;
+      height: 8px;
+      margin: 0;
+      border-radius: 4px;
+      background: var(--border);
+      outline: none;
+      cursor: pointer;
+      transform: translate(-50%, -50%) rotate(-90deg);
+      transform-origin: center center;
+    }
+    input[type="range"].vol-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--green);
+      cursor: pointer;
+      box-shadow: 0 0 0 4px rgba(29,255,140,0.15);
+    }
+    input[type="range"].vol-slider::-moz-range-thumb {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--green);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0 0 4px rgba(29,255,140,0.15);
+    }
+
+    /* ── MODALS ── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      padding: 0;
+    }
+    .modal-backdrop.open { opacity: 1; pointer-events: all; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px 12px 0 0;
+      width: 100%;
+      max-width: 860px;
+      display: flex;
+      flex-direction: column;
+      transform: translateY(40px);
+      transition: transform 0.24s cubic-bezier(.22,.61,.36,1);
+      max-height: 90vh;
+    }
+    .modal-backdrop.open .modal { transform: translateY(0); }
+
+    /* Camera modal */
+    #modal-camera {
+      align-items: center;
+      padding: 1rem;
+    }
+    #modal-camera .modal {
+      border-radius: 12px;
+      height: auto;
+      max-height: none;
+      width: 100%;
+      max-width: min(95vw, 1100px);
+    }
+
+    @media (min-width: 640px) {
+      .modal-backdrop { align-items: center; padding: 1.5rem; }
+      .modal { border-radius: 12px; max-height: 88vh; }
+      #modal-camera { padding: 1.5rem; }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .modal-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .modal-close {
+      -webkit-appearance: none;
+      appearance: none;
+      background: var(--border);
+      border: none;
+      color: var(--text);
+      cursor: pointer;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.12s;
+      flex-shrink: 0;
+    }
+    .modal-close svg {
+      width: 14px;
+      height: 14px;
+      display: block;
+    }
+    .modal-close:hover { background: #444; }
+
+    #modal-camera .modal-body {
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 16 / 9;
+      border-radius: 0 0 12px 12px;
+    }
+    #modal-camera .modal-body iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* Recordings modal */
+    #modal-recordings .modal-body {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      flex: 1;
+    }
+    .mc-player-wrap {
+      flex-shrink: 0;
+      border-bottom: 1px solid var(--border);
+      display: none;
+    }
+    .mc-player-wrap.active {
+      display: block;
+    }
+    .mc-player-wrap iframe {
+      width: 100%;
+      height: 120px;
+      border: none;
+      display: block;
+    }
+    .mc-list {
+      overflow-y: auto;
+      flex: 1;
+    }
+    .mc-list::-webkit-scrollbar { width: 4px; }
+    .mc-list::-webkit-scrollbar-track { background: transparent; }
+    .mc-list::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .mc-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.1s;
+    }
+    .mc-item:hover { background: var(--border); }
+    .mc-item.active { border-left: 3px solid var(--green); padding-left: calc(1.25rem - 3px); }
+    .mc-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 4px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--border);
+    }
+    .mc-info { flex: 1; min-width: 0; }
+    .mc-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mc-meta {
+      font-size: 0.65rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      margin-top: 0.2rem;
+    }
+    .mc-play-icon { fill: var(--muted); width: 16px; height: 16px; flex-shrink: 0; }
+    .mc-item.active .mc-play-icon { fill: var(--green); }
+
+    .mc-loading, .mc-error {
+      padding: 2rem 1.25rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP PLAYER BAR -->
+  <div class="top-player" data-nosnippet>
+    <div class="now-playing-strip">
+      <!-- Play/Pause -->
+      <button class="play-btn" id="play-btn" aria-label="Groti / Stabdyti">
+        <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24"><path d="M6 19h4V5H6zm8-14v14h4V5z"/></svg>
+      </button>
+      <!-- Now playing text -->
+      <div class="np-text">
+        <span class="np-label">DABAR ETERYJE</span>
+        <div class="np-ticker-wrap">
+          <span class="np-track" id="np-track">START FM 94.2</span>
+        </div>
+      </div>
+      <!-- Live dot -->
+      <span class="live-dot" id="live-dot"></span>
+      <!-- Volume -->
+      <div class="vol-wrap">
+        <button class="vol-btn" id="vol-btn" aria-label="Garsumas">
+          <svg class="icon-vol-on" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77 0-4.28-2.99-7.86-7-8.77z"/></svg>
+          <svg class="icon-vol-off" viewBox="0 0 24 24"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+        </button>
+        <div class="vol-popup" id="vol-popup">
+          <span class="vol-popup-pct" id="vol-pct">80%</span>
+          <div class="vol-slider-wrap">
+            <input type="range" class="vol-slider" id="volume" min="0" max="100" value="80">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main>
+    <!-- Logo centred -->
+    <div class="logo-area">
+      <img id="main-logo" src="./startfm_logo.png" alt="START FM 94.2" role="button" aria-label="Groti / Stabdyti">
+    </div>
+
+    <!-- Buttons at bottom -->
+    <div class="btn-area">
+      <button class="action-btn" onclick="openModal('modal-camera')">
+        <svg viewBox="0 0 24 24"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+        STUDIJOS KAMERA
+        <svg class="btn-arrow" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+      </button>
+      <button class="action-btn" onclick="openModal('modal-recordings')">
+        <svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6zm-2 16a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+        Laidų įrašai
+        <svg class="btn-arrow" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <!-- CAMERA MODAL -->
+  <div class="modal-backdrop" id="modal-camera" onclick="backdropClose(event,'modal-camera')">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">STUDIJOS KAMERA</span>
+        <button class="modal-close" onclick="closeModal('modal-camera')" aria-label="Uždaryti">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <iframe id="camera-iframe" src="" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- RECORDINGS MODAL -->
+  <div class="modal-backdrop" id="modal-recordings" onclick="backdropClose(event,'modal-recordings')">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">LAIDŲ ĮRAŠAI</span>
+        <button class="modal-close" onclick="closeModal('modal-recordings')" aria-label="Uždaryti">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="mc-player-wrap" id="mc-player-wrap">
+          <iframe id="mixcloud-iframe" src="" frameborder="0" allow="autoplay"></iframe>
+        </div>
+        <div class="mc-list" id="mc-list">
+          <div class="mc-loading" id="mc-loading">KRAUNAMA...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="stream" preload="none"></audio>
+
+  <script>
+    // ── AUDIO PLAYER ──
+    const audio     = document.getElementById('stream');
+    const playBtn   = document.getElementById('play-btn');
+    const volBtn    = document.getElementById('vol-btn');
+    const volPopup  = document.getElementById('vol-popup');
+    const volSlider = document.getElementById('volume');
+    const volPct    = document.getElementById('vol-pct');
+    const liveDot   = document.getElementById('live-dot');
+    const STREAM    = 'https://eteris.startfm.lt/startfm.m4a';
+
+    // ── MEDIA SESSION (Android/lock-screen media widget) ──
+    let msArtist = 'START FM 94.2';
+    let msTitle  = 'Tiesioginė transliacija';
+
+    function updateMediaSession() {
+      if (!('mediaSession' in navigator)) return;
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: msTitle,
+        artist: msArtist,
+        album: 'START FM 94.2',
+        artwork: [
+          { src: '/android-chrome-192x192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+    }
+
+    if ('mediaSession' in navigator) {
+      updateMediaSession();
+      navigator.mediaSession.setActionHandler('play',  togglePlay);
+      navigator.mediaSession.setActionHandler('pause', togglePlay);
+      navigator.mediaSession.setActionHandler('stop',  togglePlay);
+    }
+
+    function togglePlay() {
+      if (audio.paused) {
+        audio.src = STREAM;
+        audio.play();
+        playBtn.classList.add('playing');
+        liveDot.classList.add('on');
+        if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+      } else {
+        audio.pause();
+        audio.src = '';
+        playBtn.classList.remove('playing');
+        liveDot.classList.remove('on');
+        if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
+      }
+    }
+    playBtn.addEventListener('click', togglePlay);
+    document.getElementById('main-logo').addEventListener('click', togglePlay);
+    audio.addEventListener('playing', () => { playBtn.classList.add('playing'); liveDot.classList.add('on'); });
+    audio.addEventListener('pause',   () => { playBtn.classList.remove('playing'); liveDot.classList.remove('on'); });
+    audio.addEventListener('error',   () => { playBtn.classList.remove('playing'); liveDot.classList.remove('on'); });
+
+    // ── VOLUME ──
+    audio.volume = 0.8;
+
+    volBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const isOpen = volPopup.classList.toggle('open');
+      volBtn.classList.toggle('active', isOpen);
+    });
+    document.addEventListener('click', () => {
+      volPopup.classList.remove('open');
+      volBtn.classList.remove('active');
+    });
+    volPopup.addEventListener('click', e => e.stopPropagation());
+
+    function applyVol() {
+      const v = +volSlider.value;
+      audio.volume = v / 100;
+      audio.muted = false;
+      volPct.textContent = v + '%';
+      paintSlider(v);
+      volBtn.classList.toggle('muted', v === 0);
+    }
+    volSlider.addEventListener('input', applyVol);
+    volSlider.addEventListener('change', applyVol);
+
+    function paintSlider(v) {
+      const p = v + '%';
+      volSlider.style.background =
+        `linear-gradient(to right, #1dff8c 0%, #1dff8c ${p}, #333 ${p}, #333 100%)`;
+    }
+    paintSlider(80);
+
+    // ── NOW PLAYING ──
+    // Conveyor-belt ticker: titles are queued as separate segments and only
+    // ever appended at the tail, so a new track slides in after the current
+    // one (and its gap) instead of snapping the scroll position back to 0.
+    let _rafId = null;
+    let _pos = 0;
+    let _queue = [];        // segment <span> elements currently in the DOM
+    let lastQueuedTitle = null;
+    let pendingTitle = null;
+
+    function segWidth(seg) {
+      return seg.getBoundingClientRect().width;
+    }
+
+    function makeSeg(text) {
+      const seg = document.createElement('span');
+      seg.className = 'np-seg';
+      seg.textContent = text;
+      return seg;
+    }
+
+    function ensureBuffer(el, wrap) {
+      let total = _queue.reduce((sum, seg) => sum + segWidth(seg), 0);
+      while (total - _pos < wrap.offsetWidth * 2) {
+        const text = (pendingTitle && pendingTitle !== lastQueuedTitle) ? pendingTitle : lastQueuedTitle;
+        pendingTitle = null;
+        const seg = makeSeg(text);
+        el.appendChild(seg);
+        _queue.push(seg);
+        lastQueuedTitle = text;
+        total += segWidth(seg);
+      }
+    }
+
+    function tick() {
+      const el = document.getElementById('np-track');
+      const wrap = el.parentElement;
+      _pos += 0.22;
+      ensureBuffer(el, wrap);
+      while (_queue.length > 1 && _pos >= segWidth(_queue[0])) {
+        _pos -= segWidth(_queue[0]);
+        el.removeChild(_queue[0]);
+        _queue.shift();
+      }
+      el.style.transform = 'translateX(' + (-_pos) + 'px)';
+      _rafId = requestAnimationFrame(tick);
+    }
+
+    function initTicker(text) {
+      const el = document.getElementById('np-track');
+      const wrap = el.parentElement;
+      cancelAnimationFrame(_rafId);
+      el.innerHTML = '';
+      el.style.transform = '';
+      el.classList.remove('scrolling');
+      _pos = 0;
+      _queue = [];
+      pendingTitle = null;
+
+      const seg = makeSeg(text);
+      el.appendChild(seg);
+      _queue.push(seg);
+      lastQueuedTitle = text;
+
+      requestAnimationFrame(() => {
+        if (segWidth(seg) > wrap.offsetWidth) {
+          el.classList.add('scrolling');
+          _rafId = requestAnimationFrame(tick);
+        }
+      });
+    }
+
+    function setTrack(text) {
+      const el = document.getElementById('np-track');
+      if (lastQueuedTitle === null || !el.classList.contains('scrolling')) {
+        initTicker(text);
+        return;
+      }
+      if (text === lastQueuedTitle || text === pendingTitle) return;
+      pendingTitle = text;
+    }
+
+    let currentTrackTitle = '';
+    function fetchTrack() {
+      fetch('https://eteris.startfm.lt/status-json.xsl')
+        .then(r => r.json())
+        .then(data => {
+          const sources = [].concat(data?.icestats?.source || []);
+          const src = sources.find(s => s.listenurl && s.listenurl.includes('.mp3')) || sources[0];
+          if (!src) return;
+          const title = (src.title || '').replace(/^﻿/, '').trim();
+          if (title && title !== currentTrackTitle) {
+            currentTrackTitle = title;
+            setTrack(title);
+
+            const parts = title.split(' - ');
+            if (parts.length > 1) {
+              msArtist = parts[0].trim();
+              msTitle  = parts.slice(1).join(' - ').trim();
+            } else {
+              msArtist = 'START FM 94.2';
+              msTitle  = title;
+            }
+            updateMediaSession();
+          }
+        }).catch(() => {});
+    }
+    fetchTrack();
+    setInterval(fetchTrack, 15000);
+
+    // ── RECORDINGS (Mixcloud) ──
+    let mcLoaded = false;
+    let activeKey = null;
+
+    function loadMixcloud() {
+      if (mcLoaded) return;
+      mcLoaded = true;
+      fetch('https://api.mixcloud.com/startfmvilnius/cloudcasts/?limit=30')
+        .then(r => r.json())
+        .then(data => {
+          const list = document.getElementById('mc-list');
+          list.innerHTML = '';
+          if (!data.data || !data.data.length) {
+            list.innerHTML = '<div class="mc-error">NERASTA ĮRAŠŲ</div>';
+            return;
+          }
+          data.data.forEach(show => {
+            const item = document.createElement('div');
+            item.className = 'mc-item';
+            item.dataset.key = show.key;
+
+            const date = new Date(show.created_time);
+            const dateStr = date.toLocaleDateString('lt-LT', { year:'numeric', month:'short', day:'numeric' });
+            const mins = Math.round((show.audio_length || 0) / 60);
+            const dur = mins ? `${mins} MIN` : '';
+
+            const thumb = (show.pictures && show.pictures.medium) || '';
+            item.innerHTML = `
+              ${thumb ? `<img class="mc-thumb" src="${thumb}" alt="">` : '<div class="mc-thumb"></div>'}
+              <div class="mc-info">
+                <div class="mc-name">${show.name.toUpperCase()}</div>
+                <div class="mc-meta">${dateStr}${dur ? ' &mdash; ' + dur : ''}</div>
+              </div>
+              <svg class="mc-play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>`;
+
+            item.addEventListener('click', () => playShow(show.key, item));
+            list.appendChild(item);
+          });
+        })
+        .catch(() => {
+          document.getElementById('mc-list').innerHTML = '<div class="mc-error">KLAIDA KRAUNANT LAIDAS</div>';
+        });
+    }
+
+    function playShow(key, el) {
+      if (activeKey === key) return;
+      activeKey = key;
+      document.querySelectorAll('.mc-item').forEach(i => i.classList.remove('active'));
+      el.classList.add('active');
+      const encoded = encodeURIComponent(key);
+      document.getElementById('mixcloud-iframe').src =
+        `https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encoded}`;
+      document.getElementById('mc-player-wrap').classList.add('active');
+    }
+
+    // ── MODALS ──
+    function openModal(id) {
+      if (id === 'modal-camera')
+        document.getElementById('camera-iframe').src = 'https://hearthis.at/startfmvilnius/embedlive/?iframe=true';
+      if (id === 'modal-recordings')
+        loadMixcloud();
+      document.getElementById(id).classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+      document.body.style.overflow = '';
+      if (id === 'modal-camera') document.getElementById('camera-iframe').src = '';
+    }
+    function backdropClose(e, id) {
+      if (e.target === document.getElementById(id)) closeModal(id);
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape')
+        document.querySelectorAll('.modal-backdrop.open').forEach(m => closeModal(m.id));
+    });
+  </script>
+</body>
+</html>

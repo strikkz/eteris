@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050505">
+    <meta name="description" content="Truckers Rave — hardcore, hard techno, hard trance and hardstyle. No talk. No ads. Just music.">
+    <title>Heavy Electronic Music 24/7 · Truckers Rave</title>
+    <link rel="icon" href="assets/img/logo-64.png" type="image/png" sizes="64x64">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.0.0">
+    <script src="assets/js/app.js?v=1.0.0" defer></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="wordmark" href="index.php" aria-label="Truckers Rave home">
+        <img src="assets/img/logo-160x85.png" alt="Truckers Rave" width="160" height="85">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+                    <a href="index.php" aria-current="page">Home</a>
+                    <a href="now-playing.php">Now Playing</a>
+                    <a href="history.php">History</a>
+                    <a href="about.php">About</a>
+            </nav>
+</header>
+<main id="main">
+    <section class="hero">
+    <div class="hero-noise" aria-hidden="true"></div>
+    <picture class="brand-logo">
+        <source media="(max-width: 520px)" srcset="assets/img/logo-630x630.png">
+        <source media="(max-width: 900px)" srcset="assets/img/logo-1024x500.png">
+        <img src="assets/img/logo-1200x800.png" alt="Truckers Rave" width="1200" height="800">
+    </picture>
+    <p class="tagline">We Are Slaves of Rave</p>
+    <p class="genres">Hardcore <span>·</span> Hard Techno <span>·</span> Hard Trance <span>·</span> Hardstyle</p>
+    <a class="hero-jump" href="#listen">Listen now <span aria-hidden="true">↓</span></a>
+</section>
+<div id="listen" class="content-shell">
+    <section class="player-card player-card-large" aria-label="Radio player">
+    <div class="cover-wrap">
+        <img class="cover is-fallback" data-cover src="assets/img/cover.png" alt="Current track cover" width="520" height="520">
+        <div class="live-badge"><span data-live-dot></span><span data-status>Connecting</span></div>
+    </div>
+    <div class="player-info">
+        <p class="eyebrow">Now playing</p>
+        <h2><a data-current-music-link><span data-song>Loading station data…</span></a></h2>
+        <p class="artist" data-current-artist>Truckers Rave</p>
+        <div class="station-meta" aria-live="polite">
+            <span><b data-kbps>—</b> kbps</span>
+        </div>
+        <audio data-audio preload="none" src="https://myradio24.org/eugenijus"></audio>
+        <div class="controls">
+            <button class="play-button" type="button" data-play aria-label="Play Truckers Rave">
+                <span data-play-icon>▶</span>
+            </button>
+            <div class="volume-control">
+                <label for="volume-large">Volume</label>
+                <input id="volume-large" data-volume type="range" min="0" max="1" step="0.01" value="0.8">
+            </div>
+        </div>
+        <p class="player-message" data-player-message aria-live="polite">Press play to start the stream.</p>
+        <a class="outline-button" href="radio.m3u" download="Truckers-Rave.m3u">Download M3U <span aria-hidden="true">↓</span></a>
+    </div>
+</section>
+        <section class="section-block">
+        <div class="section-heading">
+            <div><p class="eyebrow">Previously on air</p><h2>Recent tracks</h2></div>
+            <a href="history.php">Full history <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="track-list" data-history data-limit="10" aria-live="polite">
+            <div class="track-row track-skeleton"><span></span><div><i></i><i></i></div></div>
+            <div class="track-row track-skeleton"><span></span><div><i></i><i></i></div></div>
+            <div class="track-row track-skeleton"><span></span><div><i></i><i></i></div></div>
+            <div class="track-row track-skeleton"><span></span><div><i></i><i></i></div></div>
+            <div class="track-row track-skeleton"><span></span><div><i></i><i></i></div></div>
+    </div>
+        </section>
+    <section class="manifesto">
+        <p>NO PODCASTS.</p><p>NO TALK.</p><p>NO ADS.</p><strong>JUST MUSIC.</strong>
+    </section>
+</div>
+</main>
+<footer class="site-footer">
+    <p><strong>Truckers Rave</strong> · We Are Slaves of Rave</p>
+    <p>Powered by Eugenijus Core · Made in Lithuania</p>
+</footer>
+<div class="sticky-player" data-sticky-player hidden>
+    <div class="sticky-track"><span>Now playing</span><strong data-song>Loading…</strong></div>
+    <button class="mini-play" type="button" data-play aria-label="Play Truckers Rave"><span data-play-icon>▶</span></button>
+</div>
+</body>
+</html>
+    

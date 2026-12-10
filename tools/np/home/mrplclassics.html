@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRPL Radio — Listen Live</title>
+<meta name="description" content="Listen live to MRPL Radio, explore the programme and discover great music.">
+<link rel="canonical" href="https://mrpl.babrai.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MRPL Radio">
+<meta property="og:title" content="MRPL Radio — Listen Live">
+<meta property="og:description" content="Listen live to MRPL Radio, explore the programme and discover great music.">
+<meta property="og:url" content="https://mrpl.babrai.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MRPL Radio — Listen Live">
+<meta name="twitter:description" content="Listen live to MRPL Radio, explore the programme and discover great music.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MRPL Radio","url":"https://mrpl.babrai.com/"}</script>
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📻</text></svg>">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --accent: #f97316; --accent-2: #7c3aed; }
+        body {
+            background: radial-gradient(ellipse at top, #1a1020 0%, #0a0a0a 60%);
+            color: #e0e0e0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .container { width: 100%; max-width: 520px; padding: 32px 16px; text-align: center; }
+        .logo { font-size: 56px; margin-bottom: 8px; }
+        h1 { font-size: 32px; font-weight: 800; color: #fff; letter-spacing: 3px; margin-bottom: 4px; }
+        .tagline { color: #999; font-size: 14px; margin-bottom: 20px; }
+        .live {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+            color: #ef4444; margin-bottom: 20px;
+        }
+        .live::before {
+            content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ef4444;
+            animation: pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+        .player {
+            position: relative; overflow: hidden;
+            border-radius: 18px; border: 1px solid #2a2233;
+            margin-bottom: 20px; padding: 18px 18px 14px;
+            background:
+                radial-gradient(circle at 0% 0%, rgba(249,115,22,.16), transparent 55%),
+                radial-gradient(circle at 100% 100%, rgba(124,58,237,.20), transparent 55%),
+                #0f0d13;
+            text-align: left;
+            box-shadow: 0 18px 40px -28px rgba(0,0,0,.9);
+        }
+        .player-top { display: flex; align-items: center; gap: 14px; }
+        .play-btn {
+            flex-shrink: 0; width: 64px; height: 64px; border-radius: 50%;
+            border: 0; cursor: pointer; position: relative;
+            display: flex; align-items: center; justify-content: center;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #fff;
+            box-shadow: 0 10px 26px -10px rgba(249,115,22,.75);
+            transition: transform .15s ease, box-shadow .15s ease;
+        }
+        .play-btn:hover { transform: scale(1.05); box-shadow: 0 14px 30px -10px rgba(124,58,237,.85); }
+        .play-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+        .play-btn svg { width: 26px; height: 26px; fill: currentColor; display: block; }
+        .play-btn .icon-pause { display: none; }
+        .player.is-playing .play-btn .icon-play { display: none; }
+        .player.is-playing .play-btn .icon-pause { display: block; }
+        .player.is-playing .play-btn::after {
+            content: ""; position: absolute; inset: -6px; border-radius: 50%;
+            border: 2px solid rgba(249,115,22,.45);
+            animation: ring 1.8s ease-out infinite;
+        }
+        @keyframes ring { 0% { transform: scale(.92); opacity: .9; } 100% { transform: scale(1.25); opacity: 0; } }
+        .player-meta { min-width: 0; flex: 1; }
+        .player-status {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+            text-transform: uppercase; color: #f97316; margin-bottom: 4px;
+        }
+        .player-status .dot {
+            width: 7px; height: 7px; border-radius: 50%; background: #ef4444;
+            animation: pulse 1.6s ease-in-out infinite;
+        }
+        .player.is-playing .player-status { color: #22c55e; }
+        .player.is-playing .player-status .dot { background: #22c55e; }
+        .player-title {
+            display: block; font-size: 17px; font-weight: 700; color: #fff;
+            line-height: 1.3; overflow-wrap: anywhere;
+        }
+        .player-title.is-idle { color: #6b6478; font-weight: 400; font-style: italic; }
+        .player-sub { display: block; font-size: 11px; color: #7d7589; margin-top: 4px; }
+        .player-new { display: inline-block; margin-left: 6px; padding: 2px 5px; border-radius: 4px; background: #7c3aed; color: #fff; font-size: 9px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+        .player-bottom {
+            display: flex; align-items: center; gap: 10px;
+            margin-top: 14px; padding-top: 12px; border-top: 1px solid #241d2e;
+        }
+        .eq { display: flex; align-items: flex-end; gap: 3px; height: 18px; flex-shrink: 0; }
+        .eq span {
+            width: 3px; height: 4px; border-radius: 2px;
+            background: linear-gradient(180deg, var(--accent), var(--accent-2));
+            transition: height .3s ease;
+        }
+        .player.is-playing .eq span { animation: eq 1s ease-in-out infinite; }
+        .player.is-playing .eq span:nth-child(2) { animation-delay: .18s; }
+        .player.is-playing .eq span:nth-child(3) { animation-delay: .36s; }
+        .player.is-playing .eq span:nth-child(4) { animation-delay: .12s; }
+        .player.is-playing .eq span:nth-child(5) { animation-delay: .3s; }
+        @keyframes eq { 0%,100% { height: 4px; } 50% { height: 18px; } }
+        .vol {
+            -webkit-appearance: none; appearance: none;
+            flex: 1; min-width: 60px; height: 4px; border-radius: 4px; cursor: pointer;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 100%);
+        }
+        .vol::-webkit-slider-thumb {
+            -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%;
+            background: #fff; border: 0; cursor: pointer;
+        }
+        .vol::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 0; cursor: pointer; }
+        .vol:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+        .listeners {
+            flex-shrink: 0; font-size: 11px; color: #8b8398;
+            font-variant-numeric: tabular-nums; white-space: nowrap;
+        }
+        .player-msg { display: none; font-size: 11px; color: #fca5a5; margin-top: 8px; }
+        .player-msg.show { display: block; }
+        .player audio { display: none; }
+        .direct {
+            margin-bottom: 24px; padding: 14px 16px;
+            border-radius: 14px; border: 1px solid #222; background: #111;
+            text-align: left;
+        }
+        .direct-label {
+            display: block; font-size: 11px; color: #888; margin-bottom: 8px;
+        }
+        .direct-row { display: flex; gap: 8px; margin-bottom: 10px; }
+        .direct-url {
+            flex: 1; min-width: 0;
+            padding: 10px 12px; border-radius: 10px;
+            background: #0a0a0a; border: 1px solid #2a2a2a; color: #ccc;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+        }
+        .direct-url:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+        .direct-copy {
+            flex-shrink: 0; padding: 10px 16px; border-radius: 10px; cursor: pointer;
+            background: #1c1c1c; border: 1px solid #2a2a2a; color: #fff;
+            font-size: 13px; font-weight: 600; font-family: inherit;
+            transition: border-color .15s ease, background .15s ease;
+        }
+        .direct-copy:hover { border-color: var(--accent); background: #222; }
+        .direct-copy:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+        .direct-copy.done { border-color: #22c55e; color: #22c55e; }
+        .direct-link { font-size: 12px; color: var(--accent-2); text-decoration: none; }
+        .direct-link:hover { text-decoration: underline; }
+        .now-playing {
+            margin-bottom: 20px; padding: 14px 16px;
+            border-radius: 14px; border: 1px solid #222; background: #111;
+            text-align: left;
+        }
+        .np-label {
+            display: block; font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+            text-transform: uppercase; color: #f97316; margin-bottom: 6px;
+        }
+        .np-title {
+            display: block; font-size: 16px; font-weight: 600; color: #fff;
+            line-height: 1.35; word-wrap: break-word; overflow-wrap: anywhere;
+        }
+        .np-title.np-idle { color: #666; font-weight: 400; font-style: italic; }
+        .event {
+            position: relative; overflow: hidden;
+            margin-bottom: 14px; padding: 16px 16px 16px 18px;
+            border-radius: 16px; border: 1px solid #4c1d95;
+            background:
+                radial-gradient(circle at 100% 0%, rgba(249,115,22,.22), transparent 60%),
+                linear-gradient(160deg, #24103a 0%, #140b1f 100%);
+            text-align: left;
+            box-shadow: 0 16px 34px -26px rgba(124,58,237,1);
+        }
+        .event[hidden] { display: none; }
+        .event::before {
+            content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+            background: linear-gradient(180deg, var(--accent), var(--accent-2));
+        }
+        .event-label {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 3px 9px; border-radius: 999px;
+            background: rgba(249,115,22,.14); border: 1px solid rgba(249,115,22,.35);
+            font-size: 10px; font-weight: 700; letter-spacing: 1.4px;
+            text-transform: uppercase; color: #fdba74; margin-bottom: 9px;
+        }
+        .event-title {
+            display: block; font-size: 20px; font-weight: 800; color: #fff;
+            line-height: 1.25; margin-bottom: 6px; letter-spacing: .2px;
+        }
+        .event-when {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 13px; font-weight: 700; color: #fbbf24;
+            margin-bottom: 8px;
+        }
+        .event-desc { display: block; font-size: 13px; color: #b9b0c4; line-height: 1.55; }
+        .event-note {
+            display: block; margin-top: 10px; padding-top: 9px;
+            border-top: 1px dashed rgba(249,115,22,.3);
+            font-size: 11px; font-weight: 600; color: #fdba74;
+        }
+        .schedule {
+            margin-bottom: 16px; padding: 14px 16px 6px;
+            border-radius: 16px; border: 1px solid #241d2e;
+            background: linear-gradient(180deg, #131019 0%, #0d0b11 100%);
+            text-align: left;
+        }
+        .schedule-head {
+            display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+            margin-bottom: 10px;
+        }
+        .schedule-title {
+            font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+            text-transform: uppercase; color: #f97316;
+        }
+        .schedule-tz { font-size: 10px; color: #6b6478; }
+        .sched-list { list-style: none; }
+        .lic-btn { margin-left: 6px; width: 18px; height: 18px; border-radius: 50%; border: 1px solid #6b6478; background: transparent; color: #b9b0c4; font: italic 700 11px/1 Georgia, serif; cursor: pointer; vertical-align: middle; padding: 0; }
+        .lic-btn:hover, .lic-btn[aria-expanded="true"] { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+        .lic-box { margin: 4px 0 8px 34px; padding: 8px 10px; border-radius: 8px; background: rgba(124,58,237,.12); font-size: 12px; line-height: 1.5; color: #d6cfe0; list-style: none; }
+        .lic-box a { color: #c4b5fd; text-decoration: underline; }
+        .lic-note { margin-top: 8px; font-size: 11px; line-height: 1.5; color: #8d849b; }
+        .sched-item {
+            display: flex; align-items: flex-start; gap: 10px;
+            padding: 9px 0; border-top: 1px solid #1d1826;
+        }
+        .sched-item[hidden] { display: none; }
+        .sched-item:first-child { border-top: 0; }
+        .sched-item.is-now {
+            margin: 0 -8px; padding: 9px 8px; border-radius: 10px;
+            background: rgba(249,115,22,.1); border-top-color: transparent;
+        }
+        .sched-icon { flex-shrink: 0; font-size: 15px; line-height: 1.4; width: 20px; text-align: center; }
+        .sched-body { min-width: 0; flex: 1; }
+        .sched-name {
+            display: block; font-size: 14px; font-weight: 700; color: #fff; line-height: 1.3;
+        }
+        .sched-desc { display: block; font-size: 11px; color: #8b8398; margin-top: 2px; line-height: 1.45; }
+        .sched-time {
+            flex-shrink: 0; font-size: 11px; font-weight: 700; color: #c4b5fd;
+            text-align: right; line-height: 1.5; white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+        .sched-time small { display: block; font-size: 10px; font-weight: 500; color: #6b6478; }
+        .sched-badge {
+            display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px;
+            font-size: 9px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase;
+            background: #22c55e; color: #06210f; vertical-align: middle;
+        }
+        .sched-item.is-event .sched-name { color: #fdba74; }
+        .sched-item.is-event .sched-time { color: #fdba74; }
+        .soon {
+            margin: 0 0 16px; padding: 9px 14px;
+            border-radius: 12px; border: 1px solid #2a2233;
+            background: #121016; text-align: left;
+            font-size: 13px; color: #d6cfdf;
+        }
+        .soon strong { color: #fdba74; font-weight: 700; }
+        .soon .soon-time { color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; }
+        .weather {
+            margin-bottom: 16px; padding: 12px 14px;
+            border-radius: 14px; border: 1px solid #241d2e;
+            background:
+                radial-gradient(circle at 100% 0%, rgba(56,189,248,.14), transparent 60%),
+                linear-gradient(180deg, #14111a 0%, #0e0c12 100%);
+            text-align: left;
+        }
+        .weather[hidden] { display: none; }
+        .weather-top { display: flex; align-items: center; gap: 12px; }
+        .weather-icon { font-size: 30px; line-height: 1; flex-shrink: 0; }
+        .weather-body { min-width: 0; flex: 1; }
+        .weather-main { display: block; font-size: 18px; font-weight: 800; color: #fff; }
+        .weather-sub { display: block; font-size: 11px; color: #8b8398; margin-top: 2px; }
+        .weather-updated { flex-shrink: 0; font-size: 10px; color: #6b6478; text-align: right; }
+        .weather-holiday {
+            display: block; margin-top: 6px; padding: 3px 8px; border-radius: 999px;
+            width: fit-content; max-width: 100%;
+            font-size: 10px; font-weight: 700; color: #fdba74;
+            background: rgba(249,115,22,.12); border: 1px solid rgba(249,115,22,.3);
+        }
+        .weather-holiday[hidden] { display: none; }
+        .weather-hours {
+            display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+            margin-top: 12px; padding-top: 10px; border-top: 1px solid #1d1826;
+        }
+        .wh {
+            display: flex; flex-direction: column; align-items: center; gap: 3px;
+            padding: 7px 2px; border-radius: 10px; background: rgba(255,255,255,.03);
+        }
+        .wh.is-now { background: rgba(249,115,22,.12); outline: 1px solid rgba(249,115,22,.35); }
+        .wh-time { font-size: 10px; color: #8b8398; font-variant-numeric: tabular-nums; }
+        .wh-icon { font-size: 16px; line-height: 1.2; }
+        .wh-temp { font-size: 12px; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
+        @media (max-width: 420px) {
+            .weather-hours { gap: 4px; }
+            .wh-temp { font-size: 11px; }
+        }
+        .market {
+            margin-bottom: 16px; padding: 14px;
+            border-radius: 14px; border: 1px solid #241d2e;
+            background: linear-gradient(180deg, #14111a 0%, #0e0c12 100%);
+            text-align: left;
+        }
+        .market-title { color: #fff; font-size: 14px; font-weight: 800; }
+        .market-subtitle { color: #8b8398; font-size: 10px; margin-top: 3px; }
+        .market-meta { color: #6b6478; font-size: 10px; line-height: 1.5; margin-top: 8px; }
+        .market-status { color: #8b8398; font-size: 10px; margin-top: 9px; }
+        .market-status.error { color: #fca5a5; }
+        .coin-list { list-style: none; margin-top: 10px; }
+        .coin-row { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid #1d1826; }
+        .coin-row[hidden] { display: none; }
+        .currency-item { border-top: 1px solid #1d1826; }
+        .currency-card > summary { list-style: none; cursor: pointer; border: 0; }
+        .currency-card > summary::-webkit-details-marker { display: none; }
+        .currency-card > summary::after { content: '⌄'; color: #766e82; font-size: 12px; margin-left: 5px; }
+        .currency-card[open] > summary::after { content: '⌃'; }
+        .currency-history-panel { padding: 10px 8px 12px; border-top: 1px solid #292331; background: rgba(12,10,16,.5); }
+        .currency-history-title { color: #8b8398; font-size: 9px; font-weight: 800; letter-spacing: 1.2px; margin-bottom: 8px; }
+        .currency-periods { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+        .currency-chart { display: block; width: 100%; height: 130px; overflow: visible; }
+        .currency-chart text { fill: #8b8398; font: 9px ui-sans-serif, system-ui, sans-serif; }
+        .currency-stats { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px 12px; color: #9a92a6; font-size: 9px; margin-top: 4px; }
+        .currency-stats strong { color: #d5cedd; font-weight: 700; }
+        .coin-name { min-width: 0; flex: 1; color: #eee; font-size: 11px; font-weight: 700; }
+        .coin-symbol { color: #777080; font-size: 9px; margin-left: 4px; }
+        .coin-price { color: #fff; font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; text-align: right; }
+        .coin-market { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 0; }
+        .market-periods { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+        .market-period-button { padding: 4px 8px; border-radius: 999px; border: 1px solid #342b41; background: #15111c; color: #a9a0b6; font: inherit; font-size: 9px; cursor: pointer; }
+        .market-period-button:hover { border-color: #8b5cf6; color: #fff; }
+        .market-period-button[aria-pressed="true"] { border-color: #8b5cf6; background: #2a1c40; color: #fff; }
+        .market-period-button:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 2px; }
+        .coin-change { font: 700 10px ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; font-variant-numeric: tabular-nums; }
+        .coin-change.up { color: #4ade80; }
+        .coin-change.down { color: #f87171; }
+        .coin-change.flat { color: #a8a1b2; }
+        .coin-change.pending { color: #6b6478; }
+        .history-details { margin-top: 8px; text-align: left; color: #b9b0c4; font-size: 10px; }
+        .history-details summary { color: #c4b5fd; cursor: pointer; }
+        .history-table-wrap { max-height: 280px; overflow: auto; margin-top: 7px; }
+        .history-table { width: 100%; border-collapse: collapse; font-size: 10px; font-variant-numeric: tabular-nums; }
+        .history-table th, .history-table td { padding: 4px 6px; border-bottom: 1px solid #292331; text-align: right; white-space: nowrap; }
+        .history-table th:first-child, .history-table td:first-child { text-align: left; }
+        .market-more {
+            margin-top: 9px; padding: 0; border: 0; background: none; color: #c4b5fd;
+            font: inherit; font-size: 10px; cursor: pointer;
+        }
+        .market-more:hover { color: #fff; text-decoration: underline; }
+        .market-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        .market-source { color: #6b6478; font-size: 9px; margin-top: 8px; }
+        .zyg-ad {
+            margin: 2px 0 16px; padding: 14px;
+            border: 1px solid rgba(124,58,237,.35); border-radius: 14px;
+            background: radial-gradient(ellipse at 0% 0%, rgba(124,58,237,.16), transparent 70%), #100d17;
+            text-align: left;
+        }
+        .zyg-ad-label { color: #c4b5fd; font-size: 9px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+        .zyg-ad-title { margin-top: 5px; color: #fff; font-size: 14px; font-weight: 800; }
+        .zyg-ad-copy { margin-top: 4px; color: #9b93a8; font-size: 11px; line-height: 1.5; }
+        .zyg-ad-link { display: inline-block; margin-top: 9px; color: #c4b5fd; font-size: 11px; font-weight: 700; text-decoration: none; }
+        .zyg-ad-link:hover { color: #fff; text-decoration: underline; }
+        .zyg-ad-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        @media (max-width: 420px) {
+            .market { padding: 11px; }
+            .zyg-ad { padding: 11px; }
+        }
+        .clock {
+            margin-bottom: 16px; padding: 10px 14px;
+            border-radius: 14px; border: 1px solid #241d2e;
+            background: linear-gradient(180deg, #14111a 0%, #0e0c12 100%);
+            display: flex; align-items: center; justify-content: space-between; gap: 10px;
+            text-align: left;
+        }
+        .clock-label {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 11px; color: #8b8398; letter-spacing: .3px;
+        }
+        .clock-label::before {
+            content: ""; width: 6px; height: 6px; border-radius: 50%;
+            background: var(--accent-2); box-shadow: 0 0 8px rgba(124,58,237,.9);
+            flex-shrink: 0;
+        }
+        .clock-time {
+            font-size: 14px; font-weight: 700; color: #fff;
+            font-variant-numeric: tabular-nums; white-space: nowrap;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+        .clock-time .tz { color: var(--accent); font-size: 11px; margin-left: 4px; }
+        @media (max-width: 420px) {
+            .clock { flex-direction: column; align-items: flex-start; gap: 4px; }
+            .event-title { font-size: 18px; }
+        }
+        .credits { color: #555; font-size: 11px; line-height: 1.7; margin-top: 12px; }
+        .credits a { color: var(--accent-2); text-decoration: none; }
+        .credits a:hover { text-decoration: underline; }
+        .credits img { display: block; margin: 0 auto; border: 0; }
+    </style>
+<style>
+.babrai-banner{--ad-accent:#c4b5fd;--ad-bg:#100d17;position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;padding:20px 22px;margin:16px 0;border:1px solid color-mix(in srgb,var(--ad-accent) 35%,transparent);border-radius:14px;background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--ad-accent) 14%,transparent),transparent 65%),var(--ad-bg);text-align:left}.babrai-banner--trends{--ad-accent:#a9bdff;--ad-bg:#101b29;margin:18px 0}.babrai-banner__overlay{position:absolute;inset:0;z-index:1;border-radius:inherit}.babrai-banner__overlay[hidden],.babrai-banner__cta[hidden]{display:none}.babrai-banner__own{z-index:2}.babrai-banner__media{display:block;flex:0 0 160px}.babrai-banner__media[hidden]{display:none}.babrai-banner__media img{display:block;width:160px;height:100px;object-fit:contain;border-radius:8px;background:#ffffff0d}@media(max-width:520px){.babrai-banner__media{width:100%}.babrai-banner__media img{width:100%;height:120px}}.babrai-banner__copy{min-width:0}.babrai-banner__label{display:flex;align-items:center;gap:8px;color:var(--ad-accent);font-size:10px;letter-spacing:.11em;text-transform:uppercase;font-weight:800}.babrai-banner__label:before{content:'✳';font-size:15px;line-height:1}.babrai-banner__title{display:block;color:#fff;font-size:16px;font-weight:750;line-height:1.25;margin:8px 0 0;overflow-wrap:anywhere}.babrai-banner__text{color:#a9aab5;font-size:12px;line-height:1.55;margin:6px 0 0;overflow-wrap:anywhere}.babrai-banner__actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;flex-shrink:0}.babrai-banner__cta{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 13px;background:var(--ad-accent);color:#151620!important;border-radius:8px;text-decoration:none;font-size:11px;font-weight:800;white-space:nowrap}.babrai-banner:not(.has-ad){padding-bottom:32px}.babrai-banner:not(.has-ad) .babrai-banner__cta{position:absolute;right:12px;bottom:8px;min-height:0;padding:0;background:none;color:var(--ad-accent)!important;font-size:9px;font-weight:600;opacity:.8}.babrai-banner__cta:hover{filter:brightness(1.12)}.babrai-banner__cta:focus-visible,.babrai-banner__own:focus-visible{outline:2px solid #fff;outline-offset:3px}.babrai-banner__own{position:absolute;right:12px;bottom:8px;color:var(--ad-accent);font-size:9px;font-weight:600;text-decoration:none;opacity:.8}.babrai-banner:has(.babrai-banner__own:not([hidden])){padding-bottom:32px}.babrai-banner__own:hover{text-decoration:underline}@media(max-width:520px){.babrai-banner{align-items:flex-start;flex-direction:column;gap:14px;padding:17px}.babrai-banner__actions{width:100%}}
+</style>
+<style>
+.announce{margin:18px 0;padding:16px 18px;border-radius:14px;border:1px solid rgba(196,181,253,.45);background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(124,58,237,.08));text-align:left;color:#ece7f5}
+.announce__label{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#c4b5fd;margin-bottom:6px}
+.announce__title{display:block;font-size:18px;font-weight:700;margin-bottom:6px}
+.announce p{margin:0;font-size:14px;line-height:1.55;color:#d6cfe0}
+</style>
+</head>
+<body>
+    <main class="container">
+        <div class="logo">📻</div>
+        <h1>MRPL RADIO</h1>
+        <p class="tagline">Good vibes</p>
+        <div class="live">On air</div>
+
+        <aside class="announce" role="note" aria-label="Announcement">
+            <span class="announce__label">📣 Announcement</span>
+            <strong class="announce__title">Welcome to the USA</strong>
+            <p>MRPL Radio has moved to the United States. From now on, it belongs to <strong>Manikineko LLC</strong> (NM Business ID 0008147405). You can still listen live.</p>
+        </aside>
+
+        <p class="soon" id="soon-line" aria-live="polite">Coming up: …</p>
+
+        <div class="player" id="player-card">
+            <div class="player-top">
+                <button class="play-btn" id="play-btn" type="button" aria-label="Play live stream" aria-pressed="false">
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l11.02-6.86a1.05 1.05 0 0 0 0-1.8L9.56 4.24A1.05 1.05 0 0 0 8 5.14z"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z"/></svg>
+                </button>
+                <div class="player-meta">
+                    <span class="player-status"><span class="dot"></span><span id="player-status-text">Live stream</span></span>
+                    <span class="player-title is-idle" id="np-title">Loading...</span>
+                    <span class="player-sub">MRPL Radio · 128 kbps MP3</span>
+                </div>
+            </div>
+            <div class="player-bottom">
+                <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <input class="vol" id="vol" type="range" min="0" max="100" value="100" aria-label="Volume">
+                <span class="listeners" id="listeners" title="Listeners online">👥 —</span>
+            </div>
+            <span class="player-msg" id="player-msg" role="status"></span>
+            <audio id="player" preload="none" src="/stream" title="MRPL Radio live stream"></audio>
+        </div>
+
+
+        <div class="player" id="classics-card">
+            <div class="player-top">
+                <button class="play-btn" id="classics-play" type="button" aria-label="Play MRPL Classics" aria-pressed="false">
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l11.02-6.86a1.05 1.05 0 0 0 0-1.8L9.56 4.24A1.05 1.05 0 0 0 8 5.14z"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z"/></svg>
+                </button>
+                <div class="player-meta">
+                    <span class="player-status"><span class="dot"></span><span id="classics-status">Live stream</span></span>
+                    <span class="player-title is-idle" id="classics-title">Loading...</span>
+                    <span class="player-sub">MRPL Classics · 128 kbps MP3 <span class="player-new">New</span></span>
+                </div>
+            </div>
+            <div class="player-bottom">
+                <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <input class="vol" id="classics-vol" type="range" min="0" max="100" value="100" aria-label="MRPL Classics volume">
+                <span class="listeners" id="classics-listeners" title="Listeners online">👥 —</span>
+            </div>
+            <span class="player-msg" id="classics-msg" role="status"></span>
+            <audio id="classics-audio" preload="none" title="MRPL Classics live stream"></audio>
+        </div>
+        <script>
+        function decodeMetadataEntities(value) {
+            var decoder = document.createElement('textarea');
+            return value.replace(/&(?:#[0-9]+|#x[0-9a-f]+|[a-z][a-z0-9]+);/gi, function (entity) {
+                decoder.innerHTML = entity;
+                return decoder.value;
+            });
+        }
+    </script>
+
+    <script>
+        (function () {
+            var audio = document.getElementById('classics-audio');
+            var main = document.getElementById('player');
+            var card = document.getElementById('classics-card');
+            var button = document.getElementById('classics-play');
+            var status = document.getElementById('classics-status');
+            var msg = document.getElementById('classics-msg');
+            function pollMetadata() {
+                fetch('/nowplaying', { cache: 'no-store' }).then(function (r) {
+                    if (!r.ok) throw new Error('HTTP ' + r.status);
+                    return r.json();
+                }).then(function (d) {
+                    var sources = d && d.icestats && d.icestats.source;
+                    if (!Array.isArray(sources)) sources = sources ? [sources] : [];
+                    var source = sources.find(function (s) {
+                        try { return new URL(s.listenurl).pathname === '/mrpl-classics'; } catch (e) { return false; }
+                    });
+                    var title = source && typeof source.title === 'string' ? decodeMetadataEntities(source.title.trim()) : '';
+                    var titleEl = document.getElementById('classics-title');
+                    titleEl.textContent = title || 'Not playing right now';
+                    titleEl.classList.toggle('is-idle', !title);
+                    var listeners = document.getElementById('classics-listeners');
+                    var n = source && typeof source.listeners === 'number' ? source.listeners : null;
+                    listeners.textContent = n === null ? '👥 —' : '👥 ' + n;
+                    listeners.title = n === null ? 'Listeners online' : n + ' listeners online';
+                }).catch(function () {
+                    var titleEl = document.getElementById('classics-title');
+                    titleEl.textContent = 'Now playing unavailable';
+                    titleEl.classList.add('is-idle');
+                    document.getElementById('classics-listeners').textContent = '👥 —';
+                });
+            }
+            pollMetadata();
+            setInterval(pollMetadata, 10000);
+            document.addEventListener('visibilitychange', function () { if (!document.hidden) pollMetadata(); });
+
+            function setPlaying(on) {
+                card.classList.toggle('is-playing', on);
+                button.setAttribute('aria-pressed', on ? 'true' : 'false');
+                button.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + 'MRPL Classics');
+                status.textContent = on ? 'Playing live' : 'Live stream';
+            }
+            function stop() { audio.pause(); audio.removeAttribute('src'); audio.load(); setPlaying(false); }
+            button.addEventListener('click', function () {
+                if (!audio.paused) { stop(); return; }
+                if (!main.paused) document.getElementById('play-btn').click();
+                msg.classList.remove('show');
+                audio.src = '/classics-stream?t=' + Date.now();
+                var promise = audio.play();
+                if (promise && promise.catch) promise.catch(function () { setPlaying(false); msg.textContent = 'Could not start the stream. Tap play again.'; msg.classList.add('show'); });
+            });
+            main.addEventListener('play', stop);
+            audio.addEventListener('playing', function () { setPlaying(true); msg.classList.remove('show'); });
+            audio.addEventListener('pause', function () { setPlaying(false); });
+            audio.addEventListener('error', function () { if (audio.getAttribute('src')) { setPlaying(false); msg.textContent = 'Stream unavailable right now. Try again in a moment.'; msg.classList.add('show'); } });
+            document.getElementById('classics-vol').addEventListener('input', function () { audio.volume = this.value / 100; });
+        })();
+        </script>
+
+        <aside id="babrai-ad-slot" class="babrai-banner" aria-label="Advertising"><a class="babrai-banner__overlay" data-ad-overlay target="_blank" rel="nofollow sponsored noopener noreferrer" hidden></a><a class="babrai-banner__media" data-ad-media target="_blank" rel="nofollow sponsored noopener noreferrer" hidden><img data-ad-image alt=""></a><div class="babrai-banner__copy"><span class="babrai-banner__label" data-ad-label>Babrai Advertising</span><strong class="babrai-banner__title" data-ad-title>Advertise on MRPL</strong><p class="babrai-banner__text" data-ad-text>Your message could be here.</p></div><div class="babrai-banner__actions"><a class="babrai-banner__cta" data-ad-cta href="https://advertise.babrai.com/">Advertise with us ↗</a><a class="babrai-banner__own" data-ad-own href="https://advertise.babrai.com/" hidden>Advertise with us ↗</a></div></aside>
+
+        <div class="schedule">
+            <div class="schedule-head">
+                <span class="schedule-title">Programme</span>
+                <span class="schedule-tz">Albuquerque time (MST/MDT)</span>
+            </div>
+            <ul class="sched-list" id="sched-list">
+                <li class="sched-item">
+                    <span class="sched-icon">📰</span>
+                    <span class="sched-body">
+                        <span class="sched-name">News</span>
+                        <span class="sched-desc">Find out what’s happening around the world while the news is still hot — every hour on the half hour.<br>🗣️ Language: 🇬🇧 English</span>
+                    </span>
+                    <span class="sched-time">:30<small>Hourly</small></span>
+                </li>
+                <li class="sched-item">
+                    <span class="sched-icon">🔮</span>
+                    <span class="sched-body">
+                        <span class="sched-name">Horoscopes</span>
+                        <span class="sched-desc">What do the stars have in store for your day? Love, money and surprises — every morning at 7:00.<br>🗣️ Language: 🇬🇧 English</span>
+                    </span>
+                    <span class="sched-time">7:00<small>Daily</small></span>
+                </li>
+                <li class="sched-item">
+                    <span class="sched-icon">💜</span>
+                    <span class="sched-body">
+                        <span class="sched-name">Love Playlist</span>
+                        <span class="sched-desc">The most romantic songs on Tuesday morning — to make you forget Monday.<br>🗣️ Language: 🇬🇧 English</span>
+                    </span>
+                    <span class="sched-time">10:00<small>Tuesdays</small></span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="schedule" id="classics-schedule">
+            <div class="schedule-head">
+                <span class="schedule-title">MRPL Classics programme</span>
+                <span class="schedule-tz">Albuquerque time (MST/MDT)</span>
+            </div>
+            <ul class="sched-list" id="sched-classics"></ul>
+        </div>
+
+        <div class="clock">
+            <span class="clock-label">Current time in Albuquerque, New Mexico, USA</span>
+            <span class="clock-time" id="clock-time">—</span>
+        </div>
+
+        <div class="weather" id="weather" hidden>
+            <div class="weather-top">
+                <span class="weather-icon" id="weather-icon">🌡️</span>
+                <span class="weather-body">
+                    <span class="weather-main" id="weather-main">—</span>
+                    <span class="weather-sub" id="weather-sub">Albuquerque</span>
+                    <span class="weather-holiday" id="weather-holiday" hidden></span>
+                </span>
+                <span class="weather-updated" id="weather-updated"></span>
+            </div>
+            <div class="weather-hours" id="weather-hours"></div>
+        </div>
+
+        <section class="market" aria-labelledby="currency-title">
+            <h2 class="market-title" id="currency-title">Exchange rates</h2>
+            <p class="market-subtitle">Each rate shows how much you get for 1 EUR · ECB reference rates</p>
+            <ul class="coin-list" id="currency-list" aria-live="polite"><li class="market-status">Loading rates…</li></ul>
+            <button class="market-more" id="currency-more" type="button" aria-expanded="false">Show all currencies</button>
+            <details class="history-details" id="currency-history-details" hidden>
+                <summary>Show full ECB currency history</summary>
+                <div class="history-table-wrap"><table class="history-table"><thead><tr id="currency-history-head"></tr></thead><tbody id="currency-history-rows"></tbody></table></div>
+            </details>
+            <p class="market-meta" id="currency-meta"></p>
+            <p class="market-status" id="currency-status" role="status"></p>
+        </section>
+
+        <section class="market" aria-labelledby="crypto-title">
+            <h2 class="market-title" id="crypto-title">Cryptocurrency prices</h2>
+            <p class="market-subtitle">Spot prices in USD · ZygHosting history recorded every 15 min.</p>
+            <div class="market-periods" id="crypto-periods" aria-label="Crypto change period"></div>
+            <ul class="coin-list" id="crypto-list" aria-live="polite"><li class="market-status">Loading prices…</li></ul>
+            <button class="market-more" id="crypto-more" type="button" aria-expanded="false">Show all cryptocurrencies</button>
+            <p class="market-source" id="crypto-meta"></p>
+            <p class="market-status" id="crypto-status" role="status"></p>
+        </section>
+
+        <section class="market" aria-labelledby="usfuel-title">
+            <h2 class="market-title" id="usfuel-title">⛽ Fuel prices in the USA</h2>
+            <p class="market-subtitle">Weekly average retail prices · taxes included · US Energy Information Administration · USD per gallon</p>
+            <div class="market-periods" id="usfuel-periods" aria-label="US fuel price change period"></div>
+            <ul class="coin-list" id="usfuel-list" aria-live="polite">
+                <li class="coin-row"><span class="coin-name">🇺🇸 Regular petrol · US average</span><span class="coin-price">Loading…</span></li>
+            </ul>
+            <details class="history-details" id="usfuel-history-details" hidden>
+                <summary>Show full US fuel price history</summary>
+                <div class="history-table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Petrol · US</th><th>Diesel · US</th><th>Petrol · Gulf Coast</th><th>Diesel · Gulf Coast</th></tr></thead><tbody id="usfuel-history-rows"></tbody></table></div>
+            </details>
+            <p class="market-meta" id="usfuel-meta"></p>
+            <p class="market-status" id="usfuel-status" role="status"></p>
+        </section>
+
+        <aside class="zyg-ad" aria-label="ZygHosting API advertisement">
+            <span class="zyg-ad-label">ZygHosting API</span>
+            <h2 class="zyg-ad-title">Data for your project</h2>
+            <p class="zyg-ad-copy">Exchange rates, crypto prices, weather, EU holidays and fuel prices through a single REST API.</p>
+            <a class="zyg-ad-link" href="https://zyghosting.online/api" target="_blank" rel="noopener noreferrer">View the API documentation →</a>
+        </aside>
+
+        <div class="direct">
+            <span class="direct-label">MRPL Radio direct stream for your own player (VLC, Winamp, etc.)</span>
+            <div class="direct-row">
+                <input class="direct-url" id="direct-url" type="text" readonly value="" aria-label="Direct MP3 stream URL">
+                <button class="direct-copy" id="direct-copy" type="button">Copy</button>
+            </div>
+            <a class="direct-link" href="/stream.mp3" target="_blank" rel="noopener">Open .mp3 stream directly</a>
+        </div>
+
+
+        <div class="direct">
+            <span class="direct-label">MRPL Classics direct stream for your own player (VLC, Winamp, etc.)</span>
+            <div class="direct-row">
+                <input class="direct-url" id="classics-direct-url" type="text" readonly value="" aria-label="MRPL Classics direct stream URL">
+                <button class="direct-copy" id="classics-direct-copy" type="button">Copy</button>
+            </div>
+            <a class="direct-link" href="/classics.mp3" target="_blank" rel="noopener">Open MRPL Classics .mp3 stream directly</a>
+        </div>
+
+        <div class="credits">
+            Music licensed by <a href="https://licensing.routenote.com/" target="_blank" rel="noopener">RouteNote Licensing</a>
+            <br>
+            Powered by <a href="https://manikineko.com">Manikineko.com</a> · <a href="https://zyghosting.online">ZygHosting</a><br>
+            Manikineko LLC · NM Business ID 0008147405<br>
+            c/o PostScan Mail, 102 Gold Ave SW, PMB 799, Albuquerque, NM 87102, USA
+            <a href="https://onlineradiobox.com/lt/mrpl/" title="Listen on Online Radio Box!" target="_blank"><img src="//cdn.onlineradiobox.com/img/b/88x31.png" alt="Listen on Online Radio Box!" style="width: 88px; height: 31px;"/></a>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            // Live clock for Albuquerque, USA (America/Denver).
+            var clockEl = document.getElementById('clock-time');
+            var clockFmt = new Intl.DateTimeFormat('en-GB', {
+                timeZone: 'America/Denver',
+                year: 'numeric', month: '2-digit', day: '2-digit',
+                hour: '2-digit', minute: '2-digit', second: '2-digit',
+                hour12: false
+            });
+            function tick() {
+                var parts = {};
+                clockFmt.formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+                var tz = /MDT|GMT-6/.test(new Date().toLocaleString('en-US', { timeZone: 'America/Denver', timeZoneName: 'short' })) ? 'MDT' : 'MST';
+                clockEl.textContent = parts.year + '-' + parts.month + '-' + parts.day + ' ' +
+                    parts.hour + ':' + parts.minute + ':' + parts.second;
+                var tzEl = document.createElement('span');
+                tzEl.className = 'tz';
+                tzEl.textContent = tz;
+                clockEl.appendChild(tzEl);
+            }
+            tick();
+            setInterval(tick, 1000);
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var currencyList = document.getElementById('currency-list');
+            var currencyMeta = document.getElementById('currency-meta');
+            var currencyStatus = document.getElementById('currency-status');
+            var currencyMore = document.getElementById('currency-more');
+            var cryptoList = document.getElementById('crypto-list');
+            var cryptoPeriod = '1h';
+            var cryptoMeta = document.getElementById('crypto-meta');
+            var cryptoStatus = document.getElementById('crypto-status');
+            var cryptoMore = document.getElementById('crypto-more');
+            var currencyFlags = {
+                EUR: '🇪🇺', USD: '🇺🇸', GBP: '🇬🇧', PLN: '🇵🇱', SEK: '🇸🇪', BGN: '🇧🇬', CZK: '🇨🇿',
+                DKK: '🇩🇰', HUF: '🇭🇺', RON: '🇷🇴', CHF: '🇨🇭', ISK: '🇮🇸', NOK: '🇳🇴',
+                TRY: '🇹🇷', AUD: '🇦🇺', BRL: '🇧🇷', CAD: '🇨🇦', CNY: '🇨🇳', HKD: '🇭🇰',
+                IDR: '🇮🇩', ILS: '🇮🇱', INR: '🇮🇳', KRW: '🇰🇷', MXN: '🇲🇽', MYR: '🇲🇾',
+                NZD: '🇳🇿', PHP: '🇵🇭', SGD: '🇸🇬', THB: '🇹🇭', ZAR: '🇿🇦', JPY: '🇯🇵'
+            };
+            var cryptoIcons = { bitcoin: '₿', ethereum: 'Ξ', solana: '◎' };
+            function number(value, digits) {
+                return new Intl.NumberFormat('en-GB', {
+                    maximumFractionDigits: digits,
+                    minimumFractionDigits: 0
+                }).format(value);
+            }
+
+            function updatedLabel(value) {
+                var date = new Date(value);
+                return Number.isNaN(date.getTime()) ? '' : date.toLocaleString('en-GB', {
+                    timeZone: 'America/Denver', dateStyle: 'short', timeStyle: 'short'
+                });
+            }
+
+            function bindMoreButton(button, list, label) {
+                button.addEventListener('click', function () {
+                    var expanded = button.getAttribute('aria-expanded') !== 'true';
+                    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+                    button.textContent = expanded ? 'Show less' : label;
+                    list.querySelectorAll('[data-extra="true"]').forEach(function (row) {
+                        row.hidden = !expanded;
+                    });
+                });
+            }
+
+            function changesFromHistory(samples, current, field, days) {
+                if (!Array.isArray(samples) || !samples.length || !Number.isFinite(Number(current))) return {};
+                var ordered = samples.slice().sort(function (a, b) { return a.date.localeCompare(b.date); });
+                var latestAt = new Date(ordered[ordered.length - 1].date + 'T00:00:00Z').getTime();
+                var changes = {};
+                days.forEach(function (period) {
+                    var target = latestAt - period.days * 86400000;
+                    var previous = null;
+                    ordered.forEach(function (sample) {
+                        if (new Date(sample.date + 'T00:00:00Z').getTime() <= target && Number(sample[field]) > 0) previous = sample;
+                    });
+                    if (previous) changes[period.key] = (Number(current) / Number(previous[field]) - 1) * 100;
+                });
+                return changes;
+            }
+
+            function updateChangeBadge(element, value) {
+                if (value === null || value === undefined || value === '' || !Number.isFinite(Number(value))) {
+                    element.className = 'coin-change pending';
+                    element.textContent = 'Collecting history';
+                    return;
+                }
+                var change = Number(value);
+                element.className = 'coin-change ' + (change > 0 ? 'up' : change < 0 ? 'down' : 'flat');
+                var arrow = change > 0 ? '▲ +' : change < 0 ? '▼ −' : '• ';
+                element.textContent = arrow + number(Math.abs(change), 2) + '%';
+            }
+
+            function renderPeriodButtons(container, periods, onSelect, selectedPeriod) {
+                container.replaceChildren();
+                periods.forEach(function (period, index) {
+                    var button = document.createElement('button');
+                    button.type = 'button';
+                    button.className = 'market-period-button';
+                    button.textContent = period[1];
+                    button.setAttribute('aria-pressed', (selectedPeriod ? period[0] === selectedPeriod : index === 0) ? 'true' : 'false');
+                    button.addEventListener('click', function () {
+                        container.querySelectorAll('button').forEach(function (item) {
+                            item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+                        });
+                        onSelect(period[0]);
+                    });
+                    container.appendChild(button);
+                });
+                if (periods.length) onSelect(selectedPeriod || periods[0][0]);
+            }
+
+            function renderCurrencyChart(svg, stats, samples, current, currentDate, days, code) {
+                var ordered = (Array.isArray(samples) ? samples : []).map(function (sample) {
+                    return { date: sample.date, rate: Number(sample.rate) };
+                }).filter(function (sample) { return sample.date && Number.isFinite(sample.rate) && sample.rate > 0; })
+                    .sort(function (a, b) { return a.date.localeCompare(b.date); });
+                var live = Number(current);
+                if (Number.isFinite(live) && live > 0) {
+                    var date = currentDate || (ordered.length ? ordered[ordered.length - 1].date : new Date().toISOString().slice(0, 10));
+                    if (ordered.length && ordered[ordered.length - 1].date === date) ordered[ordered.length - 1].rate = live;
+                    else ordered.push({ date: date, rate: live });
+                }
+
+                var target = new Date((ordered.length ? ordered[ordered.length - 1].date : new Date().toISOString().slice(0, 10)) + 'T00:00:00Z').getTime() - days * 86400000;
+                var startIndex = ordered.findIndex(function (sample) { return new Date(sample.date + 'T00:00:00Z').getTime() >= target; });
+                if (startIndex < 0) startIndex = Math.max(0, ordered.length - 2);
+                if (startIndex > 0) startIndex--;
+                var points = ordered.slice(startIndex);
+                if (points.length > 1 && points[points.length - 1].date === points[points.length - 2].date) points.splice(points.length - 2, 1);
+
+                svg.replaceChildren();
+                stats.replaceChildren();
+                if (!points.length) {
+                    var empty = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                    empty.setAttribute('x', '180'); empty.setAttribute('y', '66'); empty.setAttribute('text-anchor', 'middle');
+                    empty.textContent = 'Collecting history';
+                    svg.appendChild(empty);
+                    return NaN;
+                }
+
+                var width = 360, height = 130, left = 43, right = 8, top = 8, bottom = 24;
+                var values = points.map(function (point) { return point.rate; });
+                var minimum = Math.min.apply(null, values), maximum = Math.max.apply(null, values);
+                var padding = Math.max((maximum - minimum) * 0.12, Math.abs(maximum) * 0.0005, 0.00001);
+                var low = minimum - padding, high = maximum + padding;
+                var plotWidth = width - left - right, plotHeight = height - top - bottom;
+                var svgEl = function (name, attributes, text) {
+                    var element = document.createElementNS('http://www.w3.org/2000/svg', name);
+                    Object.keys(attributes || {}).forEach(function (key) { element.setAttribute(key, attributes[key]); });
+                    if (text !== undefined) element.textContent = text;
+                    svg.appendChild(element);
+                    return element;
+                };
+                for (var tick = 0; tick < 4; tick++) {
+                    var fraction = tick / 3;
+                    var y = top + fraction * plotHeight;
+                    var rate = high - fraction * (high - low);
+                    svgEl('line', { x1: left, y1: y, x2: width - right, y2: y, stroke: '#2a2432', 'stroke-width': '1' });
+                    svgEl('text', { x: left - 5, y: y + 3, 'text-anchor': 'end' }, number(rate, 4));
+                }
+                svgEl('line', { x1: left, y1: height - bottom, x2: width - right, y2: height - bottom, stroke: '#4a4253', 'stroke-width': '1' });
+                var coords = points.map(function (point, index) {
+                    var x = left + (points.length === 1 ? plotWidth : index / (points.length - 1) * plotWidth);
+                    var y = top + (high - point.rate) / (high - low) * plotHeight;
+                    return { x: x, y: y, point: point };
+                });
+                svgEl('polyline', { points: coords.map(function (point) { return point.x + ',' + point.y; }).join(' '), fill: 'none', stroke: '#a78bfa', 'stroke-width': '2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+                [0, Math.floor((points.length - 1) / 2), points.length - 1].forEach(function (index, position, labels) {
+                    if (position > 0 && index === labels[position - 1]) return;
+                    var x = coords[index].x;
+                    var month = new Date(points[index].date + 'T00:00:00Z').toLocaleDateString('en-GB', { timeZone: 'UTC', month: 'short' });
+                    svgEl('text', { x: x, y: height - 6, 'text-anchor': position === 0 ? 'start' : position === labels.length - 1 ? 'end' : 'middle' }, month);
+                });
+                var change = points[0].rate > 0 ? (live / points[0].rate - 1) * 100 : NaN;
+                [
+                    ['Min.', number(minimum, 6) + ' ' + code],
+                    ['Max.', number(maximum, 6) + ' ' + code],
+                    ['Change', Number.isFinite(change) ? (change > 0 ? '▲ +' : change < 0 ? '▼ −' : '• ') + number(Math.abs(change), 2) + ' %' : '—']
+                ].forEach(function (item) {
+                    var label = document.createElement('span');
+                    var strong = document.createElement('strong');
+                    strong.textContent = item[0];
+                    label.appendChild(strong);
+                    label.appendChild(document.createTextNode(' ' + item[1]));
+                    if (item[0] === 'Change') label.style.color = change > 0 ? '#4ade80' : change < 0 ? '#f87171' : '';
+                    stats.appendChild(label);
+                });
+                return change;
+            }
+            window.mrplChangesFromHistory = changesFromHistory;
+            window.mrplUpdateChangeBadge = updateChangeBadge;
+            window.mrplRenderPeriodButtons = renderPeriodButtons;
+
+            bindMoreButton(currencyMore, currencyList, 'Show all currencies');
+            bindMoreButton(cryptoMore, cryptoList, 'Show all cryptocurrencies');
+
+            function loadCurrencies() {
+                Promise.all([
+                    fetch('/currency.json', { cache: 'no-store' }).then(function (response) {
+                        if (!response.ok) throw new Error('Rates file is temporarily unavailable.');
+                        return response.json();
+                    }),
+                    fetch('/currency-history.json', { cache: 'no-store' }).then(function (response) {
+                        return response.ok ? response.json() : null;
+                    }).catch(function () { return null; })
+                ]).then(function (responses) {
+                        var data = responses[0];
+                        var currencyHistory = responses[1];
+                        var currencyPeriods = [
+                            { key: '1d', label: '1 d', days: 1 },
+                            { key: '7d', label: '1 wk', days: 7 },
+                            { key: '30d', label: '1 mo', days: 30 },
+                            { key: '90d', label: '3 mo', days: 90 },
+                            { key: '365d', label: '1 y', days: 365 }
+                        ];
+                        var currencyRows = [{ code: 'EUR', value: 1, date: '' }];
+                        (data.batches || []).forEach(function (batch) {
+                            (batch.results || []).forEach(function (item) {
+                                if (item.type === 'convert_currency' && item.to && item.result && !item.error) {
+                                    currencyRows.push({ code: item.to, value: Number(item.result), date: item.date || '' });
+                                }
+                            });
+                        });
+                        if (currencyRows.length < 2) throw new Error('No currencies in the rates file.');
+                        var currencyOrder = ['USD', 'GBP', 'PLN', 'SEK'];
+                        currencyRows.sort(function (a, b) {
+                            var ai = currencyOrder.indexOf(a.code), bi = currencyOrder.indexOf(b.code);
+                            if (ai === -1) ai = currencyOrder.length;
+                            if (bi === -1) bi = currencyOrder.length;
+                            return ai === bi ? a.code.localeCompare(b.code) : ai - bi;
+                        });
+                        currencyList.replaceChildren();
+                        currencyRows.forEach(function (item) {
+                            var row = document.createElement('li');
+                            row.className = 'currency-item';
+                            var card = document.createElement('details');
+                            card.className = 'currency-card';
+                            var summary = document.createElement('summary');
+                            summary.className = 'coin-row';
+                            var label = document.createElement('span');
+                            label.className = 'coin-name';
+                            label.textContent = (currencyFlags[item.code] || '') + ' ' + item.code;
+                            var value = document.createElement('span');
+                            value.className = 'coin-price';
+                            value.textContent = '1 EUR = ' + number(item.value, 6) + ' ' + item.code;
+                            var market = document.createElement('span');
+                            market.className = 'coin-market';
+                            market.appendChild(value);
+                            var trend = document.createElement('span');
+                            updateChangeBadge(trend, null);
+                            market.appendChild(trend);
+                            summary.appendChild(label);
+                            summary.appendChild(market);
+
+                            var samples = currencyHistory && currencyHistory.rates ? currencyHistory.rates[item.code] : [];
+                            var panel = document.createElement('div');
+                            panel.className = 'currency-history-panel';
+                            var heading = document.createElement('div');
+                            heading.className = 'currency-history-title';
+                            heading.textContent = 'CURRENCY HISTORY';
+                            var buttons = document.createElement('div');
+                            buttons.className = 'currency-periods';
+                            var chart = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                            chart.classList.add('currency-chart');
+                            chart.setAttribute('viewBox', '0 0 360 130');
+                            chart.setAttribute('role', 'img');
+                            chart.setAttribute('aria-label', 'ECB ' + item.code + ' rate history chart');
+                            var stats = document.createElement('div');
+                            stats.className = 'currency-stats';
+                            var selectedPeriod = '90d';
+                            var draw = function (period) {
+                                selectedPeriod = period.key;
+                                var change = renderCurrencyChart(chart, stats, samples, item.value, item.date, period.days, item.code);
+                                updateChangeBadge(trend, change);
+                            };
+                            currencyPeriods.forEach(function (period) {
+                                var button = document.createElement('button');
+                                button.type = 'button';
+                                button.className = 'market-period-button';
+                                button.textContent = period.label;
+                                button.setAttribute('aria-pressed', period.key === selectedPeriod ? 'true' : 'false');
+                                button.addEventListener('click', function () {
+                                    buttons.querySelectorAll('button').forEach(function (other) {
+                                        other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+                                    });
+                                    draw(period);
+                                });
+                                buttons.appendChild(button);
+                            });
+                            panel.appendChild(heading);
+                            panel.appendChild(buttons);
+                            panel.appendChild(chart);
+                            panel.appendChild(stats);
+                            card.appendChild(summary);
+                            card.appendChild(panel);
+                            draw(currencyPeriods.find(function (period) { return period.key === selectedPeriod; }));
+                            var extra = currencyOrder.indexOf(item.code) === -1;
+                            row.dataset.extra = extra ? 'true' : 'false';
+                            row.hidden = extra && currencyMore.getAttribute('aria-expanded') !== 'true';
+                            row.appendChild(card);
+                            currencyList.appendChild(row);
+                        });
+                        if (currencyHistory && currencyHistory.rates) {
+                            var currencyHistoryDetails = document.getElementById('currency-history-details');
+                            currencyHistoryDetails.hidden = false;
+                            var historyCodes = Object.keys(currencyHistory.rates).sort(function (a, b) {
+                                var order = ['USD', 'GBP', 'PLN', 'SEK'];
+                                var ai = order.indexOf(a), bi = order.indexOf(b);
+                                if (ai === -1) ai = order.length;
+                                if (bi === -1) bi = order.length;
+                                return ai === bi ? a.localeCompare(b) : ai - bi;
+                            });
+                            var byDate = {};
+                            historyCodes.forEach(function (code) {
+                                (currencyHistory.rates[code] || []).forEach(function (sample) {
+                                    if (!byDate[sample.date]) byDate[sample.date] = {};
+                                    byDate[sample.date][code] = sample.rate;
+                                });
+                            });
+                            var historyDates = Object.keys(byDate).sort().reverse();
+                            currencyHistoryDetails.querySelector('summary').textContent = 'Show full ECB currency history (' + historyDates.length + ' days)';
+                            if (currencyHistoryDetails.dataset.listener !== 'true') {
+                              currencyHistoryDetails.addEventListener('toggle', function () {
+                                if (!currencyHistoryDetails.open || currencyHistoryDetails.dataset.loaded === 'true') return;
+                                var head = document.getElementById('currency-history-head');
+                                var body = document.getElementById('currency-history-rows');
+                                head.replaceChildren();
+                                ['Data'].concat(historyCodes).forEach(function (label) {
+                                    var th = document.createElement('th');
+                                    th.textContent = label;
+                                    head.appendChild(th);
+                                });
+                                body.replaceChildren();
+                                historyDates.forEach(function (date) {
+                                    var tr = document.createElement('tr');
+                                    [date].concat(historyCodes.map(function (code) { return byDate[date][code]; })).forEach(function (value, index) {
+                                        var td = document.createElement('td');
+                                        td.textContent = index === 0 ? value : (value ? number(Number(value), 6) : '—');
+                                        tr.appendChild(td);
+                                    });
+                                    body.appendChild(tr);
+                                });
+                                currencyHistoryDetails.dataset.loaded = 'true';
+                              });
+                              currencyHistoryDetails.dataset.listener = 'true';
+                            }
+                        }
+                        var dated = currencyRows.find(function (item) { return item.date; });
+                        currencyMeta.textContent = 'ECB rate date: ' + (dated ? dated.date : '—') + '. ECB history: ' + (currencyHistory ? updatedLabel(currencyHistory.updated_at) : 'being collected') + ' (Albuquerque time).';
+                        currencyStatus.textContent = '';
+                        currencyStatus.classList.remove('error');
+                    })
+                    .catch(function (error) {
+                        currencyStatus.textContent = error.message;
+                        currencyStatus.classList.add('error');
+                    });
+            }
+
+            function loadCrypto() {
+                fetch('/crypto.json', { cache: 'no-store' })
+                    .then(function (response) {
+                        if (!response.ok) throw new Error('Price file is temporarily unavailable.');
+                        return response.json();
+                    })
+                    .then(function (data) {
+                        var results = data && data.answer && Array.isArray(data.answer.results) ? data.answer.results : [];
+                        var result = results.find(function (item) { return item.type === 'crypto_price' && item.quotes; });
+                        if (!result) throw new Error('No crypto data in the price file.');
+                        cryptoList.replaceChildren();
+                        var quotes = Array.isArray(result.quotes)
+                            ? result.quotes
+                            : Object.keys(result.quotes || {}).map(function (key) { return result.quotes[key]; });
+                        var cryptoOrder = ['bitcoin', 'ethereum', 'solana'];
+                        quotes.sort(function (a, b) {
+                            var ai = cryptoOrder.indexOf(a.coin), bi = cryptoOrder.indexOf(b.coin);
+                            if (ai === -1) ai = cryptoOrder.length;
+                            if (bi === -1) bi = cryptoOrder.length;
+                            return ai === bi ? a.name.localeCompare(b.name) : ai - bi;
+                        });
+                        var periods = [
+                            ['1h', '1 h'], ['1d', '1 d'], ['7d', '1 wk'], ['30d', '1 mo'],
+                            ['90d', '3 mo'], ['180d', '6 mo'], ['365d', '1 y']
+                        ];
+                        var cryptoTrends = [];
+                        quotes.forEach(function (coin) {
+                            var row = document.createElement('li');
+                            row.className = 'coin-row';
+                            var name = document.createElement('span');
+                            name.className = 'coin-name';
+                            name.textContent = (cryptoIcons[coin.coin] ? cryptoIcons[coin.coin] + ' ' : '') + coin.name;
+                            var symbol = document.createElement('span');
+                            symbol.className = 'coin-symbol';
+                            symbol.textContent = coin.symbol;
+                            name.appendChild(symbol);
+                            var market = document.createElement('span');
+                            market.className = 'coin-market';
+                            var price = document.createElement('span');
+                            price.className = 'coin-price';
+                            price.textContent = number(Number(coin.price), 8) + ' ' + coin.currency;
+                            market.appendChild(price);
+                            var changes = result.changes && result.changes[coin.coin]
+                                ? result.changes[coin.coin]
+                                : (data.changes && data.changes[coin.coin] ? data.changes[coin.coin] : {});
+                            var trend = document.createElement('span');
+                            updateChangeBadge(trend, changes[cryptoPeriod]);
+                            market.appendChild(trend);
+                            cryptoTrends.push({ badge: trend, changes: changes });
+                            var extra = cryptoOrder.indexOf(coin.coin) === -1;
+                            row.dataset.extra = extra ? 'true' : 'false';
+                            row.hidden = extra && cryptoMore.getAttribute('aria-expanded') !== 'true';
+                            row.appendChild(name);
+                            row.appendChild(market);
+                            cryptoList.appendChild(row);
+                        });
+                        renderPeriodButtons(document.getElementById('crypto-periods'), periods, function (selected) {
+                            cryptoPeriod = selected;
+                            cryptoTrends.forEach(function (trend) {
+                                updateChangeBadge(trend.badge, trend.changes[selected]);
+                            });
+                        }, cryptoPeriod);
+                        cryptoMeta.textContent = 'Source: CoinGecko. Prices fetched: ' + updatedLabel(data.updated_at) + ' (Albuquerque time). History recorded by ZygHosting.';
+                        cryptoStatus.textContent = '';
+                        cryptoStatus.classList.remove('error');
+                    })
+                    .catch(function (error) {
+                        cryptoStatus.textContent = error.message;
+                        cryptoStatus.classList.add('error');
+                    });
+            }
+
+            loadCurrencies();
+            loadCrypto();
+            window.setInterval(loadCurrencies, 300000);
+            window.setInterval(loadCrypto, 60000);
+        })();
+    </script>
+
+    <script>
+        (function () {
+            // US fuel prices (EIA weekly retail). The Gulf Coast region (PADD 3) includes New Mexico.
+            var SERIES = [
+                { id: 'EMM_EPMR_PTE_NUS_DPG', label: '🇺🇸 Regular petrol · US average' },
+                { id: 'EMD_EPD2D_PTE_NUS_DPG', label: '🇺🇸 Diesel · US average' },
+                { id: 'EMM_EPMR_PTE_R30_DPG', label: '🇺🇸 Regular petrol · Gulf Coast (incl. New Mexico)' },
+                { id: 'EMD_EPD2D_PTE_R30_DPG', label: '🇺🇸 Diesel · Gulf Coast (incl. New Mexico)' }
+            ];
+            var list = document.getElementById('usfuel-list');
+            var meta = document.getElementById('usfuel-meta');
+            var status = document.getElementById('usfuel-status');
+            if (!list || !window.mrplChangesFromHistory) return;
+
+            fetch('/us-fuel.json', { cache: 'no-store' }).then(function (response) {
+                if (!response.ok) throw new Error('US fuel price file is temporarily unavailable.');
+                return response.json();
+            }).then(function (data) {
+                var prices = Array.isArray(data.prices) ? data.prices : [];
+                var bySeries = {};
+                prices.forEach(function (item) {
+                    (bySeries[item.series] = bySeries[item.series] || []).push({ date: item.date, value: Number(item.value) });
+                });
+                var periods = [['7d', '1 wk'], ['30d', '1 mo'], ['90d', '3 mo'], ['180d', '6 mo'], ['365d', '1 y']];
+                var periodDays = periods.map(function (p) { return { key: p[0], days: Number(p[0].replace('d', '')) }; });
+                var trends = [];
+                var latestDate = '';
+                list.replaceChildren();
+                SERIES.forEach(function (entry) {
+                    var samples = (bySeries[entry.id] || []).slice().sort(function (a, b) { return a.date.localeCompare(b.date); });
+                    if (!samples.length) return;
+                    var latest = samples[samples.length - 1];
+                    if (latest.date > latestDate) latestDate = latest.date;
+                    var row = document.createElement('li');
+                    row.className = 'coin-row';
+                    var name = document.createElement('span');
+                    name.className = 'coin-name';
+                    name.textContent = entry.label;
+                    var price = document.createElement('span');
+                    price.className = 'coin-price';
+                    price.textContent = '$' + latest.value.toFixed(3) + '/gal';
+                    var market = document.createElement('span');
+                    market.className = 'coin-market';
+                    market.appendChild(price);
+                    var trend = document.createElement('span');
+                    var changes = window.mrplChangesFromHistory(samples, latest.value, 'value', periodDays);
+                    window.mrplUpdateChangeBadge(trend, changes['7d']);
+                    market.appendChild(trend);
+                    trends.push({ badge: trend, changes: changes });
+                    row.appendChild(name);
+                    row.appendChild(market);
+                    list.appendChild(row);
+                });
+                if (!trends.length) throw new Error('No US fuel price data available.');
+                window.mrplRenderPeriodButtons(document.getElementById('usfuel-periods'), periods, function (selected) {
+                    trends.forEach(function (t) { window.mrplUpdateChangeBadge(t.badge, t.changes[selected]); });
+                });
+
+                var grouped = {};
+                prices.forEach(function (item) {
+                    (grouped[item.date] = grouped[item.date] || {})[item.series] = Number(item.value);
+                });
+                var dates = Object.keys(grouped).sort().reverse();
+                var rows = document.getElementById('usfuel-history-rows');
+                rows.replaceChildren();
+                dates.forEach(function (date) {
+                    var tr = document.createElement('tr');
+                    [date].concat(SERIES.map(function (e) { return grouped[date][e.id]; })).forEach(function (value, index) {
+                        var td = document.createElement('td');
+                        td.textContent = index === 0 ? value : (Number.isFinite(value) ? '$' + value.toFixed(3) : '—');
+                        tr.appendChild(td);
+                    });
+                    rows.appendChild(tr);
+                });
+                var details = document.getElementById('usfuel-history-details');
+                details.hidden = false;
+                details.querySelector('summary').textContent = 'Show full US fuel price history (' + dates.length + ' weeks)';
+                meta.textContent = 'Data date: ' + latestDate + ' · Source: U.S. Energy Information Administration, Gasoline and Diesel Fuel Update. Gulf Coast = EIA PADD 3 (AL, AR, LA, MS, NM, TX).';
+                status.textContent = '';
+            }).catch(function (error) {
+                status.textContent = error.message;
+                status.classList.add('error');
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            // MRPL Classics programme, Albuquerque time (America/Denver).
+            // Segments: [startMonth, startDay, endMonth, endDay, title]; year-agnostic.
+            var SLOTS = [
+                { h: 8,  icon: '🐰', segs: [[11,21,11,23,'Alice in Wonderland']] },
+                { h: 10, icon: '💌', segs: [[11,21,12,2,'Pride and Prejudice']] },
+                { h: 12, icon: '🌍', segs: [[11,21,11,27,'Around the World in 80 Days'], [11,28,12,5,'Treasure Island']] },
+                { h: 15, icon: '🚀', segs: [[11,21,11,29,'Apollo 11 flight days']] },
+                { h: 18, icon: '👽', segs: [[11,21,11,27,'The War of the Worlds'], [11,28,12,3,'The Hound of the Baskervilles'], [12,21,12,25,'🎄 A Christmas Carol']] },
+                { h: 21, icon: '🔎', segs: [[11,21,12,13,'Sherlock Holmes stories']] },
+                { h: 23, icon: '🪶', segs: [[11,21,11,25,'Poe’s tales'], [11,26,11,30,'A Study in Scarlet'], [12,1,12,4,'The Sign of the Four']] }
+            ];
+            var GB = function (q) { return 'https://www.gutenberg.org/ebooks/search/?query=' + encodeURIComponent(q); };
+            function pd(author, died, year, q, enx) {
+                return { e: author + ', ' + year + ' (author died ' + died + ').' + (enx || '') + ' Copyright has expired, so the work is in the public domain and no CC licence is needed. Recording: a LibriVox volunteer reading. LibriVox releases all its recordings into the public domain (crediting LibriVox is a courtesy, not a requirement).',
+                         l: [['Project Gutenberg', GB(q)], ['LibriVox', 'https://librivox.org/']] };
+            }
+            var INFO = {
+                'Alice in Wonderland': pd('Lewis Carroll', 1898, 1865, 'Alice Adventures in Wonderland'),
+                'Pride and Prejudice': pd('Jane Austen', 1817, 1813, 'Pride and Prejudice'),
+                'Around the World in 80 Days': pd('Jules Verne', 1905, 1872, 'Around the World in Eighty Days', ' The 1873 English translation is used.'),
+                'Treasure Island': pd('Robert Louis Stevenson', 1894, 1883, 'Treasure Island'),
+                'The War of the Worlds': pd('H. G. Wells', 1946, 1898, 'The War of the Worlds'),
+                'The Hound of the Baskervilles': pd('Arthur Conan Doyle', 1930, 1902, 'Hound of the Baskervilles'),
+                'A Christmas Carol': pd('Charles Dickens', 1870, 1843, 'A Christmas Carol'),
+                'Sherlock Holmes stories': pd('Arthur Conan Doyle', 1930, '1887–1927', 'Sherlock Holmes'),
+                'Poe\u2019s tales': pd('Edgar Allan Poe', 1849, '1830–1849', 'Edgar Allan Poe tales'),
+                'A Study in Scarlet': pd('Arthur Conan Doyle', 1930, 1887, 'A Study in Scarlet'),
+                'The Sign of the Four': pd('Arthur Conan Doyle', 1930, 1890, 'The Sign of the Four'),
+                'Apollo 11 flight days': { e: 'Source: NASA. This is a US government work, so it is in the public domain with no conditions; just do not suggest that NASA endorses this radio station.',
+                    l: [['Apollo Flight Journal', 'https://history.nasa.gov/afj/'], ['NASA media usage guidelines', 'https://www.nasa.gov/nasa-brand-center/images-and-media/']] }
+            };
+            var DESC = {
+                'Alice in Wonderland': ['', 'Tumble down the rabbit hole into Wonderland, where Alice meets talking creatures, a never-ending tea party and a Queen of Hearts who loves to shout “Off with their heads!”'],
+                'Pride and Prejudice': ['', 'Step into Regency England, where five Bennet sisters are hunting for husbands, and proud Mr Darcy and sharp-tongued Elizabeth can neither stand each other nor stay apart.'],
+                'Around the World in 80 Days': ['', 'Travel to 1872, where gentleman Phileas Fogg bets his club friends he can circle the globe in 80 days — with a detective hot on his heels.'],
+                'Treasure Island': ['', 'Set sail on the pirate seas, where young Jim Hawkins finds a treasure map and a one-legged Long John Silver is already aboard.'],
+                'The War of the Worlds': ['', 'Visit Victorian England, where burning cylinders fall from the sky and Martians climb out of them.'],
+                'The Hound of the Baskervilles': ['', 'Wander the fog-bound moors of Dartmoor, where a spectral hound haunts the Baskerville family — and Holmes and Watson race to find the truth.'],
+                'A Christmas Carol': ['', 'Spend a Christmas Eve in London, where the miser Scrooge is visited by three ghosts. The finale (Stave 5) airs on Christmas Day.'],
+                'Sherlock Holmes stories': ['', 'Drop by 221B Baker Street, where the brilliant detective solves impossible cases from the smallest clues.'],
+                'Poe’s tales': ['', 'Descend into the darkest corners of the mind, where a heart beats beneath the floorboards and a raven keeps croaking “Nevermore”.'],
+                'A Study in Scarlet': ['', 'Arrive in London, where Dr Watson meets Sherlock Holmes for the very first time — and together they take on a baffling murder.'],
+                'The Sign of the Four': ['', 'Enter foggy London, where a mysterious woman brings Holmes a riddle of a missing father, a stolen treasure and a pact between four men.'],
+                'Apollo 11 flight days': ['', 'Go back to July 1969, where three astronauts head for the Moon and the whole world holds its breath over every word.'],
+                'folk': ['', 'Wander through Lithuanian villages and farmsteads, where old songs, Maironis’ verses and Povilas Ročys’ stories fill the air.']
+            };
+            function box(key) {
+                var inf = INFO[key];
+                var d = DESC[key] || ['', ''];
+                function lnk(l) { return '<a href="' + l[1] + '" target="_blank" rel="noopener noreferrer">' + esc(l[0]) + ' \u2197</a>'; }
+                var lang = key === 'folk' ? '\ud83c\uddf1\ud83c\uddf9 Lithuanian' : '\ud83c\uddec\ud83c\udde7 English';
+                return '<li class="lic-box"><strong>Description:</strong> ' + esc(d[1]) + '<br><strong>\ud83d\udde3\ufe0f Language:</strong> ' + lang + '<br><strong>Licence:</strong> ' + esc(inf.e) + '<br>' +
+                    inf.l.map(lnk).join(' \u00b7 ') + '</li>';
+            }
+            INFO['folk'] = { 
+                e: 'Lithuanian folk songs and Povilas Ročys stories: source is the LMTA music folklore archive. Each item is marked Public Domain Mark 1.0 by LMTA. The Maironis poems are LibriVox readings, released into the public domain.',
+                l: [['LMTA ethnomusicologists', 'https://etnomuzikologai.lmta.lt/'], ['Public Domain Mark 1.0', 'https://creativecommons.org/publicdomain/mark/1.0/'], ['LibriVox', 'https://librivox.org/']] };
+            var FILLER = 'Lithuanian folk songs and short works';
+            var list = document.getElementById('sched-classics');
+            if (!list) return;
+
+            function babraiNow() {
+                var f = new Intl.DateTimeFormat('en-US', {
+                    timeZone: 'America/Denver', month: 'numeric', day: 'numeric',
+                    hour: '2-digit', minute: '2-digit', hour12: false
+                });
+                var p = {};
+                f.formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+                return { month: +p.month, day: +p.day, hour: +p.hour % 24, min: +p.minute };
+            }
+
+            function titleFor(slot, now) {
+                var d = now.month * 100 + now.day;
+                for (var i = 0; i < slot.segs.length; i++) {
+                    var g = slot.segs[i];
+                    if (d >= g[0] * 100 + g[1] && d <= g[2] * 100 + g[3]) return g[4];
+                }
+                return null;
+            }
+
+            function esc(t) {
+                return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+            }
+
+            function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+            var openKey = null;
+            list.addEventListener('click', function (e) {
+                var b = e.target.closest ? e.target.closest('.lic-btn') : null;
+                if (!b) return;
+                var k = b.getAttribute('data-lic');
+                openKey = openKey === k ? null : k;
+                mark();
+            });
+
+            function mark() {
+                var now = babraiNow();
+                var nowMin = now.hour * 60 + now.min;
+                var today = [];
+                SLOTS.forEach(function (s) {
+                    var t = titleFor(s, now);
+                    if (t) today.push({ h: s.h, icon: s.icon, title: t });
+                });
+                var next = -1;
+                today.forEach(function (it, i) {
+                    if (next === -1 && it.h * 60 > nowMin) next = i;
+                });
+                var html = '';
+                today.forEach(function (it, i) {
+                    var badge = i === next ? '<span class="sched-badge" style="background:#7c3aed;color:#fff">Next</span>' : '';
+                    var icon = it.icon;
+                    var name = it.title;
+                    if (name.indexOf('🎄 ') === 0) { name = name.slice(3); icon = '🎄'; }
+                    var inf = INFO[name];
+                    var open = inf && openKey === name;
+                    var btn = inf ? '<button type="button" class="lic-btn" data-lic="' + esc(name).replace(/"/g, '&quot;') + '" aria-expanded="' + open + '" aria-label="Licence and copyright: ' + esc(name).replace(/"/g, '&quot;') + '" title="Licence &amp; copyright">i</button>' : '';
+                    html += '<li class="sched-item"><span class="sched-icon">' + icon + '</span>' +
+                        '<span class="sched-body"><span class="sched-name">' + esc(name) + badge + btn + '</span>' +
+                        '<span class="sched-desc">Today</span></span>' +
+                        '<span class="sched-time">' + pad(it.h) + ':00</span></li>';
+                    if (open) html += box(name);
+                });
+                var fo = openKey === 'folk';
+                html += '<li class="sched-item"><span class="sched-icon">🎶</span>' +
+                    '<span class="sched-body"><span class="sched-name">' + FILLER +
+                    '<button type="button" class="lic-btn" data-lic="folk" aria-expanded="' + fo + '" aria-label="Licence and copyright: folk songs" title="Licence &amp; copyright">i</button></span>' +
+                    '<span class="sched-desc">All other times</span></span>' +
+                    '<span class="sched-time">—<small>Always</small></span></li>';
+                if (fo) html += box('folk');
+                list.innerHTML = html;
+                var note = document.getElementById('classics-lic-note');
+                if (!note) {
+                    note = document.createElement('p');
+                    note.id = 'classics-lic-note';
+                    note.className = 'lic-note';
+                    note.innerHTML = '<span lang="en">MRPL Classics is non-commercial for now. The works and recordings played here are in the public domain (LibriVox, NASA, LMTA); click <em>i</em> next to a title for the licence and links.</span>';
+                    list.parentNode.appendChild(note);
+                }
+
+            }
+
+            mark();
+            setInterval(mark, 20000);
+            document.addEventListener('visibilitychange', function () {
+                if (!document.hidden) mark();
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            // Programme schedule in Albuquerque time (America/Denver).
+            // "now" = currently on air, "next" = the next slot starting today.
+            var list = document.getElementById('sched-list');
+            if (!list) return;
+
+            var WEEKDAY = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
+            var streamProgram = -1;
+            var lastDetectedProgram = -1;
+
+            var items = [
+                { icon: '📰', name: 'News', desc: 'News bulletin' },
+                { icon: '🔮', name: 'Horoscopes', desc: 'Daily horoscope' },
+                { icon: '💜', name: 'Love Playlist', desc: 'Romantic music' }
+            ];
+
+            function programForTitle(rawTitle) {
+                var title = String(rawTitle || '').trim().toLowerCase();
+                if (title.normalize) title = title.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+                title = title.replace(/\s+/g, ' ');
+
+                var titlePrograms = {
+                    'mrpl - news': 0,
+                    'mrpl - horoscopes': 1,
+                    'mrpl - horoscope': 1,
+                    'mrpl - zinios': 0,
+                    'mrpl - horoskopai': 1,
+                    'mrpl - meiles playlist': 2,
+                    'mrpl - love playlist': 2
+                };
+
+                return Object.prototype.hasOwnProperty.call(titlePrograms, title) ? titlePrograms[title] : -1;
+            }
+
+            function babraiNow() {
+                var f = new Intl.DateTimeFormat('en-US', {
+                    timeZone: 'America/Denver', weekday: 'short',
+                    year: 'numeric', month: 'numeric', day: 'numeric',
+                    hour: '2-digit', minute: '2-digit', hour12: false
+                });
+                var p = {};
+                f.formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+                return {
+                    dow: WEEKDAY[p.weekday],
+                    year: +p.year, month: +p.month, day: +p.day,
+                    hour: +p.hour % 24, min: +p.minute
+                };
+            }
+
+            function mark() {
+                var now = babraiNow();
+                var nowMin = now.hour * 60 + now.min;
+                var nodes = list.querySelectorAll('.sched-item');
+                var active = -1, next = -1, nextGap = Infinity;
+
+                // Clear previous badges first, then mark, so only one "Next" shows.
+                Array.prototype.forEach.call(nodes, function (node) {
+                    var old = node.querySelector('.sched-badge');
+                    if (old) old.remove();
+                    node.classList.remove('is-now');
+                });
+
+                items.forEach(function (it, i) {
+                    var node = nodes[i];
+                    if (!node) return;
+
+                    if (streamProgram === i) {
+                        active = i;
+                        node.classList.add('is-now');
+                        var b = document.createElement('span');
+                        b.className = 'sched-badge';
+                        b.textContent = 'Now';
+                        node.querySelector('.sched-name').appendChild(b);
+                    }
+                });
+
+                // Next fixed-time slot today (only for items with a known start).
+                var starts = [
+                    { i: 1, min: 7 * 60 },
+                    { i: 2, min: 10 * 60 }
+                ];
+                starts.forEach(function (s) {
+                    var it = items[s.i];
+                    var ok = s.i === 2 ? (now.dow === 2)
+                           : true;
+                    if (!ok) return;
+                    var gap = s.min - nowMin;
+                    if (gap > 0 && gap < nextGap) { nextGap = gap; next = s.i; }
+                });
+
+                if (active === -1 && next !== -1) {
+                    var n = nodes[next];
+                    if (n) {
+                        var nb = document.createElement('span');
+                        nb.className = 'sched-badge';
+                        nb.style.background = '#7c3aed';
+                        nb.style.color = '#fff';
+                        nb.textContent = 'Toliau';
+                        n.querySelector('.sched-name').appendChild(nb);
+                    }
+                }
+
+                updateSoon(now, nowMin, active, next, nextGap);
+            }
+
+            // "Coming up: News in 19 min" line under the On air badge.
+            function updateSoon(now, nowMin, active, next, nextGap) {
+                var line = document.getElementById('soon-line');
+                if (!line) return;
+
+                var nextMin = -1, nextLabel = '';
+                if (next !== -1) {
+                    nextMin = nextGap;
+                    nextLabel = items[next].name;
+                }
+
+                // News comes every hour at :30 — always the closest upcoming block.
+                var newsGap = now.min < 30 ? 30 - now.min : 90 - now.min;
+                if (nextMin === -1 || newsGap < nextMin) {
+                    nextMin = newsGap;
+                    nextLabel = 'News';
+                }
+
+                if (active !== -1) {
+                    line.innerHTML = 'On air now: <strong>' + items[active].name + '</strong>';
+                    return;
+                }
+                line.innerHTML = 'Coming up: <strong>' + nextLabel + '</strong> in <span class="soon-time">' +
+                    nextMin + ' min</span>';
+            }
+
+            mark();
+            document.addEventListener('mrpl:nowplaying', function (event) {
+                var detectedProgram = programForTitle(event.detail && event.detail.title);
+
+                lastDetectedProgram = detectedProgram;
+                streamProgram = detectedProgram;
+
+                mark();
+            });
+            setInterval(mark, 20000);
+            document.addEventListener('visibilitychange', function () {
+                if (!document.hidden) mark();
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var card = document.getElementById('player-card');
+            var audio = document.getElementById('player');
+            var playBtn = document.getElementById('play-btn');
+            var statusText = document.getElementById('player-status-text');
+            var msg = document.getElementById('player-msg');
+            var vol = document.getElementById('vol');
+            var el = document.getElementById('np-title');
+            var listenersEl = document.getElementById('listeners');
+            var last = null;
+            var wantPlay = false;
+
+            function render(title) {
+                if (title === last) return;
+                last = title;
+                if (title) {
+                    el.textContent = title;
+                    el.classList.remove('is-idle');
+                } else {
+                    el.textContent = 'Not playing right now';
+                    el.classList.add('is-idle');
+                }
+            }
+
+            function setPlaying(on) {
+                card.classList.toggle('is-playing', on);
+                playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+                playBtn.setAttribute('aria-label', on ? 'Pause live stream' : 'Play live stream');
+                statusText.textContent = on ? 'Playing live' : 'Live stream';
+            }
+
+            function showMsg(text) {
+                msg.textContent = text || '';
+                msg.classList.toggle('show', !!text);
+            }
+
+            function play() {
+                wantPlay = true;
+                showMsg('');
+                // Cache-bust so a resumed stream starts at the live edge.
+                audio.src = '/stream?t=' + Date.now();
+                var p = audio.play();
+                if (p && p.catch) {
+                    p.catch(function () {
+                        wantPlay = false;
+                        setPlaying(false);
+                        showMsg('Could not start the stream. Tap play again.');
+                    });
+                }
+            }
+
+            function pause() {
+                wantPlay = false;
+                audio.pause();
+                audio.removeAttribute('src');
+                audio.load();
+                setPlaying(false);
+            }
+
+            playBtn.addEventListener('click', function () {
+                if (audio.paused) play(); else pause();
+            });
+
+            audio.addEventListener('playing', function () { setPlaying(true); showMsg(''); });
+            audio.addEventListener('pause', function () { setPlaying(false); });
+            audio.addEventListener('waiting', function () {
+                if (wantPlay) showMsg('Buffering…');
+            });
+            audio.addEventListener('error', function () {
+                if (!wantPlay) return;
+                setPlaying(false);
+                showMsg('Stream unavailable right now. Try again in a moment.');
+            });
+
+            vol.addEventListener('input', function () {
+                audio.volume = vol.value / 100;
+            });
+            audio.volume = vol.value / 100;
+
+            function poll() {
+                fetch('/nowplaying', { cache: 'no-store' })
+                    .then(function (r) {
+                        if (!r.ok) throw new Error('HTTP ' + r.status);
+                        return r.json();
+                    })
+                    .then(function (d) {
+                        var src = d && d.icestats && d.icestats.source;
+                        if (Array.isArray(src)) src = src.find(function (item) {
+                            try { return new URL(item.listenurl).pathname === '/mrpl'; } catch (e) { return false; }
+                        });
+                        else if (src) {
+                            try { if (new URL(src.listenurl).pathname !== '/mrpl') src = null; } catch (e) { src = null; }
+                        }
+                        var title = src && typeof src.title === 'string' ? decodeMetadataEntities(src.title.trim()) : '';
+                        render(title);
+                        document.dispatchEvent(new CustomEvent('mrpl:nowplaying', { detail: { title: title } }));
+                        var n = src && typeof src.listeners === 'number' ? src.listeners : null;
+                        listenersEl.textContent = n === null ? '👥 —' : '👥 ' + n;
+                        listenersEl.title = n === null ? 'Listeners online' : n + ' listeners online';
+                    })
+                    .catch(function () {
+                        render('');
+                        document.dispatchEvent(new CustomEvent('mrpl:nowplaying', { detail: { title: '' } }));
+                        listenersEl.textContent = '👥 —';
+                    });
+            }
+
+            poll();
+            setInterval(poll, 10000);
+            document.addEventListener('visibilitychange', function () {
+                if (!document.hidden) poll();
+            });
+
+            // Direct .mp3 stream URL for external players.
+            var urlInput = document.getElementById('direct-url');
+            var copyBtn = document.getElementById('direct-copy');
+            var directUrl = location.origin + '/stream.mp3';
+            urlInput.value = directUrl;
+
+            copyBtn.addEventListener('click', function () {
+                function done() {
+                    copyBtn.textContent = 'Copied!';
+                    copyBtn.classList.add('done');
+                    setTimeout(function () {
+                        copyBtn.textContent = 'Copy';
+                        copyBtn.classList.remove('done');
+                    }, 1600);
+                }
+                function fallback() {
+                    urlInput.focus();
+                    urlInput.select();
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(directUrl).then(done, fallback);
+                } else {
+                    fallback();
+                }
+            });
+        })();
+
+        (function () {
+            // Direct .mp3 stream URL for external players.
+            var urlInput = document.getElementById('classics-direct-url');
+            var copyBtn = document.getElementById('classics-direct-copy');
+            var directUrl = location.origin + '/classics.mp3';
+            urlInput.value = directUrl;
+
+            copyBtn.addEventListener('click', function () {
+                function done() {
+                    copyBtn.textContent = 'Copied!';
+                    copyBtn.classList.add('done');
+                    setTimeout(function () {
+                        copyBtn.textContent = 'Copy';
+                        copyBtn.classList.remove('done');
+                    }, 1600);
+                }
+                function fallback() {
+                    urlInput.focus();
+                    urlInput.select();
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(directUrl).then(done, fallback);
+                } else {
+                    fallback();
+                }
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            // Weather via the same-origin /weather proxy: nginx adds the API key
+            // from the ZYG_API_KEY env var, so no key ever reaches the browser.
+            var box = document.getElementById('weather');
+            var iconEl = document.getElementById('weather-icon');
+            var mainEl = document.getElementById('weather-main');
+            var subEl = document.getElementById('weather-sub');
+            var updEl = document.getElementById('weather-updated');
+            var hoursEl = document.getElementById('weather-hours');
+            var LAT = 54.5556, LON = 23.3536;
+            var REFRESH_MS = 3600000; // once an hour
+
+            function iconFor(code, temp) {
+                if (code === 0) return temp >= 20 ? '☀️' : '🌤️';
+                if (code <= 3) return '⛅';
+                if (code <= 48) return '🌫️';
+                if (code <= 67) return '🌧️';
+                if (code <= 77) return '❄️';
+                if (code <= 82) return '🌦️';
+                if (code <= 86) return '🌨️';
+                return '⛈️';
+            }
+
+            function pick(obj, keys) {
+                if (!obj || typeof obj !== 'object') return null;
+                for (var i = 0; i < keys.length; i++) {
+                    if (typeof obj[keys[i]] === 'number') return obj[keys[i]];
+                }
+                return null;
+            }
+
+            // The API answers {"results":[{location, timezone, current:{...}, hourly:{...}}]}.
+            function resultOf(data) {
+                var d = data;
+                if (Array.isArray(d)) d = d[0];
+                if (d && Array.isArray(d.results)) d = d.results[0];
+                if (d && d.data) d = d.data;
+                if (d && Array.isArray(d.results)) d = d.results[0];
+                return d || null;
+            }
+
+            function hhmm(iso) {
+                return typeof iso === 'string' && iso.length >= 16 ? iso.slice(11, 16) : '';
+            }
+
+            function renderHours(d, nowIso) {
+                var hourly = d && d.hourly;
+                if (!hourly || !Array.isArray(hourly.time)) { hoursEl.innerHTML = ''; return; }
+                var temps = hourly.temperature_2m || [];
+                var codes = hourly.weather_code || [];
+                var times = hourly.time;
+                var nowHour = typeof nowIso === 'string' ? nowIso.slice(0, 13) : '';
+                var startIdx = 0;
+                for (var i = 0; i < times.length; i++) {
+                    if (times[i].slice(0, 13) >= nowHour) { startIdx = i; break; }
+                }
+                var html = '';
+                for (var j = startIdx; j < Math.min(startIdx + 5, times.length); j++) {
+                    var t = temps[j], c = codes[j];
+                    if (typeof t !== 'number') continue;
+                    var isNow = times[j].slice(0, 13) === nowHour;
+                    html += '<div class="wh' + (isNow ? ' is-now' : '') + '">' +
+                        '<span class="wh-time">' + (isNow ? 'now' : hhmm(times[j])) + '</span>' +
+                        '<span class="wh-icon">' + iconFor(typeof c === 'number' ? c : null, t) + '</span>' +
+                        '<span class="wh-temp">' + Math.round(t) + '°</span>' +
+                        '</div>';
+                }
+                hoursEl.innerHTML = html;
+            }
+
+            function render(data) {
+                var d = resultOf(data);
+                var cur = d && (d.current || d);
+                var temp = pick(cur, ['temperature_2m', 'temperature', 'temp']);
+                var wind = pick(cur, ['wind_speed_10m', 'wind_speed', 'wind']);
+                var feels = pick(cur, ['apparent_temperature', 'feels_like']);
+                var hum = pick(cur, ['relative_humidity_2m', 'humidity']);
+                var code = pick(cur, ['weather_code', 'weathercode']);
+
+                if (temp === null && wind === null) return false;
+
+                mainEl.textContent = (temp === null ? '—' : Math.round(temp) + ' °C');
+                var bits = [];
+                if (feels !== null) bits.push('feels like ' + Math.round(feels) + '°');
+                if (wind !== null) bits.push('wind ' + Math.round(wind) + ' km/h');
+                if (hum !== null) bits.push('humidity ' + Math.round(hum) + '%');
+                subEl.textContent = 'Albuquerque' + (bits.length ? ' · ' + bits.join(' · ') : '');
+                iconEl.textContent = iconFor(code, temp === null ? 0 : temp);
+
+                var nowIso = (cur && cur.time) || '';
+                updEl.textContent = nowIso ? 'updated ' + hhmm(nowIso) : '';
+                renderHours(d, nowIso);
+
+                box.hidden = false;
+                return true;
+            }
+
+            function load() {
+                // Static file written once an hour by the weather-refresh
+                // container. No API call, no key, no credits from visitors.
+                fetch('/weather.json', { cache: 'no-store' })
+                    .then(function (r) {
+                        if (!r.ok) throw new Error('HTTP ' + r.status);
+                        return r.json();
+                    })
+                    .then(function (d) {
+                        if (!render(d)) box.hidden = true;
+                    })
+                    .catch(function () { box.hidden = true; });
+            }
+
+            // US public holidays from /holidays.json (written hourly by
+            // the weather-refresh container). Shows today's holiday, otherwise
+            // the next upcoming one.
+            var holEl = document.getElementById('weather-holiday');
+            var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
+                          'July', 'August', 'September', 'October', 'November', 'December'];
+
+            // Nager.Date returns English names; these are the official Lithuanian ones.
+            var HOLIDAY_LT = {
+                
+                'Halloween': 'Halloween'
+            };
+
+            // Dates the API doesn't list as public holidays but we still mark.
+            var EXTRA_HOLIDAYS = [
+                { date: '10-31', name: 'Halloween', icon: '🎃' }
+            ];
+
+            function ltName(hol) {
+                                var n = hol && hol.name ? hol.name : '';
+                return n;
+            }
+
+            function ltDate(iso) {
+                var p = String(iso).split('-');
+                if (p.length !== 3) return iso;
+                return MONTHS[+p[1] - 1] + ' ' + +p[2];
+            }
+
+            function todayIso() {
+                return new Intl.DateTimeFormat('en-CA', {
+                    timeZone: 'America/Denver', year: 'numeric', month: '2-digit', day: '2-digit'
+                }).format(new Date());
+            }
+
+            function renderHoliday(data) {
+                var list = data && Array.isArray(data.holidays) ? data.holidays : null;
+                if (!holEl) return;
+                var today = todayIso();
+                var year = today.slice(0, 4);
+                var all = [];
+
+                (list || []).forEach(function (hol) {
+                    all.push({ date: hol.date, name: ltName(hol), icon: '🎉' });
+                });
+
+                // The API only returns the current year; add New Year's Day of
+                // the next year so late December still shows a real holiday.
+                all.push({ date: String(+year + 1) + '-01-01', name: "New Year's Day", icon: '🎉' });
+                // ...and the current year's, so 1 January is still "today" on New Year's Day.
+                all.push({ date: year + '-01-01', name: "New Year's Day", icon: '🎉' });
+
+                // Extra dates (Halloween) for this year and the next one.
+                EXTRA_HOLIDAYS.forEach(function (ex) {
+                    [year, String(+year + 1)].forEach(function (y) {
+                        all.push({ date: y + '-' + ex.date, name: ex.name, icon: ex.icon });
+                    });
+                });
+
+                all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+
+                var todayHol = null, nextHol = null;
+                for (var i = 0; i < all.length; i++) {
+                    if (all[i].date === today) { todayHol = all[i]; break; }
+                    if (all[i].date > today && !nextHol) nextHol = all[i];
+                }
+
+                if (todayHol) {
+                    holEl.textContent = todayHol.icon + ' Holiday today: ' + todayHol.name;
+                    holEl.hidden = false;
+                } else if (nextHol) {
+                    holEl.textContent = nextHol.icon + ' Next holiday: ' + nextHol.name + ' · ' + ltDate(nextHol.date);
+                    holEl.hidden = false;
+                } else {
+                    holEl.hidden = true;
+                }
+            }
+
+            function loadHolidays() {
+                fetch('/holidays.json', { cache: 'no-store' })
+                    .then(function (r) {
+                        if (!r.ok) throw new Error('HTTP ' + r.status);
+                        return r.json();
+                    })
+                    .then(renderHoliday)
+                    .catch(function () { if (holEl) holEl.hidden = true; });
+            }
+
+            load();
+            loadHolidays();
+            setInterval(load, REFRESH_MS);
+            setInterval(loadHolidays, REFRESH_MS);
+            document.addEventListener('visibilitychange', function () {
+                if (!document.hidden) load();
+            });
+        })();
+    </script>
+
+<script>(function(){
+ var slot=document.getElementById('babrai-ad-slot'); if(!slot)return;
+ var link=slot.querySelector('[data-ad-cta]'), overlay=slot.querySelector('[data-ad-overlay]'), media=slot.querySelector('[data-ad-media]'), image=slot.querySelector('[data-ad-image]'), current=null, observer=null, timer=null, loading=false;
+ function record(ad,type){return fetch('https://advertise.babrai.com/advertising/event',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({type:type,token:ad.token}),keepalive:true}).catch(function(){});}
+ function impression(ad){if(!ad.sent)ad.sent=record(ad,'impression');return ad.sent;}
+ function watch(ad){
+  if(observer)observer.disconnect(); clearTimeout(timer); timer=null;
+  if(!ad.token||!('IntersectionObserver' in window))return;
+  observer=new IntersectionObserver(function(entries){
+   if(entries[0].intersectionRatio>=0.5&&document.visibilityState==='visible'){
+    if(!timer)timer=setTimeout(function(){timer=null;impression(ad);observer.disconnect()},1000);
+   }else{clearTimeout(timer);timer=null;}
+  },{threshold:.5}); observer.observe(slot);
+ }
+ document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){clearTimeout(timer);timer=null;}else if(current&&!current.sent)watch(current);});
+ function onClick(){var ad=current;if(ad&&ad.token)impression(ad).then(function(){return record(ad,'click')});} link.addEventListener('click',onClick);media.addEventListener('click',onClick);overlay.addEventListener('click',onClick);
+ function refresh(){
+  if(loading||document.visibilityState==='hidden')return; loading=true;
+  fetch('https://advertise.babrai.com/advertising/placement/mrpl',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Unavailable');return r.json()}).then(function(data){
+   var ad=data.ad;if(!ad||typeof ad.headline!=='string'||typeof ad.description!=='string'||typeof ad.destination_url!=='string')return;
+   var url;try{url=new URL(ad.destination_url);if(!['http:','https:'].includes(url.protocol))return}catch(e){return}
+   slot.classList.add('has-ad');slot.querySelector('[data-ad-label]').textContent='Advertisement';slot.querySelector('[data-ad-title]').textContent=ad.headline;slot.querySelector('[data-ad-text]').textContent=ad.description;
+   if(typeof ad.image_url==='string' && /^https:\/\/advertise\.babrai\.com\/advertising\/image\/\d+$/.test(ad.image_url)){image.src=ad.image_url;image.alt='';media.href=url.href;media.hidden=false;media.tabIndex=-1;media.setAttribute('aria-hidden','true');overlay.href=url.href;overlay.setAttribute('aria-label',ad.headline);overlay.hidden=false;link.hidden=true}else{media.hidden=true;overlay.hidden=true;link.hidden=false;image.removeAttribute('src')}
+   link.textContent='Learn more ↗';link.href=url.href;link.target='_blank';link.rel='nofollow sponsored noopener noreferrer';slot.querySelector('[data-ad-own]').hidden=false;
+   current={token:ad.tracking_token,sent:null};watch(current);
+  }).catch(function(){}).finally(function(){loading=false});
+ }
+ refresh();setInterval(refresh,60000);
+})();
+</script>
+<script id="snow">
+/* Winter snow overlay. Pure canvas, no dependencies.
+ * - never blocks clicks (pointer-events: none)
+ * - respects "reduce motion"
+ * - pauses while the tab is hidden
+ * - remove this <script id="snow"> block to turn it off (delete this script block)
+ */
+(function () {
+    'use strict';
+    if (window.__pnSnow) return;
+    window.__pnSnow = true;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var canvas = document.createElement('canvas');
+    canvas.setAttribute('aria-hidden', 'true');
+    canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483000;';
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    var w = 0, h = 0, dpr = 1, flakes = [], running = true, last = 0, t = 0;
+
+    function count() {
+        // About one flake per 9000 px2, capped so phones stay smooth.
+        return Math.max(40, Math.min(140, Math.round((w * h) / 9000)));
+    }
+
+    function make(initial) {
+        var r = Math.random() * 2.6 + 0.8;          // radius
+        return {
+            x: Math.random() * w,
+            y: initial ? Math.random() * h : -r - Math.random() * 40,
+            r: r,
+            v: r * 14 + 12,                          // fall speed px/s (bigger = closer = faster)
+            a: Math.random() * Math.PI * 2,          // sway phase
+            s: Math.random() * 0.8 + 0.3,            // sway speed
+            d: Math.random() * 22 + 8,               // sway distance
+            o: Math.random() * 0.45 + 0.45           // opacity
+        };
+    }
+
+    function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = window.innerWidth;
+        h = window.innerHeight;
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        var n = count();
+        while (flakes.length < n) flakes.push(make(true));
+        if (flakes.length > n) flakes.length = n;
+    }
+
+    function frame(now) {
+        if (!running) return;
+        var dt = Math.min((now - (last || now)) / 1000, 0.05);
+        last = now;
+        t += dt;
+        ctx.clearRect(0, 0, w, h);
+        for (var i = 0; i < flakes.length; i++) {
+            var f = flakes[i];
+            f.y += f.v * dt;
+            var x = f.x + Math.sin(t * f.s + f.a) * f.d;
+            if (f.y - f.r > h) { flakes[i] = make(false); continue; }
+            ctx.beginPath();
+            ctx.arc(x, f.y, f.r, 0, 6.2832);
+            // White with a faint blue edge so flakes stay visible on white pages too.
+            ctx.fillStyle = 'rgba(255,255,255,' + f.o + ')';
+            ctx.shadowColor = 'rgba(120,170,220,0.55)';
+            ctx.shadowBlur = 3;
+            ctx.fill();
+        }
+        requestAnimationFrame(frame);
+    }
+
+    function start() {
+        document.body.appendChild(canvas);
+        resize();
+        window.addEventListener('resize', resize);
+        document.addEventListener('visibilitychange', function () {
+            running = !document.hidden;
+            if (running) { last = 0; requestAnimationFrame(frame); }
+        });
+        requestAnimationFrame(frame);
+    }
+
+    if (document.body) start();
+    else document.addEventListener('DOMContentLoaded', start);
+})();
+</script>
+</body>
+</html>

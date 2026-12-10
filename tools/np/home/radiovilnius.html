@@ -1,0 +1,961 @@
+<!doctype html>
+<style>
+    @media (min-width: 1200px) {
+        .sviezios-sultys-menu-icon{
+            display:none;
+            background:#FF2E00;
+            color:white;
+            border-radius:50%;
+            transform: rotate(10deg);
+            position:relative;
+            /* display:inline-block; */
+            font-size: 0.07rem;
+            padding: 0.02rem 0.06rem;
+            bottom:0.18rem;
+            right:0.1rem;
+            border-top-left-radius: 25px;
+            border-bottom-left-radius: 25px;
+            border-top-right-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+    }
+
+    @media (max-width: 1200px) {
+        .sviezios-sultys-menu-icon{
+            display:none;
+            background: #FF2E00;
+            color: white;
+            border-radius: 50%;
+            transform: rotate(10deg);
+            position: relative;
+            /* display: inline-block; */
+            font-size: 0.35rem;
+            padding: 0.1rem 0.3rem;
+            bottom: 0.4rem;
+            right: 0.2rem;
+            border-top-left-radius: 25px;
+            border-bottom-left-radius: 25px;
+            border-top-right-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+    }
+
+</style>
+<html dir="ltr" lang="en-US" prefix="og: https://ogp.me/ns#" itemscope itemtype="http://schema.org/WebPage">
+<head>
+    <!-- Google Analytics (UA-210874723-1) removed: Universal Analytics stopped collecting data in 2024 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+        
+        if (!(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent))) {
+                // Remove the element for desktop devices
+                var elem = document.getElementById('menu-support-list-item');
+                if(elem?.parentNode){
+                    elem.parentNode.removeChild(elem);   
+                }
+        }
+
+        var targetNode = document.querySelector('#primary-menu-list');
+
+        // Create an observer instance
+        var observer = new MutationObserver(function(mutationsList, observer) {
+            // Loop through mutations
+            for(var mutation of mutationsList) {
+                // Check if nodes were added or removed
+                if (mutation.type === 'childList') {
+                    if (!(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent))) {
+                    // Remove the element for desktop devices
+                    var elem = document.getElementById('menu-support-list-item');
+                    if(elem?.parentNode){
+                        elem.parentNode.removeChild(elem);   
+                    }
+                }
+                }
+            }
+        });
+
+        // Configuration of the observer:
+        var config = { childList: true, subtree: true };
+
+        // Start observing the target node for configured mutations
+        observer.observe(targetNode, config);
+
+    });
+    </script>
+    <script>
+        function handleClick(){
+		    window.open("https://www.patreon.com/radiovilnius", '_blank');
+        }
+
+        function handleSupportUsClick(){
+            const button  = document.querySelector('[swg-standard-button="contribution"]');
+            if(button){
+                button.click();
+                const textToRemove =  document.querySelector(".sviezios-sultys-menu-icon");
+                if(textToRemove){
+                    textToRemove.remove();
+                }
+
+            }
+        }
+	</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="msapplication-TileColor" content="#FFFFFF">
+	<link href="https://radiovilnius.live/favicon.ico" type="image/x-icon" rel="shortcut icon">
+        <link rel="stylesheet" href="https://radiovilnius.live/wp-content/themes/radiovilnius/css/swiper-bundle.min.css"/>
+    <title>Radio Vilnius – Radio from Vilnius</title>
+
+		<!-- All in One SEO 5.0.6.2 - aioseo.com -->
+	<meta name="description" content="Radio from Vilnius" />
+	<meta name="robots" content="max-image-preview:large" />
+	<link rel="canonical" href="https://radiovilnius.live/" />
+	<link rel="next" href="https://radiovilnius.live/page/2/" />
+		<meta name="generator" content="All in One SEO (AIOSEO) 5.0.6.2" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="og:site_name" content="Radio Vilnius – Radio from Vilnius" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Radio Vilnius – Radio from Vilnius" />
+		<meta property="og:description" content="Radio from Vilnius" />
+		<meta property="og:url" content="https://radiovilnius.live/" />
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content="Radio Vilnius – Radio from Vilnius" />
+		<meta name="twitter:description" content="Radio from Vilnius" />
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https:\/\/radiovilnius.live\/#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/#listItem","position":1,"name":"Home","item":"https:\/\/radiovilnius.live\/","nextItem":{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/#listItem","name":"Shows"}},{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/#listItem","position":2,"name":"Shows","item":"https:\/\/radiovilnius.live\/category\/shows\/","nextItem":{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/false-nostalgia\/#listItem","name":"False Nostalgia w\/ Monika Seta"},"previousItem":{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/#listItem","name":"Home"}},{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/false-nostalgia\/#listItem","position":3,"name":"False Nostalgia w\/ Monika Seta","item":"https:\/\/radiovilnius.live\/category\/shows\/false-nostalgia\/","previousItem":{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/#listItem","name":"Shows"}},{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/34991-2\/#listItem","position":4,"previousItem":{"@type":"ListItem","@id":"https:\/\/radiovilnius.live\/category\/shows\/false-nostalgia\/#listItem","name":"False Nostalgia w\/ Monika Seta"}}]},{"@type":"CollectionPage","@id":"https:\/\/radiovilnius.live\/#collectionpage","url":"https:\/\/radiovilnius.live\/","name":"Radio Vilnius \u2013 Radio from Vilnius","description":"Radio from Vilnius","inLanguage":"en-US","isPartOf":{"@id":"https:\/\/radiovilnius.live\/#website"},"breadcrumb":{"@id":"https:\/\/radiovilnius.live\/#breadcrumblist"},"about":{"@id":"https:\/\/radiovilnius.live\/#organization"}},{"@type":"Organization","@id":"https:\/\/radiovilnius.live\/#organization","name":"Radio Vilnius","description":"Radio from Vilnius","url":"https:\/\/radiovilnius.live\/","sameAs":["https:\/\/www.facebook.com\/radiovilnius\/","https:\/\/www.instagram.com\/radiovilnius\/","https:\/\/www.tiktok.com\/@radio.vilnius"]},{"@type":"WebSite","@id":"https:\/\/radiovilnius.live\/#website","url":"https:\/\/radiovilnius.live\/","name":"Radio Vilnius","description":"Radio from Vilnius","inLanguage":"en-US","publisher":{"@id":"https:\/\/radiovilnius.live\/#organization"}}]}
+		</script>
+		<!-- All in One SEO -->
+
+<link rel='dns-prefetch' href='//news.google.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Radio Vilnius &raquo; Feed" href="https://radiovilnius.live/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Radio Vilnius &raquo; Comments Feed" href="https://radiovilnius.live/comments/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='uaf_client_css-css' href='https://radiovilnius.live/wp-content/uploads/useanyfont/uaf.css?ver=1735477782' media='all' />
+<link rel='stylesheet' id='style-css' href='https://radiovilnius.live/wp-content/themes/radiovilnius/css/frontend.min.css?ver=1792959228' media='all' />
+<script id="jquery-core-js" src="https://radiovilnius.live/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://radiovilnius.live/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="jquery-js-after">
+window.$ = window.jQuery;
+//# sourceURL=jquery-js-after
+</script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-WR9Q277" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["radiovilnius.live"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-WR9Q277");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<link rel="https://api.w.org/" href="https://radiovilnius.live/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://radiovilnius.live/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<meta name="generator" content="Site Kit by Google 1.193.0" /><script type="text/javascript">
+(function(url){
+	if(/(?:Chrome\/26\.0\.1410\.63 Safari\/537\.31|WordfenceTestMonBot)/.test(navigator.userAgent)){ return; }
+	var addEvent = function(evt, handler) {
+		if (window.addEventListener) {
+			document.addEventListener(evt, handler, false);
+		} else if (window.attachEvent) {
+			document.attachEvent('on' + evt, handler);
+		}
+	};
+	var removeEvent = function(evt, handler) {
+		if (window.removeEventListener) {
+			document.removeEventListener(evt, handler, false);
+		} else if (window.detachEvent) {
+			document.detachEvent('on' + evt, handler);
+		}
+	};
+	var evts = 'contextmenu dblclick drag dragend dragenter dragleave dragover dragstart drop keydown keypress keyup mousedown mousemove mouseout mouseover mouseup mousewheel scroll'.split(' ');
+	var logHuman = function() {
+		if (window.wfLogHumanRan) { return; }
+		window.wfLogHumanRan = true;
+		var wfscr = document.createElement('script');
+		wfscr.type = 'text/javascript';
+		wfscr.async = true;
+		wfscr.src = url + '&r=' + Math.random();
+		(document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(wfscr);
+		for (var i = 0; i < evts.length; i++) {
+			removeEvent(evts[i], logHuman);
+		}
+	};
+	for (var i = 0; i < evts.length; i++) {
+		addEvent(evts[i], logHuman);
+	}
+})('//radiovilnius.live/?wordfence_lh=1&hid=37302D66E64387A8EF7777D064222D08');
+</script><link rel="icon" href="https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-180x180.png" />
+<meta name="msapplication-TileImage" content="https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-270x270.png" />
+<style id="wp-custom-css">
+.simpay-btn{
+	visibility:hidden !important;
+}
+
+.simpay-test-mode-badge-container{
+	display: none !important;
+}
+
+@font-face {
+  font-family: 'DotGothic16';
+   src: url('/wp-content/themes/radiovilnius/fonts/DotGothic16.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+	font-display: block;
+}
+</style>
+    <style>
+    #header-support-button {
+        display:none !important;
+    }
+    @media (min-width: 1200px) and (orientation: landscape) and (hover: hover) and (pointer: fine) {
+        #header-support-button {
+            display:flex !important;
+        }
+    }
+    @media (max-width: 1200px) {
+	    #header-support-button {
+            display:none !important;
+		}
+        .menu-top-navigation-container{
+            align-items: flex-start !important;
+        }
+
+	}
+    @media screen and (min-width: 769px) and (max-width: 1199px) {
+        #header-support-button{
+            display:none !important;
+        }
+        #menu-support-list-item{
+            display:none !important;
+        }
+        .menu-top-navigation-container{
+            /* align-items: flex-start !important; */
+        }
+        .menu-top-navigation-container{
+            margin-left:0.3rem;
+        }
+    }
+    @media (min-width: 769px) {
+        #header-support-button-mobile{
+            display:none;
+        }
+    }
+
+
+    @media (min-width: 1200px) {
+
+        #menu-support-list-item{
+            display:none;
+        }
+        #header-support-button-mobile{
+            display:none;
+        }
+        .menu-top-navigation-container{
+            margin-left:0.3rem;
+        }
+	}
+    </style>
+</head>
+<body class="home blog wp-embed-responsive wp-theme-radiovilnius">
+    <script type="text/javascript">
+        var appUrl = 'https://radiovilnius.live';
+                var scheduleDataSt = [[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261207T000000","end":"20261207T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261207T070000","end":"20261207T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"0g79q47vpf481pmlileeshgsc4@google.com","start_time":"09:00","end_time":"11:00","start":"20261207T090000","end":"20261207T110000","name":"Mes jau dirbame","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261207T110000","end":"20261207T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"7044f67ntqbhjksfnb86a7dunp@google.com","start_time":"12:00","end_time":"13:00","start":"20261207T120000","end":"20261207T130000","name":"Pasaka kiekvienam w\/ Katya K\u00f3v","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"1hk5ve9u53p981e51mb5mglo9i@google.com","start_time":"13:00","end_time":"15:00","start":"20261207T130000","end":"20261207T150000","name":"Cool Air","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261207T150000","end":"20261207T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"01io54aodfmqj6f7m703rgrf6q@google.com","start_time":"16:00","end_time":"17:00","start":"20261207T140000Z","end":"20261207T150000Z","name":"Superkoloritas (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"5je7b3h73husnr3ugpelei5h06@google.com","start_time":"17:00","end_time":"20:00","start":"20261207T150000Z","end":"20261207T180000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"tsmad129eij22b44j8sp6j036i@google.com","start_time":"20:00","end_time":"22:00","start":"20261207T200000","end":"20261207T220000","name":"Audrona\u0161a","image":"https:\/\/drive.google.com\/open?id=1WARc8JRk3vprBHJMCoi2KSy_W706FmMS&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"22:00","end_time":"00:00","start":"20261207T220000","end":"20261208T000000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261208T000000","end":"20261208T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261208T070000","end":"20261208T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"5uri9ppqa4u19oeb87mj5e3ilg@google.com","start_time":"09:00","end_time":"11:00","start":"20261208T070000Z","end":"20261208T090000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261208T110000","end":"20261208T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"39drtju945op3dncpaf99h8tg6@google.com","start_time":"12:00","end_time":"13:00","start":"20261208T100000Z","end":"20261208T110000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2bib3ksekml7rv44m144g9d4tf@google.com","start_time":"13:00","end_time":"14:00","start":"20261208T110000Z","end":"20261208T120000Z","name":"Aik\u0161t\u0117je w\/ Matas \u0160iup\u0161inskas ir Lukas Rekevi\u010dius (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"1gtu8bmmd0khhhf6gb434fkcpu@google.com","start_time":"14:00","end_time":"15:00","start":"20261208T120000Z","end":"20261208T130000Z","name":"Puota w\/ Audrius Pocius, Deimant\u0117 Bulbenkait\u0117, \u017dygimantas Kudirka & Art\u016bras Bum\u0161teinas (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261208T150000","end":"20261208T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"6bhq7c93l9hstn8tr3qonjmnse@google.com","start_time":"16:00","end_time":"17:00","start":"20261208T140000Z","end":"20261208T150000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"6c7844fh0oui78v49mjl7uhl8n@google.com","start_time":"17:00","end_time":"18:00","start":"20261208T150000Z","end":"20261208T160000Z","name":"Energija w\/ Black Feeling (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"121j0n9q1a2urqkjlfotf6qvlu@google.com","start_time":"18:00","end_time":"19:00","start":"20261208T160000Z","end":"20261208T170000Z","name":"\u017demos Bangos w\/ Lukas Feser (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2lpsuqrckfpurnd4966bjpgmnm@google.com","start_time":"19:00","end_time":"20:00","start":"20261208T170000Z","end":"20261208T180000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"29qov94pq4nsdqlibk5khbu9tq@google.com","start_time":"20:00","end_time":"21:00","start":"20261208T200000","end":"20261208T210000","name":"Drum talk show Taktas po Takto: Aist\u0117 Kalvelyt\u0117","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"21:00","end_time":"23:00","start":"20261208T210000","end":"20261208T230000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261209T000000","end":"20261209T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261209T070000","end":"20261209T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"0g79q47vpf481pmlileeshgsc4@google.com","start_time":"09:00","end_time":"11:00","start":"20261209T090000","end":"20261209T110000","name":"Mes jau dirbame","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"5onu5k9divc9c98nsj8sivji4u@google.com","start_time":"11:00","end_time":"13:00","start":"20261209T110000","end":"20261209T130000","name":"Non Fixion with Donatas Ruo\u010das","image":"https:\/\/drive.google.com\/open?id=1kPd2NpZYvnB-zZDXhv9vVCzCzzLCu18G&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"9l7cf38haq98473uijt6m0bmbu@google.com","start_time":"13:00","end_time":"14:00","start":"20261209T130000","end":"20261209T140000","name":"Your neighbour Rupert, w\/ JL Murtaugh, Doma Wasilewska ir Gyongyvirag Agocs","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"t5fr7gjs8i0r7igc2f5vqd467h@google.com","start_time":"14:00","end_time":"15:00","start":"20261209T140000","end":"20261209T150000","name":"Laikas eina per miest\u0105","image":"https:\/\/drive.google.com\/open?id=1HxQhGApwloHQIHCBisYYyUMYQMrHBBZE&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261209T150000","end":"20261209T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"3fr6o5trmsg6mnn6oaa90c7bjm@google.com","start_time":"16:00","end_time":"18:00","start":"20261209T140000Z","end":"20261209T160000Z","name":"Dave Gives (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2e6qgbj341onplgk9itulv3jjr@google.com","start_time":"18:00","end_time":"19:00","start":"20261209T160000Z","end":"20261209T170000Z","name":"Hyper Moves w\/ Ani","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"5j285hvci7t1mleul0vpuoi1i5_R20261014T160000@google.com","start_time":"19:00","end_time":"20:00","start":"20261209T190000","end":"20261209T200000","name":"\u016ako kvadratai","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"b38uigl2be7gt7e9s177p6em5e@google.com","start_time":"20:00","end_time":"21:00","start":"20261209T200000","end":"20261209T210000","name":"False Nostalgia w Monika Seta \/ Two Years of False Nostalgia","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"21:00","end_time":"23:00","start":"20261209T210000","end":"20261209T230000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261210T000000","end":"20261210T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261210T070000","end":"20261210T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"0g79q47vpf481pmlileeshgsc4@google.com","start_time":"09:00","end_time":"11:00","start":"20261210T090000","end":"20261210T110000","name":"Mes jau dirbame","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261210T110000","end":"20261210T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mjfv25mvobf7vnrko9viujluog@google.com","start_time":"12:00","end_time":"13:00","start":"20261210T120000","end":"20261210T130000","name":"Frankofonijos antena \/ Nouvelle chanson fran\u00e7aise IIantena","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"001a7dqlgv4ogdq6k204rfja7c_R20251113T110000@google.com","start_time":"13:00","end_time":"14:00","start":"20261210T130000","end":"20261210T140000","name":"Mimika w\/ Do & Etika","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e917ddslvokj6jsfvd3maf7g1u@google.com","start_time":"14:00","end_time":"15:00","start":"20261210T140000","end":"20261210T150000","name":"Puota w\/ Audrius Pocius & Deimant\u0117 Bulbenkait\u0117","image":"https:\/\/drive.google.com\/open?id=1s2A318PdCaXrwBIwPltZSYPP1zZ4Mup5&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261210T150000","end":"20261210T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"vacbj7b4le75g7k09cuabvsvo0@google.com","start_time":"16:00","end_time":"18:00","start":"20261210T140000Z","end":"20261210T160000Z","name":"Elena Krukonyt\u0117 x Raivo","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"1g1fughof03irl1i0gnv1kskuk@google.com","start_time":"18:00","end_time":"19:00","start":"20261210T160000Z","end":"20261210T170000Z","name":"Bar Mediterraneo","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"32gf74scb4hgbg15523r2nh0p4_R20230905T160000@google.com","start_time":"19:00","end_time":"20:00","start":"20261210T190000","end":"20261210T200000","name":"NESVISTIEK\u010cIAMANOGYVENIMAS","image":"https:\/\/drive.google.com\/open?id=18msg2RTSkOo1PN19zfQYZdP5RVxMQSsz&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"4hprn3b495kouqla34oi5hl4b2@google.com","start_time":"20:00","end_time":"22:00","start":"20261210T180000Z","end":"20261210T200000Z","name":"Negative Evoliution","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"22:00","end_time":"00:00","start":"20261210T220000","end":"20261211T000000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261211T000000","end":"20261211T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261211T070000","end":"20261211T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"0g79q47vpf481pmlileeshgsc4@google.com","start_time":"09:00","end_time":"11:00","start":"20261211T090000","end":"20261211T110000","name":"Mes jau dirbame","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261211T110000","end":"20261211T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"rg56aapre102pi4h6v0c761eb0@google.com","start_time":"12:00","end_time":"13:00","start":"20261211T120000","end":"20261211T130000","name":"Pus\u0117 Dainos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"c5i3eob36oo30b9lcgp36b9kcpi62bb1coqjcbb3chi36c31c9ij4c1l6c@google.com","start_time":"13:00","end_time":"14:00","start":"20261211T110000Z","end":"20261211T120000Z","name":"Progine w\/ Real No Real","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"608ojmqnlbik9u3bhok0nlvmmg@google.com","start_time":"14:00","end_time":"15:00","start":"20261211T120000Z","end":"20261211T130000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261211T150000","end":"20261211T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"3rkn8u38oj7tcmlq0m8iiee02h@google.com","start_time":"16:00","end_time":"17:00","start":"20261211T140000Z","end":"20261211T150000Z","name":"Laikas eina per miest\u0105","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"p0i1jkql7kusubfcdiadd8tdhs@google.com","start_time":"17:00","end_time":"18:00","start":"20261211T150000Z","end":"20261211T160000Z","name":"Pupa","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"1gdb5p9r3chfkt7d35a3229dl6_R20231013T150000@google.com","start_time":"18:00","end_time":"19:00","start":"20261211T180000","end":"20261211T190000","name":"Matilda","image":"https:\/\/drive.google.com\/open?id=1p3szllVA-oOKZgRI0BVgBEj6ftS5so3v&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"1n4fv4pbukcj2aci5t7eoltafg@google.com","start_time":"19:00","end_time":"20:00","start":"20261211T170000Z","end":"20261211T180000Z","name":"10000 trax","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"28vkb3ob13iud5or9c3275svti@google.com","start_time":"20:00","end_time":"21:00","start":"20261211T180000Z","end":"20261211T190000Z","name":"Isterija w\/ Mirror Slave","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2vjebcjer59i5vgmvhqdrhlevj@google.com","start_time":"21:00","end_time":"22:00","start":"20261211T190000Z","end":"20261211T200000Z","name":"Traxx from wax w\/ Cyber (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"22:00","end_time":"00:00","start":"20261211T220000","end":"20261212T000000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261212T000000","end":"20261212T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261212T070000","end":"20261212T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"kthpl0l7j3o36siplej57bumgi@google.com","start_time":"09:00","end_time":"11:00","start":"20261212T090000","end":"20261212T110000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261212T110000","end":"20261212T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2ua5jslemqddaumsrqcsismqst@google.com","start_time":"14:00","end_time":"15:00","start":"20261212T120000Z","end":"20261212T130000Z","name":"Kovo 8 w\/ Rimant\u0117 \u0160ink\u016bn\u0117 (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261212T150000","end":"20261212T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"3s1ft2n23s8k13b00vocd1aoej@google.com","start_time":"16:00","end_time":"17:00","start":"20261212T140000Z","end":"20261212T150000Z","name":"Hidden River (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2jmtfe772ks5q6ut7cjahn47a6@google.com","start_time":"17:00","end_time":"18:00","start":"20261212T150000Z","end":"20261212T160000Z","name":"Scuba diving w\/ Rugi (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"2tan9jml8q017ofr6ppgjv506i@google.com","start_time":"18:00","end_time":"19:00","start":"20261212T160000Z","end":"20261212T170000Z","name":"Energija w\/ Black Feeling (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"22:00","end_time":"00:00","start":"20261212T220000","end":"20261213T000000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}],[{"id":"n2c0im2dq4invketl54n382oe4_R20250329T220000@google.com","start_time":"00:00","end_time":"06:00","start":"20261213T000000","end":"20261213T060000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"rp3jkp90q0pkfmu4ck32lrroq8@google.com","start_time":"07:00","end_time":"09:00","start":"20261213T070000","end":"20261213T090000","name":"Jazz Power Shower","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"16o3rlnqomo7inefj2nk6ev68i@google.com","start_time":"09:00","end_time":"11:00","start":"20261213T090000","end":"20261213T110000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1qdB9u1K_bCjBQ55ZFmvNYVGRLNQG6Wsx","isVideo":false,"tz":"Europe\/Vilnius"},{"id":"2s6mso2h0uoutu8hr3ear8ej2l@google.com","start_time":"11:00","end_time":"12:00","start":"20261213T110000","end":"20261213T120000","name":"Lietuvi\u0161kos muzikos archyvai Sukasi Planetos","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"mtj267p2esqlv15l9a4dk2guf7@google.com","start_time":"15:00","end_time":"16:00","start":"20261213T150000","end":"20261213T160000","name":"\u0160vie\u017eios sultys","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"0fdmurtuqcikmhs9de3u08k6pd@google.com","start_time":"16:00","end_time":"18:00","start":"20261213T140000Z","end":"20261213T160000Z","name":"Kabinetas w\/ Redaktorius & Bora (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"496ccso66evki03esq2tv7tumq@google.com","start_time":"18:00","end_time":"19:00","start":"20261213T160000Z","end":"20261213T170000Z","name":"Nesi (R)","image":null,"isVideo":null,"tz":"Europe\/Vilnius"},{"id":"e49i3dtk5kku6kb61dpodbonaa@google.com","start_time":"22:00","end_time":"00:00","start":"20261213T220000","end":"20261214T000000","name":"Laikas Eina per Miest\u0105","image":"https:\/\/drive.google.com\/open?id=1M2OGbmLDsmusgb16YCx4CQQATRBfh6qi&authuser=0","isVideo":false,"tz":"Europe\/Vilnius"}]];
+            </script>
+    <audio id="stream-engine" src="https://transliacija.audiomastering.lt/radiovilnius-mp3" preload="metadata"></audio>
+    <header class="header" id="navigation">
+        <div class="wrap">
+            <div class="top">
+                <a href="https://radiovilnius.live" class="logo">
+                    <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#a)" fill="#2D3F3B">
+                            <path d="M34.6712 0h-8.6694v37.6924h-8.6639V52h8.6639V37.6924h8.6694V52h8.6639V37.6924h-8.6639V0z"/>
+                            <path d="M17.3389 8.66853V0H0v8.66853h8.67506V29.0183H0v8.6741h.0111936V52H8.67506V37.6924h8.66384V8.66853zM52.0013 0h-8.6639v37.6924h8.6639V0z"/>
+                        </g>
+                        <defs>
+                            <clipPath id="a">
+                                <path fill="#fff" d="M0 0h52v52H0z"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </a>
+                <div class="ellipse ellipse-red player-live">
+                    <span>LIVE</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>                </div>
+                                <div class="info player-info">
+                    <div class="marquee">
+                        <div>
+                            <div>
+                                <div>
+                                    <span class="player-show-title"></span><br>
+                                    <span class="player-episode-title italic"></span>
+                                </div>
+                            </div>
+                            <div>
+                                <div>
+                                    <span class="player-show-title"></span><br>
+                                    <span class="player-episode-title italic"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="player-time"><span class="player-time-current"></span> <span class="player-time-remaining"></span></i>
+                </div>
+                <div id="primary-menu-list" class="header-right">
+                    <div class="menu-top-navigation-container"><ul id="menu-top-navigation" class="menu"><li id="menu-item-705" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-705"><a href="https://radiovilnius.live/category/shows/">Archive</a></li>
+<li id="menu-item-704" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-704"><a href="https://radiovilnius.live/calendar/">Events</a></li>
+<li id="menu-item-10793" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10793"><a target="_blank" href="https://shop.radiovilnius.live/">Shop</a></li>
+<li id="menu-item-26312" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26312"><a href="https://radiovilnius.live/about/">About</a></li>
+<li id="menu-item-23675" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23675"><a href="https://radiovilnius.live/svieziossultys/">Sultys</a><span class='sviezios-sultys-menu-icon'>ŠVIEŽIOS</span></li>
+<li id="menu-support-list-item" style="margin-top:1.5rem;"><a style="border:1px solid black;border-radius:50%;padding:0.4rem;background:none;font-size:0.5rem;display:flex;justify-content:center;" onclick="handleSupportUsClick()" id="header-support-button-mobile">SUPPORT US</a></li></ul></div>                </div>
+                <form class="search-form">
+                    <input type="text" placeholder="Search" />
+                    <svg class="search-icon desktop-hide"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#search" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#search"></use></svg>                </form>
+                <div style="display:flex;justify-content:space-between;align-content:center;align-items:center;width:1.75rem">
+                    <div>
+                        <a id="header-support-button" style="cursor:pointer;border:1px solid black;border-radius:50%;padding:0.1rem;background:none;display: flex;" onclick="handleSupportUsClick()">SUPPORT US</a>
+                    </div>
+                    <div class="search-btn">
+                        <svg class="search"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#search" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#search"></use></svg>                        <svg class="x"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#x" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#x"></use></svg>                    </div>
+                </div>
+                <div class="menu-click desktop-hide">
+                    <span>MENU</span>
+                    <svg class="x desktop-hide"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#x" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#x"></use></svg>                </div>
+            </div>
+
+            <!-- Mix player -->
+            <div id="mix-player" class="inactive">
+                <div class="mix-player-buttons">
+                    <button class="mix-player-play hidden"><span class="sr-only">Play</span></button>
+                    <button class="mix-player-pause"><span class="sr-only">Pause</span></button>
+                </div>
+                <div class="mix-player-timeline">
+                    <div class="mix-scrubber-indicator"></div>
+                    <div class="mix-info">
+                        <i class="mix-info-title"></i>
+                        <i class="mix-info-time">— <span>0:00:00</span>/<span>0:00:00</span></i>
+                    </div>
+                </div>
+                <div>
+                    <a class="mix-info-button" href="/mix/detail"><span class="sr-only">Nėra Laiko w/ Pijus Džiugas Meižis</span></a>
+                </div>
+            </div>
+            <!-- End Mix player -->
+        </div>
+    </header>
+    <button swg-standard-button="contribution" style="display:none;"></button>
+    <div id="website" class="wrap">
+        <div id="content">
+<div class="slider swiper-container">
+    <div class="swiper-wrapper">
+                        <div class="swiper-slide slide">
+                                        
+                    <a href="https://radiovilnius.live/matas-siupsinskas-ir-lukas-rekevicius/"  class="image-wrapper-link">
+                        <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/PXL_20261201_125134999.MP_-1568x882.jpg)"></div>
+                    </a>
+
+                    <div class="text">
+                        <h2>
+                            <a href="https://radiovilnius.live/matas-siupsinskas-ir-lukas-rekevicius/" >
+                                Aikštėje • Matas Šiupšinskas ir Lukas Rekevičius • <span>2026.12.01</span>
+                            </a>
+                        </h2>
+                        
+                                                    <p>Ar norint pakeisti miestą būtina laukti didelių investicijų, architektūrinių projektų ir valdžios leidimų? O gal galima pradėti nuo nedidelių eksperimentų – pasodinti augalų, įrengti sūpynes, parkavimo vietoje pastatyti suolą arba nupiešti naujas baltas linijas gatvėje?
+
+Apie urbanistinį partizanavimą, neišnaudotą posovietinio miesto potencialą ir mažų pokyčių galią laidoje „Aikštėje“ kalbamės su architektu Luku Rekevičiumi.</p>
+                        
+                        
+                                            </div>
+                </div>
+                        <div class="swiper-slide slide">
+                                        
+                    <a href="https://shop.radiovilnius.live" target="_blank" rel="noreferrer noopener" class="image-wrapper-link">
+                        <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/Radio-Vilnius-Merch-13-1568x1049.jpeg)"></div>
+                    </a>
+
+                    <div class="text">
+                        <h2>
+                            <a href="https://shop.radiovilnius.live" target="_blank" rel="noreferrer noopener">
+                                 • Merch • <span>2026.11.10</span>
+                            </a>
+                        </h2>
+                        
+                                                    <p>Check the new additions to the Radio Vilnius merch collection!</p>
+                        
+                                                    <a href="https://shop.radiovilnius.live" target="_blank" rel="noreferrer noopener" class="ellipse ellipse-2">
+                                <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-2" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-2"></use></svg>                                <span>Here</span>
+                            </a>
+                        
+                                            </div>
+                </div>
+                        <div class="swiper-slide slide">
+                                        
+                    <a href="https://radiovilnius.live/34437-2/"  class="image-wrapper-link">
+                        <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/kalba-sultys-11.04-1568x1177.jpg)"></div>
+                    </a>
+
+                    <div class="text">
+                        <h2>
+                            <a href="https://radiovilnius.live/34437-2/" >
+                                Kalba Sultys • w/ Ginklas (Peilis) • <span>2026.11.04</span>
+                            </a>
+                        </h2>
+                        
+                                                    <p>Laidoje „Kalba sultys“ Domininkas Kunčinas tęsia pažintį su kylančiomis grupėmis - naujausiame epizode svečiuojasi grupė Ginklas (Peilis)</p>
+                        
+                        
+                                            </div>
+                </div>
+                        <div class="swiper-slide slide">
+                                        
+                    <a href="" target="_blank" rel="noreferrer noopener" class="image-wrapper-link">
+                        <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2025/10/Instagram-post-101-1568x1045.png)"></div>
+                    </a>
+
+                    <div class="text">
+                        <h2>
+                            <a href="" target="_blank" rel="noreferrer noopener">
+                                 • ŠVIEŽIOS SULTYS, WRU?? • <span>2026.10.13</span>
+                            </a>
+                        </h2>
+                        
+                                                    <p>Gabalų (su nurodyta metadata / mp3 formatu / google drive link'e) ir trumpų bio laukiam adresu sultys@radiovilnius.live 
+<br> 
+<br> 
+Projektą finansuoja Lietuvos Kultūros Taryba bei Autorių teisių ir gretutinių teisių apsauga. </p>
+                        
+                        
+                                            </div>
+                </div>
+                        <div class="swiper-slide slide">
+                                        
+                    <a href="https://radiovilnius.live/liepa-vozgirdaite-suzanne-ciani/"  class="image-wrapper-link">
+                        <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/10/IMG_1407.jpg)"></div>
+                    </a>
+
+                    <div class="text">
+                        <h2>
+                            <a href="https://radiovilnius.live/liepa-vozgirdaite-suzanne-ciani/" >
+                                Elevators • Liepa Vozgirdaitė &#038; Suzanne Ciani • <span>2026.10.07</span>
+                            </a>
+                        </h2>
+                        
+                                                    <p>A conversation with electronic music pioneer Suzanne Ciani ahead of her performance at Elevators, Radio Vilnius’ event series dedicated to women composers reshaping the music scene. </p>
+                        
+                        
+                                            </div>
+                </div>
+            </div>
+            <div class="pagination">
+                            <div class="ellipse ellipse-active">
+                    <span>1</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border"></use></svg>                </div>
+                            <div class="ellipse">
+                    <span>2</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border"></use></svg>                </div>
+                            <div class="ellipse">
+                    <span>3</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border"></use></svg>                </div>
+                            <div class="ellipse">
+                    <span>4</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border"></use></svg>                </div>
+                            <div class="ellipse">
+                    <span>5</span>
+                    <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse-border"></use></svg>                </div>
+                    </div>
+    </div>
+<div class="block">
+    <h2>
+        Fresh air
+    </h2>
+    <div class="items">
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/IMG_5837-scaled-e1796837586266-1024x859.jpg)">
+        <a href="https://radiovilnius.live/34991-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34991-2/" data-cloudplayer="https://hearthis.at/radiovilnius/false-nostalgia-w-monika-seta-two-years-of-false-nostalgia-december-09-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/false-nostalgia/" title="False Nostalgia w/ Monika Seta"><span>False Nostalgia w/ Monika Seta</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34991-2/">
+                                <span>2026.12.09</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/hip-ho/" rel="tag">hip-ho</a><a href="https://radiovilnius.live/tag/new-wave/" rel="tag">New Wave</a><a href="https://radiovilnius.live/tag/synth-pop/" rel="tag">Synth-Pop</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/Uko-kvadratai-12.09-1024x576.jpg)">
+        <a href="https://radiovilnius.live/34997-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34997-2/" data-cloudplayer="https://hearthis.at/radiovilnius/uko-kvadratai-december-9-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/uko-kvadratai/" title="Ūko kvadratai"><span>Ūko kvadratai</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34997-2/">
+                                <span>2026.12.09</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/dub-techno/" rel="tag">Dub Techno</a><a href="https://radiovilnius.live/tag/electronic/" rel="tag">Electronic</a><a href="https://radiovilnius.live/tag/vinyl/" rel="tag">Vinyl</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/IMG_2212.jpg)">
+        <a href="https://radiovilnius.live/34990-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34990-2/" data-cloudplayer="https://hearthis.at/radiovilnius/hyper-moves-w-ani-december-9-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/hyper-moves-w-ani/" title="Hyper Moves w/ Ani"><span>Hyper Moves w/ Ani</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34990-2/">
+                                <span>2026.12.09</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/deconstructed-club/" rel="tag">deconstructed club</a><a href="https://radiovilnius.live/tag/dubstep/" rel="tag">Dubstep</a><a href="https://radiovilnius.live/tag/techno/" rel="tag">Techno</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/Mes-jau-dirbame-12.09-1024x768.jpg)">
+        <a href="https://radiovilnius.live/alex-ir-milda-vysniauskaite/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/alex-ir-milda-vysniauskaite/" data-cloudplayer="https://hearthis.at/radiovilnius/mes-jau-dirbame-december-9-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/mes-jau-dirbame/" title="Mes jau dirbame"><span>Mes jau dirbame</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/alex-ir-milda-vysniauskaite/">
+                <span class="italic">Alex ir Milda Vyšniauskaitė</span><br>                <span>2026.12.09</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/downtempo/" rel="tag">Downtempo</a><a href="https://radiovilnius.live/tag/dream-pop/" rel="tag">Dream Pop</a><a href="https://radiovilnius.live/tag/talk-show/" rel="tag">Talk Show</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/Taktas-po-Takto-w-Aiste-Kalvelyte-1024x727.jpg)">
+        <a href="https://radiovilnius.live/aiste-kalvelyte/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/aiste-kalvelyte/" data-cloudplayer="https://hearthis.at/radiovilnius/drum-talk-show-taktas-po-takto-aiste-kalvelyte-december-8-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/drums-talk-show-taktas-po-takto/" title="Drum talk show Taktas po Takto"><span>Drum talk show Taktas po Takto</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/aiste-kalvelyte/">
+                <span class="italic">Aistė Kalvelytė</span><br>                <span>2026.12.08</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/talk-show/" rel="tag">Talk Show</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/PXL_20261207_180926413-1024x576.jpg)">
+        <a href="https://radiovilnius.live/w-sacral-rage/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/w-sacral-rage/" data-cloudplayer="https://hearthis.at/radiovilnius/audronasa-december-7-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/audronasa/" title="Audronaša"><span>Audronaša</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/w-sacral-rage/">
+                <span class="italic">w/ Sacral Rage</span><br>                <span>2026.12.08</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/interview/" rel="tag">Interview</a><a href="https://radiovilnius.live/tag/metal/" rel="tag">Metal</a><a href="https://radiovilnius.live/tag/talk-show/" rel="tag">Talk Show</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/PXL_20261207_113226481-1024x576.jpg)">
+        <a href="https://radiovilnius.live/34975-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34975-2/" data-cloudplayer="https://hearthis.at/radiovilnius/cool-air-december-7-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/cool-air/" title="Cool Air"><span>Cool Air</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34975-2/">
+                                <span>2026.12.08</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/post-rock/" rel="tag">Post Rock</a><a href="https://radiovilnius.live/tag/psychedelic/" rel="tag">Psychedelic</a><a href="https://radiovilnius.live/tag/shoegaze/" rel="tag">Shoegaze</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/PXL_20261207_101709899-1024x576.jpg)">
+        <a href="https://radiovilnius.live/34970-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34970-2/" data-cloudplayer="https://hearthis.at/radiovilnius/katya-kov-december-7-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/pasaka-kiekvienam/" title="Pasaka kiekvienam w/ Katya Kóv"><span>Pasaka kiekvienam w/ Katya Kóv</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34970-2/">
+                                <span>2026.12.08</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/alternative/" rel="tag">Alternative</a><a href="https://radiovilnius.live/tag/funk/" rel="tag">Funk</a><a href="https://radiovilnius.live/tag/world/" rel="tag">World</a>    </div>
+</div>
+            </div>
+</div>
+<div class="block">
+    <h2>
+        Must not miss
+    </h2>
+    <div class="items">
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/12/IMG_7678-1024x768.jpg)">
+        <a href="https://radiovilnius.live/34856-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34856-2/" data-cloudplayer="https://hearthis.at/radiovilnius/superkoloritas-december-1-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/superkoloritas/" title="Superkoloritas"><span>Superkoloritas</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34856-2/">
+                                <span>2026.12.01</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/world/" rel="tag">World</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/nesi-11.30-1024x576.jpg)">
+        <a href="https://radiovilnius.live/keliauja/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/keliauja/" data-cloudplayer="https://hearthis.at/radiovilnius/nesi-november-27-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/nesi/" title="nesi"><span>nesi</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/keliauja/">
+                <span class="italic">keliauja</span><br>                <span>2026.11.30</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/folk/" rel="tag">Folk</a><a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/psychedelic/" rel="tag">Psychedelic</a><a href="https://radiovilnius.live/tag/world/" rel="tag">World</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/R1-04015-0033-1024x692.jpg)">
+        <a href="https://radiovilnius.live/listen-to-jokubas-vaicekauskas-jack-faber-hiroko-tsuchimoto/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/listen-to-jokubas-vaicekauskas-jack-faber-hiroko-tsuchimoto/" data-cloudplayer="https://hearthis.at/radiovilnius/paganyk-ausis-caa-listen-to-jokubas-vaicekauskas-jack-faber-hiroko-tsuchimotoaa-november-30-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/paganyk-ausis/" title="Paganyk ausis"><span>Paganyk ausis</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/listen-to-jokubas-vaicekauskas-jack-faber-hiroko-tsuchimoto/">
+                <span class="italic">Listen to Jokūbas Vaicekauskas, Jack Faber &#038; Hiroko Tsuchimoto </span><br>                <span>2026.11.30</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/spoken-word/" rel="tag">Spoken Word</a><a href="https://radiovilnius.live/tag/talk-show/" rel="tag">Talk Show</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/Keisti-Sokiai-Every-once-in-a-while-I-come-back-to-air-1024x903.jpg)">
+        <a href="https://radiovilnius.live/34826-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34826-2/" data-cloudplayer="https://hearthis.at/radiovilnius/keisti-sokiai-w-benikasas-november-29-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/keisti-sokiai-benikasas/" title="Keisti Šokiai w/ Benikasas"><span>Keisti Šokiai w/ Benikasas</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34826-2/">
+                                <span>2026.11.29</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/alternative-rock/" rel="tag">Alternative Rock</a><a href="https://radiovilnius.live/tag/disco/" rel="tag">Disco</a><a href="https://radiovilnius.live/tag/funk/" rel="tag">Funk</a><a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/new-wave/" rel="tag">New Wave</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/Struggle-bus-11.27-scaled-e1795779436774-1024x917.jpg)">
+        <a href="https://radiovilnius.live/34803-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34803-2/" data-cloudplayer="https://hearthis.at/radiovilnius/struggle-bus-w-roy-november-27-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/struggle-bus-w-roy/" title="Struggle Bus w/ Roy"><span>Struggle Bus w/ Roy</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34803-2/">
+                                <span>2026.11.27</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/folk/" rel="tag">Folk</a><a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/poetry/" rel="tag">Poetry</a><a href="https://radiovilnius.live/tag/spoken-word/" rel="tag">Spoken Word</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/Geliu-gatve-11.24-1024x576.jpg)">
+        <a href="https://radiovilnius.live/34758-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34758-2/" data-cloudplayer="https://hearthis.at/radiovilnius/geliu-gatve-w-pakalniskis-november-24-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/geliu-gatve-w-pakalniskis/" title="Gėlių gatvė w/ Pakalniškis"><span>Gėlių gatvė w/ Pakalniškis</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34758-2/">
+                                <span>2026.11.24</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/alternative-rock/" rel="tag">Alternative Rock</a><a href="https://radiovilnius.live/tag/indie/" rel="tag">Indie</a><a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/PXL_20261123_101513821-1024x576.jpg)">
+        <a href="https://radiovilnius.live/34749-2/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/34749-2/" data-cloudplayer="https://hearthis.at/radiovilnius/cool-air-november-23-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/cool-air/" title="Cool Air"><span>Cool Air</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/34749-2/">
+                                <span>2026.11.23</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/ambient/" rel="tag">Ambient</a><a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a>    </div>
+</div>
+                    
+<div class="item">
+    <div class="image" style="background-image: url(https://radiovilnius.live/wp-content/uploads/2026/11/Footnotes-11.19-1024x576.jpg)">
+        <a href="https://radiovilnius.live/w-ieva-martuseviciute-rimante-kulvinskyte/">
+            <!-- add mixcloud url to the play button -->
+
+<!-- add mixcloud url to the play button -->
+        <div class="ellipse ellipse-red rv-button player-control player-play"  role="button" aria-label="Play" data-permalink="https://radiovilnius.live/w-ieva-martuseviciute-rimante-kulvinskyte/" data-cloudplayer="https://hearthis.at/radiovilnius/footnotes-w-ieva-martuseviciute-rimante-kulvinskyte-november-19-2026/">
+        <svg><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#ellipse"></use></svg>        <svg class="play"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#play"></use></svg>        <svg class="stop"><use xlink:href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop" href="https://radiovilnius.live/wp-content/themes/radiovilnius/img/sprite.svg#stop"></use></svg>    </div>
+        </a>
+    </div>
+    <h3>
+        <div>
+            <a href="https://radiovilnius.live/category/shows/footnotes/" title="Footnotes"><span>Footnotes</span></a>
+        </div>
+        <div>
+            <a href="https://radiovilnius.live/w-ieva-martuseviciute-rimante-kulvinskyte/">
+                <span class="italic">w/ Ieva Martusevičiūtė &#038; Rimantė Kulvinskytė</span><br>                <span>2026.11.19</span>
+            </a>
+        </div>
+    </h3>
+    <div class="tags">
+        <a href="https://radiovilnius.live/tag/must-not-miss/" rel="tag">Must not miss</a><a href="https://radiovilnius.live/tag/talk-show/" rel="tag">Talk Show</a>    </div>
+</div>
+            </div>
+</div>
+<div class="split logo-split">
+    <div class="split-left">
+        <a class="split-logo" href="#">
+            <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#a)" fill="#2D3F3B">
+                    <path d="M34.6712 0h-8.6694v37.6924h-8.6639V52h8.6639V37.6924h8.6694V52h8.6639V37.6924h-8.6639V0z"/>
+                    <path d="M17.3389 8.66853V0H0v8.66853h8.67506V29.0183H0v8.6741h.0111936V52H8.67506V37.6924h8.66384V8.66853zM52.0013 0h-8.6639v37.6924h8.6639V0z"/>
+                </g>
+                <defs>
+                    <clipPath id="a">
+                        <path fill="#fff" d="M0 0h52v52H0z"/>
+                    </clipPath>
+                </defs>
+            </svg>
+        </a>
+        <p>
+                        <p>were you ever driving at 3 in the morning down some 2 lane road &amp; it was raining &amp; the only thing you can get on the radio is some station out of nowhere which comes in perfectly clear &amp; plays great music like life is but a dream du wop du wop &amp; you just turn it up &amp; say to yourself “where has this track been all my life?”</p>
+<p>well, that’s how we feel here at Radio Vilnius&#8217; studio everyday.</p>
+            <br>
+                    </p>
+
+    </div>
+    <nav class="schedule-navigation split-right">
+                    <div class="list-header">
+                                <span href="#" class="day" data-minus="-3">Mo</span>•<span href="#" class="day" data-minus="-2">Tu</span>•<span href="#" class="day" data-minus="-1">We</span>•<span href="#" class="day" data-minus="0">Th</span>•<span href="#" class="day" data-minus="1">Fr</span>•<span href="#" class="day" data-minus="2">Sa</span>•<span href="#" class="day" data-minus="3">Su</span>
+            </div>
+                <div class="list schedule-table">
+            <div></div>
+        </div>
+    </nav>
+</div>
+    </div>
+    <div class="split split-footer">
+        <div class="split-left">
+            <div class="footer-left">
+                <div>
+                    <span>All rights reserved</span>  •  <a href="mailto:info@radiovilnius.live">info@radiovilnius.live</a>
+                </div>
+            </div>
+        </div>
+        <div class="split-right">
+            <div class="footer-right">
+                <a target="_blank" href="https://instagram.com/radiovilnius">Instagram</a>  •  <a target="_blank" href="https://www.facebook.com/radiovilnius">Facebook</a>
+                            </div>
+        </div>
+    </div>
+    </div>
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/radiovilnius/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="upndev-plugins-js" src="https://radiovilnius.live/wp-content/themes/radiovilnius/js/plugins.min.js?ver=1792958199"></script>
+<script id="upndev-main-js" src="https://radiovilnius.live/wp-content/themes/radiovilnius/js/frontend.js?ver=1796067146"></script>
+<script id="custom-payment-script-js" src="https://radiovilnius.live/wp-content/themes/radiovilnius/js/wpsimplepay.js"></script>
+
+<!-- Google Reader Revenue Manager snippet added by Site Kit -->
+<script id="google_swgjs-js-before">
+(self.SWG_BASIC=self.SWG_BASIC||[]).push(basicSubscriptions=>{basicSubscriptions.init({"type":"NewsArticle","isPartOfType":["Product"],"isPartOfProductId":"CAowvci2DA:openaccess","clientOptions":{"theme":"light","lang":"en-US"}});});
+//# sourceURL=google_swgjs-js-before
+</script>
+<script async data-wp-strategy="async" id="google_swgjs-js" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
+
+<!-- End Google Reader Revenue Manager snippet added by Site Kit -->
+<script id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":0,"isReadableSinglePost":false,"hasVimeoEmbed":false,"wordCount":0,"estimatedReadTimeSeconds":0,"isLastPageOfMultiPagePost":false,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="https://radiovilnius.live/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Lietuviška muzika 24/7 – PATEJAGO Radijas</title>
+<meta name="description" content="PATEJAGO Radijas groja tik lietuvišką muziką. Įkurta 2018 m. spalio 28 d. Klausyk gyvai internetu 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="a11y" id="a11y">
+  <button class="a11y-fab" id="a11yFab" aria-label="Prieinamumo nustatymai" aria-expanded="false" aria-controls="a11yPanel"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></button>
+  <div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="Prieinamumo nustatymai" aria-hidden="true">
+    <div class="a11y-head"><strong>Prieinamumas</strong><button id="a11yClose" aria-label="Uždaryti">×</button></div>
+    <div class="a11y-group"><span class="a11y-label">Tema</span><div class="a11y-seg"><button class="a11y-seg-btn" data-theme="dark">Tamsi</button><button class="a11y-seg-btn" data-theme="light">Šviesi</button></div></div>
+    <div class="a11y-group"><span class="a11y-label">Akcento spalva</span><div class="a11y-colors">
+      <button class="a11y-color" data-accent="default" style="--c:#B77900" aria-label="Numatyta"></button><button class="a11y-color" data-accent="green" style="--c:#2ecc71" aria-label="Žalia"></button><button class="a11y-color" data-accent="blue" style="--c:#3b82f6" aria-label="Mėlyna"></button><button class="a11y-color" data-accent="red" style="--c:#ef4444" aria-label="Raudona"></button><button class="a11y-color" data-accent="orange" style="--c:#f59e0b" aria-label="Oranžinė"></button><button class="a11y-color" data-accent="purple" style="--c:#a855f7" aria-label="Violetinė"></button><button class="a11y-color" data-accent="pink" style="--c:#ec4899" aria-label="Rožinė"></button><button class="a11y-color" data-accent="cyan" style="--c:#06b6d4" aria-label="Žydra"></button><button class="a11y-color" data-accent="white" style="--c:#fff" aria-label="Balta"></button><button class="a11y-color" data-accent="black" style="--c:#111" aria-label="Juoda"></button>
+    </div></div>
+    <div class="a11y-group"><span class="a11y-label">Teksto dydis</span><div class="a11y-seg"><button class="a11y-seg-btn" data-size="sm">Mažas</button><button class="a11y-seg-btn" data-size="md">Vidutinis</button><button class="a11y-seg-btn" data-size="lg">Didelis</button><button class="a11y-seg-btn" data-size="xl">XL</button></div></div>
+    <button class="a11y-toggle" data-toggle="contrast"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i><span>Didelis kontrastas</span></button>
+    <button class="a11y-toggle" data-toggle="dyslexia"><i class="fa-solid fa-spell-check" aria-hidden="true"></i><span>Patogus skaitymui</span></button>
+    <button class="a11y-toggle" data-toggle="motion"><i class="fa-solid fa-person-walking" aria-hidden="true"></i><span>Mažiau judesių</span></button>
+    <button class="a11y-toggle" data-toggle="underline"><i class="fa-solid fa-link" aria-hidden="true"></i><span>Paryškinti nuorodas</span></button>
+  </div>
+</div>
+
+<button class="to-top-btn" id="toTopBtn" aria-label="Grįžti į viršų"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button>
+
+<div class="request-chat" id="requestChat">
+  <div class="request-panel" id="requestPanel" aria-hidden="true">
+    <div class="request-head"><div><strong>Dainų pageidavimas</strong><div class="muted-sm">PATEJAGO Radijas</div></div><button id="requestClose" aria-label="Uždaryti">×</button></div>
+    <div style="padding:.8rem 1rem;font-size:.84rem;color:var(--text-2)">Sveiki! Pasirinkite lietuvišką dainą iš sąrašo ir užsakyti į eterį.</div>
+    <div class="request-form">
+      <a class="btn btn-primary" href="pageidavimai.php" style="width:100%;justify-content:center">Eiti į pageidavimus</a>
+      <div id="requestStatus" aria-live="polite" style="min-height:1em;text-align:center;font-size:.8rem;color:var(--muted)"></div>
+    </div>
+  </div>
+  <button class="request-fab" id="requestOpen" aria-label="Dainų pageidavimas" aria-expanded="false"><i class="fa-solid fa-comments" aria-hidden="true"></i></button>
+</div>
+
+<header class="top-header">
+  <a href="index.php" class="logo" style="display:flex;align-items:center;gap:.55rem"><img src="img/logo.jpg" alt="PATEJAGO Radijas logotipas" width="34" height="34" style="width:34px;height:34px;object-fit:cover;border-radius:6px;border:1px solid var(--line)"><span>PATEJAGO <span>Radijas</span></span></a>
+  <div class="clock" role="timer" aria-label="Dabartinis laikas"><span class="clock-date" id="clockDate">–</span><span class="clock-time" id="clockTime">–:–</span></div>
+</header>
+<nav class="desktop-nav" aria-label="Pagrindinė navigacija">
+  <a href="index.php" class="logo" style="display:flex;align-items:center;gap:.6rem"><img src="img/logo.jpg" alt="PATEJAGO Radijas logotipas" width="36" height="36" style="width:36px;height:36px;object-fit:cover;border-radius:8px;border:1px solid var(--line)"><span>PATEJAGO <span>Radijas</span></span></a>
+  <ul class="nav-links">
+    <li><a href="grotuvas.php" class="">Grotuvas</a></li>
+    <li><a href="pageidavimai.php" class="">Pageidavimai</a></li>
+    <li><a href="index.php#laidos" class="">Laidos</a></li>
+    <li><a href="index.php#vedejai" class="">Vedėjai</a></li>
+    <li><a href="index.php#apie" class="">Apie</a></li>
+    <li><a href="kontaktai.php" class="">Kontaktai</a></li>
+  </ul>
+  <div class="clock"><span class="clock-date" id="clockDateDesk">–</span><span class="clock-time" id="clockTimeDesk">–:–</span></div>
+</nav>
+<section class="hero" id="pradzia">
+  <div class="hero-media" aria-hidden="true"><img src="img/hero.png" alt="" loading="eager"></div>
+  <div class="hero-inner">
+    <div>
+      <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1rem"><img src="img/logo.jpg" alt="PATEJAGO Radijas logotipas" width="64" height="64" style="width:64px;height:64px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.18);box-shadow:0 8px 28px rgba(0,0,0,.35)"><div class="station-id"><i aria-hidden="true"></i>Internet radijas · 24/7 · Lietuviška muzika</div></div>
+      <h1>Patejago <em>Radijas</em></h1>
+      <p class="hero-sub">Geriausia visos Lietuvos muzika. Įkurta 2018 m. spalio 28 d. Skamba internetu be pertraukų – nuo senų hitų iki naujų įrašų.</p>
+      <div class="hero-actions">
+        <a href="grotuvas.php" class="btn btn-primary"><i class="fa-solid fa-play" aria-hidden="true"></i> Klausyti gyvai</a>
+        <a href="#laidos" class="btn btn-ghost">Eterio programa</a>
+      </div>
+      <div class="hero-meta"><span><strong>Įkurta</strong> 2018</span><span><strong>Transliacija</strong> internetu</span><span><strong>Repertuaras</strong> 100% lietuviškai</span></div>
+    </div>
+
+    <aside class="live-panel" id="dabar-eteryje" aria-label="Dabar eteryje">
+      <div class="live-head"><span class="meta">Dabar eteryje</span><span class="live-tag-wrap"><span class="live-dot"></span><span class="meta" style="color:var(--accent-2)">Tiesiogiai</span></span></div>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:.6rem 0 .2rem"><span class="meta">Dabar skamba</span><span class="meta" id="vps-updated" style="font-size:.68rem">–</span></div>
+      <div class="live-title" id="vps-full-title">AGNE - DU VIENAME</div>
+      <div id="vps-artist" style="font-size:.82rem;color:#D8C9A8;min-height:1.2em">AGNE</div>
+      <div class="eq" id="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="controls">
+        <button class="big-play play-btn" aria-label="Groti"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+        <div style="min-width:0;flex:1">
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+            <span style="display:inline-flex;align-items:center;gap:.4rem;background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.32);padding:.35rem .6rem;border-radius:20px;color:#FBBF24;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:.78rem"><i class="fa-solid fa-headphones" aria-hidden="true"></i><strong id="vps-listeners">30</strong><span style="color:#D8C9A8">klausytojų</span></span>
+            <span id="vps-peak-wrap" style="font-size:.72rem;color:#AFA08A">pikas 30 · bitrate 128 kbps</span>
+          </div>
+        </div>
+        <div class="listeners" style="margin-left:0"><span id="vps-listeners-2">30</span> klausosi</div>
+      </div>
+      <div id="vps-stats" hidden><span id="vps-peak">30</span><span id="vps-bitrate">128</span></div>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:.7rem;align-items:center"><a class="live-link" href="grotuvas.php">Pilnas grotuvas</a><span style="font-size:.72rem;color:#AFA08A">Atnaujina automatiškai kas 10 s</span></div>
+    </aside>
+  </div>
+</section>
+
+<section class="banded" id="laidos">
+  <div class="section-head"><div><div class="eyebrow">Eterio programa</div><h2>Laidos</h2></div><span class="meta">Pirmadienį–penktadienį · savaitgalį – sveikinimai</span></div>
+  <p class="section-intro">Pirmadienį–penktadienį skamba rytinės ir dienos laidos. Šeštadienį ir sekmadienį – sveikinimai visą dieną.</p>
+  <div class="program-grid">
+    <div class="program-row is-live"><div class="program-time">07:00 – 10:00</div><div class="program-name">Laikas keltis<span class="live-now">Dabar</span></div><div class="program-note">Pradėkite dieną su geriausiais lietuviškais hitais.</div></div>
+    <div class="program-row"><div class="program-time">10:00 – 13:00</div><div class="program-name">Naujos dienos pradžia</div><div class="program-note">Naujausi lietuviški hitai darbo dienos viduryje.</div></div>
+    <div class="program-row"><div class="program-time">13:00 – 18:00</div><div class="program-name">Gera popietė</div><div class="program-note">Lietuviška muzika popietei – rami ir pažįstama.</div></div>
+    <div class="program-row"><div class="program-time">18:00 – 21:00</div><div class="program-name">Sveikinimai ir pageidavimai</div><div class="program-note">Siųskite sveikinimus artimiesiems ir rinkitės dainas.</div></div>
+    <div class="program-row"><div class="program-time">08:00 – 21:00</div><div class="program-name">Savaitgalio sveikinimai</div><div class="program-note">Šeštadieniais ir sekmadieniais – sveikina visą dieną.</div></div>
+  </div>
+</section>
+
+<section class="banded" id="vedejai">
+  <div class="section-head"><div><div class="eyebrow">Vedėjai</div><h2>Kas veda eterį</h2></div></div>
+  <div class="host-list">
+    <div class="host-row" style="grid-template-columns:112px 1fr auto;align-items:center;padding:1.25rem .3rem">
+      <div style="width:96px;height:96px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card);flex-shrink:0"><img src="img/arnas.avif" alt="Arnoldas Jokūbas Grigonis" width="96" height="96" style="width:100%;height:100%;object-fit:cover"></div>
+      <div>
+        <h3 style="font-size:1.35rem">Arnoldas Jokūbas Grigonis</h3>
+        <div class="show" style="margin-top:.3rem">Visos laidos · 07:00 – 21:00 · per savaitę</div>
+        <p style="font-size:.88rem;color:var(--text-2);margin-top:.5rem;line-height:1.6">PATEJAGO Radijas vedėjas – rūpinasi programa ir sveikinimais kasdien.</p>
+      </div>
+      <i class="fa-solid fa-microphone" aria-hidden="true" style="color:var(--accent-2);font-size:20px"></i>
+    </div>
+  </div>
+</section>
+
+<section class="banded" id="apie">
+  <div class="section-head"><div><div class="eyebrow">Apie</div><h2>Patejago Radijas</h2></div></div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p><strong>Lietuviška muzika – mūsų aistra.</strong> Patejago Radijas yra internetinis radijas, įkurtas 2018 m. spalio 28 d. Groja tik lietuviškai – nuo klasikinių hitų iki šių dienų įrašų.</p>
+      <p>Pavadinimas siejamas su Panemuniu, Pandėliu ir vardais Aurelija, Tomas, Eligijus, Jonas, Aronas, Gražina; raidė „o" pridėta dėl skambumo. Radijas transliuoja internetu 24 valandas.</p>
+      <p>Norite pasveikinti ar užsakyti dainą? <a class="read-more" href="kontaktai.php">Parašykite mums</a>.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="n">2018</div><div class="l">Įkurta</div></div>
+      <div class="fact"><div class="n">7+</div><div class="l">Metų eteryje</div></div>
+      <div class="fact"><div class="n">100%</div><div class="l">Lietuviška muzika</div></div>
+      <div class="fact"><div class="n">24/7</div><div class="l">Transliacija</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div><div class="logo" style="display:flex;align-items:center;gap:.55rem"><img src="img/logo.jpg" alt="PATEJAGO Radijas logotipas" width="44" height="44" style="width:44px;height:44px;object-fit:cover;border-radius:10px;border:1px solid var(--line)"><span>PATEJAGO <span>Radijas</span></span></div><div class="copied" style="margin-top:.3rem">Geriausia visos Lietuvos muzika · patejago2018@gmail.com</div></div>
+    <div class="social"><a href="https://www.facebook.com/profile.php?id=100044299159512" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a><a href="mailto:patejago2018@gmail.com" aria-label="El. paštas"><i class="fa-solid fa-envelope"></i></a><a href="grotuvas.php" aria-label="Grotuvas"><i class="fa-solid fa-play"></i></a></div>
+    <div class="copied">© 2018–2026 Patejago Radijas</div>
+  </div>
+</footer>
+<div class="radio-bar">
+  <div class="rb-track"><div class="rb-cover"><i class="fa-solid fa-radio" aria-hidden="true"></i></div><div class="rb-info"><div class="track-name">AGNE - DU VIENAME</div><div class="track-artist"><i class="fa-solid fa-headphones" aria-hidden="true" style="margin-right:6px"></i>AGNE · <span id="vps-listeners-bar">30</span></div></div></div>
+  <div class="rb-controls"><button class="rb-btn" aria-label="Ankstesnė"><i class="fa-solid fa-backward-step" aria-hidden="true"></i></button><button class="rb-btn play-btn" aria-label="Groti"><i class="fa-solid fa-play" aria-hidden="true"></i></button><button class="rb-btn" aria-label="Kita"><i class="fa-solid fa-forward-step" aria-hidden="true"></i></button></div>
+  <div class="rb-volume"><button class="rb-btn" aria-label="Garsumas"><i class="fa-solid fa-volume-high" aria-hidden="true"></i></button><div class="vol-bar" role="slider" aria-label="Garsumas"><div class="vol-fill"></div></div></div>
+</div>
+<nav class="bottom-nav" aria-label="Navigacija">
+  <a href="index.php" data-section="pradzia" class="active"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Pradžia</span></a>
+  <a href="grotuvas.php" class=""><i class="fa-solid fa-play" aria-hidden="true"></i><span>Grotuvas</span></a>
+  <a href="index.php#laidos" data-section="laidos"><i class="fa-solid fa-list" aria-hidden="true"></i><span>Laidos</span></a>
+  <a href="index.php#vedejai" data-section="vedejai"><i class="fa-solid fa-users" aria-hidden="true"></i><span>Vedėjai</span></a>
+  <a href="kontaktai.php"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Kontaktai</span></a>
+</nav>
+<script src="script.js" defer></script>
+</body>
+</html>

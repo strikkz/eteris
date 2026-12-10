@@ -1,0 +1,511 @@
+
+OK  Radijo stotis M-1 [m1] clicks=36 home=https://m-1.15min.lt/
+     https://stream.m-1.fm/m1/aacp64 ct=audio/aacp cors='' icy='CHARLIE PUTH - DECEMBER 25TH' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+     https://stream.m-1.fm/m1/mp3 ct=audio/mpeg cors='' icy='CHARLIE PUTH - DECEMBER 25TH' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+
+OK  RELAX FM Lietuva [relaxfmlietuva] clicks=32 home=https://relaxfm.lt/
+     https://stream1.relaxfm.lt/relaxfm128.mp3 ct=audio/mpeg cors='*' icy='ROBBIE WILLIAMS - The Road To Mandalay' hls= ice= sc= err=
+
+OK  ZipFM [zipfm] clicks=24 home=https://zipfm.lt/
+     https://stream2.zipfm.lt/zipfm128.mp3 ct=audio/mpeg cors='*' icy='ALESSO, NATE SMITH - I Like It' hls= ice= sc= err=
+     https://stream1.zipfm.lt/zipfm128.mp3 ct=audio/mpeg cors='*' icy='ALESSO, NATE SMITH - I Like It' hls= ice= sc= err=
+
+OK  M-1 Plius [m1plius] clicks=22 home=http://www.pliusas.fm/
+     http://radio.m-1.fm/m1plius/mp3 ct=audio/mpeg cors='' icy='BON JOVI - Born To Be My Baby' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+     https://radio.m-1.fm/m1plius/aacp64 ct=audio/aacp cors='' icy='BON JOVI - Born To Be My Baby' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+     https://radio.m-1.fm/m1plius/mp3 ct=audio/mpeg cors='' icy='BON JOVI - Born To Be My Baby' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+
+--  Žinių radijas [64 kbps MP3] [ziniuradijas64kbpsmp3] clicks=18 home=http://www.ziniuradijas.lt/
+     http://netradio.ziniur.lt/ziniur_64.mp3 ct=audio/mpeg cors='' icy='' hls= ice=[('easyfm.mp3', None), ('easyfm_archive.mp3', None), ('ziniu_archive.mp3', None), ('ziniur.mp3', None), ('ziniur_192.mp3', None), ('ziniur_64.mp3', None)] sc= err=
+        > /apie-ziniu-radija/
+        > /assets/Uploads/Episodes/Images/_resampled/FillWyI1OTUiLCIzMzAiXQ/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slams
+        > /laidos/apie-tave
+        > /laidos/apie-tave/aklumas-blogam-elgesiui-kodel-leidziames-skaudinami?video=1
+        > /laidos/apie-tave/kaip-masto-labai-samoningi-zmones?soundtrack=1
+        > /laidos/apie-tave/kaip-masto-labai-samoningi-zmones?video=1
+        > /laidos/apie-tave/kaip-samoningiau-pazvelgti-i-problema-su-kuria-susidureme?video=1
+        > /laidos/atviras-pokalbis/ziemos-darganos-politikoje-ar-bus-pugu?soundtrack=1
+        > /laidos/atviras-pokalbis/zmogaus-teisiu-diena-kiek-dar-neapykantos-jauciame-kitokiems?soundtrack=1
+        > /laidos/dienos-klausimas/ka-reiskia-buti-pasirengus-krizei?soundtrack=1
+        > /laidos/dienos-klausimas/kilo-produktu-reklamos-skandalas-kaip-apsaugoti-vartotojus?soundtrack=1
+        > /laidos/dienos-klausimas/leisti-140-kmh-greiti-autostradoje-protinga?soundtrack=1
+        > /laidos/dienos-klausimas/susitikimas-su-minsku-derybos-su-pekinu-ar-lietuva-keicia-uzsienio-politikos-kursa?soundtrack=1
+        > /laidos/ekonominiai-pietus/ar-dirbtinis-intelektas-2027-metais-samdys-zmones?video=1
+        > /laidos/ekspertai-pataria/saudyklos-kaimynysteje-tarp-teises-ir-triuksmo?soundtrack=1
+        > /laidos/euranet-plius/gyvenu-europoje-kokie-issukiai-laukia-lietuvos-per-pirmininkavima-es-tarybai?soundtrack=1
+        > /laidos/euranet-plius/kas-jeigu-kas-yra-zaidybinimas-ir-kodel-jis-veikia?soundtrack=1
+        > /laidos/ivykiai-ir-komentarai/kilo-skandalas-ar-burgaila-islips-sausas?soundtrack=1
+        > /laidos/kulturos-sunkiasvoriai/juozas-zikaras-zmogiskumo-ir-patriotizmo-pavyzdys-i-dalis?soundtrack=1
+        > /laidos/lekiam-i/lekiam-i-niujorka-su-prokofjeva-vyras-del-jos-i-kaima-ji-del-jo-i-niujorka?soundtrack=1
+        > /laidos/mokslas-suprantamai/ar-jaunimas-bukeja?soundtrack=1
+        > /laidos/mokslas-suprantamai/neurologas-atsake-kas-labiausiai-naikina-musu-smegenis?soundtrack=1
+        > /laidos/mokslas-suprantamai/neuromokslininke-papildu-ir-prietaisu-gerai-savijautai-niekas-netikrina
+        > /laidos/partnerio-turinys/atsarginis-elektros-saltinis-namams-kokiais-atvejais-verta-apie-ji-pagalvoti
+        > /laidos/persona-grata/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slamsta?video=1
+        > /laidos/piko-minutes/tesla-issukis-siautejantys-keleiviai?soundtrack=1
+        > /laidos/pozicija/ekonomikos-ministras-apie-kilo-skandala-tokie-atvejai-daro-labai-didele-zala?video=1
+        > /laidos/pozicija/kaip-kilo-skandala-ir-santykius-su-taivanieciais-mato-ekonomikos-ministras?soundtrack=1
+        > /laidos/pozicija/verslas-praso-nedidinti-mokesciu-ar-valdzia-vel-kurcia?soundtrack=1
+        > /laidos/radijo-lentyna/savaites-knygu-apzvalga-437?soundtrack=1
+        > /laidos/renkuosi-knyga/d-szalay-kunas-bookerio-premija-apdovanotas-kurinys?soundtrack=1
+        > /laidos/sekmes-receptai/kaip-nedidelei-imonei-pasiruosti-krizei?soundtrack=1
+        > /laidos/sekmes-receptai/kibernetinis-saugumas-prasideda-nuo-zmogaus?soundtrack=1
+        > /laidos/sekmes-receptai/nuo-starlink-iki-finansinio-rezervo-kaip-verslas-ruosiasi-rimtai-krizei?soundtrack=1
+        > /laidos/sekmes-receptai/priedanga-yra-bet-ar-i-ja-pateksime?soundtrack=1
+        > /laidos/stipri-kariuomene/scenarijus-krize-kur-taves-reikes-labiausiai-ir-kas-tai-nuspres?soundtrack=1
+        > /laidos/sveikatos-laikas/su-kuo-lengviau-rasti-bendra-kalba-su-gydytoju-ar-di?soundtrack=1
+        > /laidos/talentai-po-priedanga/blevyzgavotos-penklines-kureja-visos-jos-vasaros-lyg-deja-vu?soundtrack=1
+        > /laidos/talentai-po-priedanga/kas-labiau-atsiperka-investicija-i-nekilnojamaji-turta-ar-i-save?soundtrack=1
+        > /laidos/talentai-po-priedanga/vaikinas-su-kostiumu-kodel-xxi-amziuje-jis-gyvena-tarpukario-ritmu?soundtrack=1
+
+OK  Radio Lietus [lietus] clicks=16 home=https://lietus.15min.lt/
+     https://stream.m-1.fm/lietus/mp3 ct=audio/mpeg cors='' icy='LIETUS - VISOS LIETUVOS MUZIKA' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+
+OK  Radiocentras [radiocentras] clicks=16 home=https://rc.lt/
+     https://stream2.rc.lt/rc128.mp3 ct=audio/mpeg cors='*' icy='KATY PERRY, SKIP MARLEY - Chained To The Rhythm' hls= ice= sc= err=
+     https://stream2.rockfm.lt/crf128.mp3 ct=audio/mpeg cors='*' icy='MUSE - Starlight' hls= ice= sc= err=
+
+--  Easy FM [easyfm] clicks=14 home=https://www.ziniuradijas.lt/easy-fm/
+     https://netradio.ziniur.lt/easyfm.mp3 ct=audio/mpeg cors='' icy='' hls= ice=[('easyfm.mp3', None), ('easyfm_archive.mp3', None), ('ziniu_archive.mp3', None), ('ziniur.mp3', None), ('ziniur_192.mp3', None), ('ziniur_64.mp3', None)] sc= err=
+        > /assets/api-pGHKsqnP.js
+
+--  Power Hit Radio LT [powerhitradiolt] clicks=14 home=https://powerhitradio.tv3.lt/
+     https://n02a-eu.rcs.revma.com/f31w7e0fveuvv ct=audio/aac cors='' icy='' hls= ice= sc= err=
+     https://ice.leviracloud.eu/phr192-mp3 ct=audio/mpeg cors='*' icy='' hls= ice= sc= err=
+        > /apie-pwr
+        > /apie-pwr/laidu-vedejai
+        > /apie-pwr/reklama
+        > /pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34
+        > CONSENT_API_READY
+        > mp-timetable-3
+
+OK  Радио Лента [] clicks=12 home=https://worldreport.today/
+     https://stream1.unknownclient.com/radio-lenta.mp3 ct=audio/mpeg cors='*' icy='' hls= ice= sc= err=
+     https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250 ct=audio/mpeg cors='' icy='Nomin-Erdene Bat-Huyag - Buryad Amarshalgyn duun' hls= ice= sc= err=
+
+OK  Laluna [MP3] [laluna] clicks=12 home=http://laluna.lt/
+     http://radio.m-1.fm/laluna/mp3 ct=audio/mpeg cors='' icy='Ant Bangos' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+     http://radio.m-1.fm/laluna/high ct=audio/aacp cors='' icy='Ant Bangos' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+     https://radio.m-1.fm/laluna/mp3 ct=audio/mpeg cors='' icy='Ant Bangos' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+
+--  Žinių Radijas [ziniuradijas] clicks=11 home=http://www.ziniuradijas.lt/
+     http://netradio.ziniur.lt:8000/ziniur.mp3 ct=audio/mpeg cors='' icy='' hls= ice=[('easyfm.mp3', None), ('easyfm_archive.mp3', None), ('ziniu_archive.mp3', None), ('ziniur.mp3', None), ('ziniur_192.mp3', None), ('ziniur_64.mp3', None)] sc= err=
+        > /apie-ziniu-radija/
+        > /assets/Uploads/Episodes/Images/_resampled/FillWyI1OTUiLCIzMzAiXQ/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slams
+        > /laidos/apie-tave
+        > /laidos/apie-tave/aklumas-blogam-elgesiui-kodel-leidziames-skaudinami?video=1
+        > /laidos/apie-tave/kaip-masto-labai-samoningi-zmones?soundtrack=1
+        > /laidos/apie-tave/kaip-masto-labai-samoningi-zmones?video=1
+        > /laidos/apie-tave/kaip-samoningiau-pazvelgti-i-problema-su-kuria-susidureme?video=1
+        > /laidos/atviras-pokalbis/ziemos-darganos-politikoje-ar-bus-pugu?soundtrack=1
+        > /laidos/atviras-pokalbis/zmogaus-teisiu-diena-kiek-dar-neapykantos-jauciame-kitokiems?soundtrack=1
+        > /laidos/dienos-klausimas/ka-reiskia-buti-pasirengus-krizei?soundtrack=1
+        > /laidos/dienos-klausimas/kilo-produktu-reklamos-skandalas-kaip-apsaugoti-vartotojus?soundtrack=1
+        > /laidos/dienos-klausimas/leisti-140-kmh-greiti-autostradoje-protinga?soundtrack=1
+        > /laidos/dienos-klausimas/susitikimas-su-minsku-derybos-su-pekinu-ar-lietuva-keicia-uzsienio-politikos-kursa?soundtrack=1
+        > /laidos/ekonominiai-pietus/ar-dirbtinis-intelektas-2027-metais-samdys-zmones?video=1
+        > /laidos/ekspertai-pataria/saudyklos-kaimynysteje-tarp-teises-ir-triuksmo?soundtrack=1
+        > /laidos/euranet-plius/gyvenu-europoje-kokie-issukiai-laukia-lietuvos-per-pirmininkavima-es-tarybai?soundtrack=1
+        > /laidos/euranet-plius/kas-jeigu-kas-yra-zaidybinimas-ir-kodel-jis-veikia?soundtrack=1
+        > /laidos/ivykiai-ir-komentarai/kilo-skandalas-ar-burgaila-islips-sausas?soundtrack=1
+        > /laidos/kulturos-sunkiasvoriai/juozas-zikaras-zmogiskumo-ir-patriotizmo-pavyzdys-i-dalis?soundtrack=1
+        > /laidos/lekiam-i/lekiam-i-niujorka-su-prokofjeva-vyras-del-jos-i-kaima-ji-del-jo-i-niujorka?soundtrack=1
+        > /laidos/mokslas-suprantamai/ar-jaunimas-bukeja?soundtrack=1
+        > /laidos/mokslas-suprantamai/neurologas-atsake-kas-labiausiai-naikina-musu-smegenis?soundtrack=1
+        > /laidos/mokslas-suprantamai/neuromokslininke-papildu-ir-prietaisu-gerai-savijautai-niekas-netikrina
+        > /laidos/partnerio-turinys/atsarginis-elektros-saltinis-namams-kokiais-atvejais-verta-apie-ji-pagalvoti
+        > /laidos/persona-grata/poderis-apie-kilo-skandala-verslo-modelis-paremtas-amerikieciu-polinkiu-pirkti-slamsta?video=1
+        > /laidos/piko-minutes/tesla-issukis-siautejantys-keleiviai?soundtrack=1
+        > /laidos/pozicija/ekonomikos-ministras-apie-kilo-skandala-tokie-atvejai-daro-labai-didele-zala?video=1
+        > /laidos/pozicija/kaip-kilo-skandala-ir-santykius-su-taivanieciais-mato-ekonomikos-ministras?soundtrack=1
+        > /laidos/pozicija/verslas-praso-nedidinti-mokesciu-ar-valdzia-vel-kurcia?soundtrack=1
+        > /laidos/radijo-lentyna/savaites-knygu-apzvalga-437?soundtrack=1
+        > /laidos/renkuosi-knyga/d-szalay-kunas-bookerio-premija-apdovanotas-kurinys?soundtrack=1
+        > /laidos/sekmes-receptai/kaip-nedidelei-imonei-pasiruosti-krizei?soundtrack=1
+        > /laidos/sekmes-receptai/kibernetinis-saugumas-prasideda-nuo-zmogaus?soundtrack=1
+        > /laidos/sekmes-receptai/nuo-starlink-iki-finansinio-rezervo-kaip-verslas-ruosiasi-rimtai-krizei?soundtrack=1
+        > /laidos/sekmes-receptai/priedanga-yra-bet-ar-i-ja-pateksime?soundtrack=1
+        > /laidos/stipri-kariuomene/scenarijus-krize-kur-taves-reikes-labiausiai-ir-kas-tai-nuspres?soundtrack=1
+        > /laidos/sveikatos-laikas/su-kuo-lengviau-rasti-bendra-kalba-su-gydytoju-ar-di?soundtrack=1
+        > /laidos/talentai-po-priedanga/blevyzgavotos-penklines-kureja-visos-jos-vasaros-lyg-deja-vu?soundtrack=1
+        > /laidos/talentai-po-priedanga/kas-labiau-atsiperka-investicija-i-nekilnojamaji-turta-ar-i-save?soundtrack=1
+        > /laidos/talentai-po-priedanga/vaikinas-su-kostiumu-kodel-xxi-amziuje-jis-gyvena-tarpukario-ritmu?soundtrack=1
+
+--  LRT Opus [lrtopus] clicks=9 home=https://www.lrt.lt/mediateka/tiesiogiai/lrt-opus
+     https://stream-live.lrt.lt/opus/master.m3u8 ct=application/vnd.apple.mpegurl cors='*' icy=None hls=no-id3 ice= sc= err=
+        > MetadataBoundary\
+        > Next.MetadataOutlet\
+        > Next.Metadata\
+        > https://apie.lrt.lt
+        > https://apie.lrt.lt/kontaktai/portalas-kontaktai
+        > https://apie.lrt.lt/kontaktai/rasykite-mums
+        > https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai
+        > https://apie.lrt.lt/privatumo-politika
+        > https://archyvai.lrt.lt/paveldas/apie\
+        > meta\
+
+OK  Palanga Street Radio [palangastreetradio] clicks=9 home=https://palanga.live/
+     https://stream.palanga.live:8443/palanga128.mp3 ct=audio/mpeg cors='*' icy='Palanga Street Radio - BALTIC STORIES (REPLAYS)' hls= ice= sc= err=
+
+--  LRT Radijas [lrtradijas] clicks=8 home=https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas
+     https://stream-live.lrt.lt/radijas/master.m3u8 ct=application/vnd.apple.mpegurl cors='*' icy=None hls=no-id3 ice= sc= err=
+        > MetadataBoundary\
+        > Next.Metadata\
+        > https://apie.lrt.lt
+        > https://apie.lrt.lt/kontaktai/portalas-kontaktai
+        > https://apie.lrt.lt/kontaktai/rasykite-mums
+        > https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai
+        > https://apie.lrt.lt/privatumo-politika
+        > https://archyvai.lrt.lt/paveldas/apie\
+        > meta\
+
+--  PowerHitRadio Lithuania [powerhitradiolithuania] clicks=7 home=https://powerhitradio.tv3.lt/
+     https://stream.rcs.revma.com/f31w7e0fveuvv ct=audio/aac cors='' icy='' hls= ice= sc= err=
+        > /apie-pwr
+        > /apie-pwr/laidu-vedejai
+        > /apie-pwr/reklama
+        > /pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34
+        > CONSENT_API_READY
+        > mp-timetable-3
+
+OK  Pukas 2 [pukas2] clicks=7 home=https://pukas.lt/
+     http://217.20.120.23:8000/stream ct=audio/mpeg cors='' icy='Röyksopp - What Else Is There (Radio Edit) [n6]' hls= ice=[('autodj', 'Röyksopp - What Else Is There (Radio Edit) [n6]'), ('live', None), ('stream', None)] sc= err=
+     http://217.20.120.23:8074/stream ct=audio/mpeg cors='' icy='Pukas2' hls= ice=[('live', 'Pukas2')] sc= err=
+
+--  Power Gold LT [powergoldlt] clicks=6 home=https://powerhitradio.tv3.lt/
+     https://n12-eu.rcs.revma.com/asdpz3qfbhuvv ct=audio/aac cors='' icy='' hls= ice= sc= err=
+        > /apie-pwr
+        > /apie-pwr/laidu-vedejai
+        > /apie-pwr/reklama
+        > /pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34
+        > CONSENT_API_READY
+        > mp-timetable-3
+
+--  M-1 Dance  [m1dance] clicks=6 home=https://radio.m-1.fm/m-1dance/aac
+     https://radio.m-1.fm/m-1dance/aac ct=audio/aac cors='' icy='' hls= ice=[('aac-play', 'Ant Bangos'), ('high', 'Ant Bangos'), ('lounge', 'Future Pyramid - La Isla Bonita'), ('mp3', 'Ant Bangos'), ('LAB', 'Edgaras Lubys   - Saule, sese (feat Jurga)'), ('aac-play', 'LIETUS - VISOS LIETUVOS MUZIKA')] sc= err=
+        > �m_lT��E8Կ�x[�U|;api������m��.�+tʺ�$b㩶�k�N߇霄
+
+OK  Christmas Radio [christmasradio] clicks=4 home=https://zeno.fm/radio/christmas-radio-MV/
+     https://stream.zeno.fm/xevy5qiypbqvv ct=audio/mpeg cors='' icy='The Ditties - Christmas Swing' hls= ice= sc= err=
+
+OK  Neringa FM – The soundtrack of endless holidays [neringafmthesoundtrackofendlessholidays] clicks=4 home=https://neringafm.lt/listen-neringa-fm-online/
+     https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live ct=audio/aacp cors='' icy="I've heard it ON - Neringa FM" hls= ice= sc= err=
+
+OK  Radio 3  [radio3] clicks=4 home=https://radio3.tv3.lt/
+     https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg ct=audio/mpeg cors='' icy='Shakespears Sister - Hello - Turn Your Radio On' hls= ice= sc= err=
+
+OK  Geras FM [gerasfm] clicks=4 home=https://www.gerasfm.lt/
+     http://stream.goldfm.lt/gerasfm.aac ct=audio/aac cors='' icy='Lupe Fiasco - Superstar (Feat. Matthew Santos)' hls= ice=[('gerasfm.aac', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('gerasfm.mp3', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('goldfm.aac', 'Falco - Der Kommissar'), ('goldfm.mp3', 'Falco - Der Kommissar')] sc= err=
+
+OK  Puko Radijas [pukoradijas] clicks=4 home=https://pukas.lt/
+     http://212.95.45.82:8000/stream ct=audio/mpeg cors='' icy='Pukas-Kaunas' hls= ice=[('live', 'Pukas-Kaunas'), ('stream', None)] sc= err=
+
+OK  Neringa FM [neringafm] clicks=4 home=https://neringafm.lt/listen-neringa-fm-online/
+     http://radio.15min.lt:8000/neringafm ct=audio/aacp cors='' icy="I've heard it ON - Neringa FM" hls= ice=[('neringafm', "I've heard it ON - Neringa FM")] sc= err=
+     http://185.11.24.72:8000/neringafm ct=audio/aacp cors='' icy="I've heard it ON - Neringa FM" hls= ice=[('neringafm', "I've heard it ON - Neringa FM")] sc= err=
+
+OK  Start FM 94.2 MHz Vilnius [MP3] [startfm942mhzvilniusmp3] clicks=3 home=http://www.startfm.lt/
+     http://eteris.startfm.lt/startfm.mp3 ct=audio/mpeg cors='*' icy="\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)" hls= ice=[('startfm.m4a', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)"), ('startfm.mp3', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)"), ('startfm_low.aacp', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)")] sc= err=
+
+OK  Truckers Rave [truckersrave] clicks=3 home=https://radio.eugenijus.lt/
+     https://myradio24.org/eugenijus ct=audio/mpeg cors='*' icy='Detest & Tripped - Revolution' hls= ice= sc= err=
+     http://live.eugenijus.lt:9000/eugenijus ct=audio/mpeg cors='*' icy='Detest & Tripped - Revolution' hls= ice= sc= err=
+
+OK  Vilnius fm [vilniusfm] clicks=3 home=https://vilniusfm.lt/
+     https://stream.vilniusfm.lt/stream ct=audio/aac cors='*' icy='03.Ten Walls feat. Beatrich - Last Night' hls= ice=[('stream', '03.Ten Walls feat. Beatrich - Last Night')] sc= err=
+
+--  X-RADIO [xradio] clicks=3 home=http://185.8.60.5:8000/;
+     http://185.8.60.5:8000/; ct=audio/mpeg cors='*' icy='' hls= ice= sc= err=
+
+--  Power Gold [powergold] clicks=3 home=https://powerhitradio.lt/
+     https://stream.powerhitradio.lt/PHR_GOLD_AAC ct=audio/aac cors='' icy='' hls= ice= sc= err=
+        > /apie-pwr
+        > /apie-pwr/laidu-vedejai
+        > /apie-pwr/reklama
+        > /pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34
+        > CONSENT_API_READY
+        > mp-timetable-3
+
+OK  -=PoWeR=- [power] clicks=3 home=https://powerradio.webstarts.com/
+     https://cast1.my-control-panel.com/proxy/eventas/stream ct=audio/mpeg cors='*' icy='Benny Blanco, BTS, Snoop Dogg - Bad Decisions (Ayur Tsyrenov DFM Remix)' hls= ice= sc= err=
+
+OK  Radio R [radior] clicks=3 home=https://radior.lt/
+     https://stream1.relaxfm.lt/rrb128.mp3 ct=audio/mpeg cors='*' icy='KAYA - Nebesa' hls= ice= sc= err=
+
+OK  Pulsas [pulsas] clicks=3 home=https://pulsas.lt/
+     https://pulsas.lt/stream ct=audio/mpeg cors='*' icy='Ryto Impulsas - Mes Mylime Hitus!' hls= ice= sc= err=
+
+OK  Radijo Stotis Kelyje [radijostotiskelyje] clicks=3 home=https://radijaskelyje.lt/
+     https://solid55.streamupsolutions.com/proxy/opcubjpd/stream ct=audio/mpeg cors='' icy='Kelyje Kaunas' hls= ice= sc= err=
+     https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream ct=audio/mpeg cors='' icy='Kelyje Klaipeda' hls= ice= sc= err=
+
+OK  Relax FM Senti [relaxfmsenti] clicks=2 home=https://relaxfm.lt/
+     https://klausyk.radijas.lt/listen/sentimentai/live ct=audio/mpeg cors='' icy='ATLANTA - KAŽKUR PIETUOSE (SU MARIUS NARBUTIS)' hls= ice= sc= err=
+
+OK  Upso Radijas [upsoradijas] clicks=2 home=https://upsas.lt/
+     https://klausyk.upsoradijas.lt/upsas_320 ct=audio/mpeg cors='*' icy='      July Child       -       Thinkin Of U' hls= ice=[('upsas_128', '      July Child       -       Thinkin Of U'), ('upsas_320', '      July Child       -       Thinkin Of U'), ('upsas_64', '      July Child       -       Thinkin Of U')] sc= err=
+
+OK  Tavo Balsas LT [tavobalsaslt] clicks=2 home=https://tavobalsas.fm/
+     https://c18.radioboss.fm:8529/stream ct=audio/mpeg cors='*' icy='Eteryje Vidas. Studijos tel: 0657 54374' hls= ice=[('128', 'Eteryje Vidas. Studijos tel: 0657 54374'), ('autodj', 'Eteryje Vidas. Studijos tel: 0657 54374'), ('stream', None)] sc= err=
+
+OK  RADIOR ENERGY [radiorenergy] clicks=2 home=https://radior.lt/
+     https://klausyk.radijas.lt/listen/energy/live ct=audio/mpeg cors='' icy='ZIVERT - TEBE (RMX)' hls= ice= sc= err=
+
+OK  Mega fm [megafm] clicks=2 home=https://megafm.lt/
+     https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3 ct=audio/mpeg cors='' icy='www.manomuzika.nkk.lt - Remember Me (Official Video Edit)' hls= ice= sc= err=
+
+OK  BEVEIK RADIJAS [beveikradijas] clicks=2 home=https://beveikradijas.com/
+     https://halo.streamerr.co/listen/beveikradijas/radio.mp3 ct=audio/mpeg cors='*' icy="ACTUAL VILLAINS - The Worst Part (Here's To You)" hls= ice= sc= err=
+
+--  Haze Pub Radio [hazepubradio] clicks=2 home=https://kalaver.in/rocks/
+     https://live.leproradio.com/rocks.ogg ct= cors='' icy=None hls= ice= sc= err=HTTP Error 403: Forbidden
+
+OK  Monsters FM [monstersfm] clicks=2 home=https://zeno.fm/radio/monsters-fm/
+     https://stream.zeno.fm/cwnt2qyr2zhvv ct=audio/mpeg cors='' icy=' - ' hls= ice= sc= err=
+
+OK  estakada99 [estakada99] clicks=2 home=https://e99.live/
+     https://live.e99.live/main ct=audio/mpeg cors='*' icy='Slowdive - Dagger' hls= ice= sc= err=
+
+OK  Vaikų radijas [vaikuradijas] clicks=2 home=http://www.vaikuradijas.lt/
+     http://88.119.151.74:8001/vaikuradijas ct=audio/mpeg cors='*' icy='O lia lia ir ˛vaig˛des - Zuikis' hls= ice=[('new XFM', 'Unspoken - Higher'), ('vaikuradijas', 'Lauros studija - Apie nai nai nai'), ('xfm', 'Sondae - Take Over Me\r')] sc= err=
+
+OK  Super FM [superfm] clicks=2 home=http://www.superfmradio.lt/
+     http://82.140.131.217:8000/superfm.mp3 ct=audio/mpeg cors='*' icy='Anne-Marie - 2002 /2018.04/' hls= ice=[('ehr', 'Tate McRae - Housewife /2026.10/ '), ('ehr2', 'Tate McRae - Housewife /2026.10/ '), ('ehr_m', None), ('superfm.mp3', 'Anne-Marie - 2002 /2018.04/')] sc= err=
+
+--  Power Hit [powerhit] clicks=2 home=https://ice2.powerhitradio.lt/
+     https://ice2.powerhitradio.lt/PHR_AAC ct=audio/aac cors='' icy='' hls= ice= sc= err=
+        > /apie-pwr
+        > /apie-pwr/laidu-vedejai
+        > /apie-pwr/reklama
+        > /pjs/plugins/mediaelement/mep-feature-playlist.js?v=1.0.34
+        > CONSENT_API_READY
+        > mp-timetable-3
+
+OK  Kelyje Kaunas [kelyjekaunas] clicks=2 home=https://www.radijaskelyje.lt/
+     http://212.95.45.82:8014/stream ct=audio/mpeg cors='' icy='Kelyje Kaunas' hls= ice=[('stream', 'Kelyje Kaunas')] sc= err=
+
+OK  MRPL [mrpl] clicks=2 home=https://mrpl.babrai.com/
+     https://mrpl.babrai.com/stream ct=audio/mpeg cors='*' icy='Laura Durdey - Meet Me In The Snow' hls= ice= sc= err=
+     https://mrpl.babrai.com/stream.mp3 ct=audio/mpeg cors='*' icy='Laura Durdey - Meet Me In The Snow' hls= ice= sc= err=
+
+OK  Relax FM 100 Hitu [relaxfm100hitu] clicks=1 home=https://100hitu.lt/
+     https://klausyk.radijas.lt/listen/100hitu/live ct=audio/mpeg cors='' icy='KATAŽINA, INDRĖ BAREIKIENĖ - NUO ŠIOL KITAIP' hls= ice= sc= err=
+
+OK  Zip FM is Kasetes  [zipfmiskasetes] clicks=1 home=https://zipfm.lt/
+     https://klausyk.radijas.lt/listen/is-kasetes/live ct=audio/mpeg cors='' icy='2 FOR GOOD - YOU AND ME' hls= ice= sc= err=
+
+OK  Audiomastering.lt [audiomasteringlt] clicks=1 home=https://radio.audiomastering.lt/
+     http://radio.audiomastering.lt:8000/hq ct=audio/mpeg cors='' icy='Savage Rehab - Neck Funk (feat. Saxxon & Balistik)' hls= ice=[('guest', 'Neck Funk (feat. Saxxon & Balistik)'), ('hq', 'Neck Funk (feat. Saxxon & Balistik)'), ('live', None), ('ogg', 'Neck Funk (feat. Saxxon & Balistik)'), ('pure', None), ('radiovilnius-mp3', '„Sukasi planetos“')] sc= err=
+
+--  Marijos radijas [marijosradijas] clicks=1 home=http://www.marijosradijas.lt/
+     http://stream.marijosradijas.lt:8001/marijosradijas.mp3 ct=audio/mpeg cors='*' icy='' hls= ice=[('AV_baznycia', None), ('AV_koplycia', None), ('dg.mp3', None), ('marijosradijas.mp3', None), ('mazoji.mp3', None)] sc= err=
+        > /apie-mus/apie-marijos-radija.html
+        > /apie-mus/radijo-dazniai.html
+        > /apie-mus/savanoryste.html
+        > news-meta
+        > now-playing
+        > track-info
+        > track-length
+        > track-position
+
+--  Leproradio [leproradio] clicks=1 home=https://leproradio.com/
+     https://live.leproradio.com/bender.ogg ct= cors='' icy=None hls= ice= sc= err=HTTP Error 403: Forbidden
+
+OK  Relax FM [relaxfm] clicks=1 home=https://relaxfm.lt/
+     https://stream4.radijas.lt/relaxfm ct=audio/mpeg cors='*' icy='LIETUVIŠKOS MUZIKOS NAMAI' hls= ice=[('fiesta', 'FONSECA, SILVESTRE DANGOND - Cartagena'), ('radior', 'KAYA - Nebesa'), ('rc', 'Skamba gerai!'), ('relaxfm', 'LIETUVIŠKOS MUZIKOS NAMAI'), ('rockfm', 'MUSE - Starlight'), ('zipfm', 'Daugiau muzikos!')] sc= err=
+
+OK  XFM Radijas [xfmradijas] clicks=1 home=http://xfm.lt/
+     http://88.119.151.74:8001/xfm ct=audio/mpeg cors='*' icy='Sondae - Take Over Me\r' hls= ice=[('new XFM', 'Unspoken - Higher'), ('vaikuradijas', 'Lauros studija - Apie nai nai nai'), ('xfm', 'Sondae - Take Over Me\r')] sc= err=
+
+OK  zzz-rock-zzz [zzzrockzzz] clicks=1 home=http://www.zzz-rock-zzz.com/
+     https://play.radioking.io/zzz-rock-zzz ct=audio/mpeg cors='*' icy="billyjoelVEVO - Billy Joel - We Didn't Start the Fire (Official Video)" hls= ice= sc= err=
+
+OK  Radio Vilnius [radiovilnius] clicks=1 home=https://radiovilnius.live/
+     https://transliacija.audiomastering.lt/radiovilnius-mp3 ct=audio/mpeg cors='' icy='Lietuviškos muzikos archyvai - „Sukasi planetos“' hls= ice=[('guest', 'Neck Funk (feat. Saxxon & Balistik)'), ('hq', 'Neck Funk (feat. Saxxon & Balistik)'), ('live', None), ('ogg', 'Neck Funk (feat. Saxxon & Balistik)'), ('pure', None), ('radiovilnius-mp3', '„Sukasi planetos“')] sc= err=
+
+OK  Life Chill Music [lifechillmusic] clicks=1 home=https://www.lifechillmusic.com/
+     https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1 ct=audio/mpeg cors='*' icy='Dave Koz - Christmas (Baby Come Home) ft. Haley Reinhart' hls= ice= sc= err=
+
+OK  pmr.lt - world music radio [pmrltworldmusicradio] clicks=1 home=https://pmr.lt/
+     http://pmr.lt/streams/pmr-1 ct=audio/aacp cors='' icy='Rio Mira - Andarele' hls= ice= sc= err=
+
+OK  Mantra Radio [mantraradio] clicks=1 home=https://mantraradio.eu/
+     https://whsh4u-panel.com/proxy/gsedemag?mp=/stream ct=audio/mpeg cors='*' icy='Bada Haridas - Sadhu Sanga Retreat 2015 - 03' hls= ice= sc= err=
+
+OK  Radio Znad Wilii [radioznadwilii] clicks=1 home=https://zw.lt/
+     https://plays.zw.lt/zw128 ct=audio/mpeg cors='https://zw.lt' icy=' WIKTORIA KIDA, KSIEGA ZYWIOLOW  OCEANY' hls= ice= sc= err=
+
+OK  PMR.lt [pmrlt] clicks=1 home=https://pmr.lt/en
+     https://stream.pmr.lt/pmr.mp3 ct=audio/mpeg cors='' icy='Rio Mira - Andarele' hls= ice=[('pmr.aac', 'Rio Mira - Andarele'), ('pmr.mp3', 'Rio Mira - Andarele')] sc= err=
+
+--  LRT Klasika [lrtklasika] clicks=1 home=https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika
+     https://stream-live.lrt.lt/klasika/master.m3u8 ct=application/vnd.apple.mpegurl cors='*' icy=None hls=no-id3 ice= sc= err=
+        > MetadataBoundary\
+        > Next.MetadataOutlet\
+        > Next.Metadata\
+        > https://apie.lrt.lt
+        > https://apie.lrt.lt/kontaktai/portalas-kontaktai
+        > https://apie.lrt.lt/kontaktai/rasykite-mums
+        > https://apie.lrt.lt/naudinga-informacija/pranesimai-ziniasklaidai
+        > https://apie.lrt.lt/privatumo-politika
+        > https://archyvai.lrt.lt/paveldas/apie\
+        > meta\
+
+OK  PMR [pmr] clicks=1 home=https://pmr.lt/
+     https://pmr.lt/streams/pmr-3 ct=audio/aacp cors='' icy='Rio Mira - Andarele' hls= ice= sc= err=
+
+OK  Play Radio [playradio] clicks=1 home=https://n08.radiojar.com/d9cm273ystzuv
+     https://n08.radiojar.com/d9cm273ystzuv ct=audio/mpeg cors='' icy='Fall Out Boy & Walter Schreifels - Doomsday Generation (Slacker For The Ages) ' hls= ice= sc= err=
+
+OK  Mažeikių Aidas [mazeikiuaidas] clicks=1 home=
+     http://maidas.kli.lt:8000/admin.mp3 ct=audio/mpeg cors='*' icy='Mazeikiu Aidas' hls= ice=[('admin.mp3', 'Mazeikiu Aidas')] sc= err=
+
+OK  Радио RDTK [rdtk] clicks=1 home=https://rdtk.me/
+     https://rdtk.out.airtime.pro/rdtk_a ct=audio/mpeg cors='*' icy=' - Дмитрий Семёнов - Что происходит внутри русскоязычной общины.mp3' hls= ice= sc= err=
+
+OK  Positive Impact Radio [positiveimpactradio] clicks=1 home=
+     https://ec6.yesstreaming.net:1215/stream ct=audio/mpeg cors='*' icy='Shuffle Play of cool mixes: The Rarity Project - Pilgrim of Boon Paradigm' hls= ice=[('stream', 'Shuffle Play of cool mixes: The Rarity Project - Pilgrim of Boon Paradigm')] sc= err=
+
+OK  MANO FM LT [manofmlt] clicks=1 home=http://manofm.lt/new/
+     http://stream.manofm.lt/listen? ct=audio/mpeg cors='*' icy='MANO FM 94,4 MHz - KAUNO NAUJIENOS' hls= ice= sc= err=
+
+OK  Taktas FM [taktasfm] clicks=1 home=https://taktasfm.lt/
+     https://c20.radioboss.fm:8752/stream ct=audio/mpeg cors='*' icy='Žemaitukai - Rinkis mane' hls= ice=[('autodj', 'Žemaitukai - Rinkis mane'), ('stream', None), ('live', 'Žemaitukai - Rinkis mane')] sc= err=
+
+--  Radio Maria [radiomaria] clicks=1 home=https://streamer.marijosradijas.lt/
+     http://streamer.marijosradijas.lt:8001/marijosradijas.mp3 ct=audio/mpeg cors='*' icy='' hls= ice=[('AV_baznycia', None), ('AV_koplycia', None), ('dg.mp3', None), ('marijosradijas.mp3', None), ('mazoji.mp3', None)] sc= err=
+
+OK  Start FM [startfm] clicks=1 home=https://eteris.startfm.lt/
+     https://eteris.startfm.lt/startfm.mp3 ct=audio/mpeg cors='*' icy="\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)" hls= ice=[('startfm.m4a', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)"), ('startfm.mp3', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)"), ('startfm_low.aacp', "\ufeffGusto - Disco's Revenge (Mole Hole Radio Edit)")] sc= err=
+
+OK  Mazeikiai FM [mazeikiaifm] clicks=1 home=https://www.facebook.com/Mazeikiai.FM/
+     http://91.211.246.42:8000/Mazeikiai ct=audio/mpeg cors='*' icy='Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile ' hls= ice=[('Kapsai-HD', 'ï»¿Radijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 '), ('Mazeikiai', 'Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile '), ('XXL-FM', '03. Muzikine premjera Radijo stotis XXL FM'), ('XXL-FM2', '03. Muzikine premjera Radijo stotis XXL FM'), ('manofm', 'MANO FM 94,4 MHz - KAUNO NAUJIENOS')] sc= err=
+
+OK  MRPL Classics [mrplclassics] clicks=1 home=https://mrpl.babrai.com/
+     https://mrpl.babrai.com/classics.mp3 ct=audio/mpeg cors='*' icy='Birut&#279; Tamulevi&#269;ien&#279; Gudaityt&#279; - Gra&#382;&#363;s broliukai pasidabin&#303;' hls= ice= sc= err=
+
+OK  Liuteronų radijas [liuteronuradijas] clicks=1 home=https://radijas.liuteronai.lt/public/liuteronu_radijas
+     https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3 ct=audio/mpeg cors='' icy='Gieda ansamblis „Adoremus“, vadovė Renata Kreimerė - Mergelės vardas buvo Marija (Gabriel’s Message)' hls= ice= sc= err=
+
+OK  European Hit Radio [europeanhitradio] clicks=1 home=https://europeanhitradio.lt/
+     https://stream.ehr.lt:8443/ehr ct=audio/mpeg cors='*' icy='Tate McRae - Housewife /2026.10/' hls= ice=[('ehr', 'Tate McRae - Housewife /2026.10/'), ('superfm', 'Anne-Marie - 2002 /2018.04/')] sc= err=
+
+OK  Utenos Radijas [utenosradijas] clicks=1 home=https://utenosradijas.lt/
+     https://gyvai.ursrv.eu/stream ct=audio/mpeg cors='*' icy='Leona Lewis - One More Sleep' hls= ice=[('stream', 'Leona Lewis - One More Sleep')] sc= err=
+
+OK  Mantinho Dance Pulse FM [mantinhodancepulsefm] clicks=1 home=https://mantinhodancepulsefm.com/
+     https://mira.streamerr.co/listen/mantinhodancepulsefm/radio.aac ct=audio/aac cors='*' icy='James Hype - 1000 Track DJ Set - World Record Attempt - Project 1000' hls= ice= sc= err=
+
+OK  TOP FM LT [topfmlt] clicks=0 home=https://topfm.lt/
+     https://radio.topfm.lt/listen/topfm/topfm-320 ct=audio/mpeg cors='' icy='Fran Ares & ADMRO - HOUSE NATION' hls= ice= sc= err=
+
+OK  Mano FM [manofm] clicks=0 home=http://klausyk.manofm.lt:8000/Icecast2
+     http://klausyk.manofm.lt:8000/Icecast2 ct=audio/mpeg cors='*' icy='MANO FM 94,4 MHz - KAUNO NAUJIENOS' hls= ice=[('Icecast2', 'MANO FM 94,4 MHz - KAUNO NAUJIENOS')] sc= err=
+
+--  Radijo Musikii [radijomusikii] clicks=0 home=https://www.radijo-musikii.net/
+     https://stream.radijo-musikii.net/radio/8000/radio.mp3 ct=audio/mpeg cors='' icy='' hls= ice= sc= err=
+
+--  RADIO MOON [radiomoon] clicks=0 home=http://193.70.34.27:20330/kdime
+     http://193.70.34.27:20330/kdime ct=audio/mpeg cors='*' icy=None hls= ice= sc= err=
+
+--  Radijo stotis Radio3 [radijostotisradio3] clicks=0 home=https://radio3.tv3.lt/
+     https://stream.rcs.revma.com/8cwskd80zxcwv ct=audio/mpeg cors='' icy='' hls= ice= sc= err=
+        > CONSENT_API_READY
+        > live-track-rating
+        > liveTrackInfo
+        > stickyTrackInfo
+        > top-tracks-grid
+        > topTracks
+        > track-info
+        > track-list
+        > track-title
+        > trackArtist
+        > trackHistory
+        > trackModal
+        > trackTitle
+
+OK  Draugystės radijas [draugystesradijas] clicks=0 home=
+     http://213.226.189.174:8000/radio.mp3 ct=audio/mpeg cors='*' icy='Palėpių vaikai - Nelauk,nesulauksi' hls= ice=[('radio.mp3', 'Nelauk,nesulauksi')] sc= err=
+
+--  Jazz FM [jazzfm] clicks=0 home=https://jazzfm.lt/
+     https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8 ct=application/vnd.apple.mpegurl cors='*' icy=None hls=no-id3 (ID3 hdr) ice= sc= err=
+        > https://api.w.org/
+
+OK  COOL RADIO [coolradio] clicks=0 home=https://stations.radioboss.fm/r/coolradio
+     https://c34.radioboss.fm:9058/stream ct=audio/mpeg cors='*' icy='Alessia Cara - Scars To Your Beautiful' hls= ice=[('autodj', 'Alessia Cara - Scars To Your Beautiful'), ('stream', None)] sc= err=
+
+OK  Radijo stotis FM99 [radijostotisfm99] clicks=0 home=https://fm99.lt/
+     https://securestream.casthost.net:8617/fm99 ct=audio/mpeg cors='*' icy='REKLAMA' hls= ice=[('fm99', 'REKLAMA')] sc= err=
+
+OK  Patejago Radijas [patejagoradijas] clicks=0 home=https://www.patejago.lt/
+     https://radio.patejago.lt/stream ct=audio/mpeg cors='' icy='RUSLANAS KIRILKINAS - JEI GALI, ATLEISK' hls= ice= sc= err=
+
+--  Radijo Klubas [radijoklubas] clicks=0 home=https://www.didzdvaris.lt/radijo-klubas/
+     http://didzdvaris.vinlita.lt:8009/stream.aac ct=audio/aac cors='' icy='' hls= ice=[('stream.aac', None)] sc= err=
+        > api
+        > fusion-meta-info
+        > fusion-single-line-meta
+        > https://api.w.org/
+        > https://www.didzdvaris.lt/informacija-apie-komisijas-ir-darbo-grupes/
+        > https://www.didzdvaris.lt/kontaktai/apie-gimnazija/
+        > https://www.didzdvaris.lt/puslapio-struktura/
+
+OK  AUTOPOSTAS RADIO [autopostasradio] clicks=0 home=https://autopostas.lt/radijas2/
+     https://185.80.131.47/listen/autopostas/radio.mp3 ct=audio/mpeg cors='' icy='Sonny Fodera - Sonny Fodera & Jazzy - All This Time [Official Lyric Video]' hls= ice= sc= err=
+
+--  Criminal Tribe [criminaltribe] clicks=0 home=
+     https://live.leproradio.com/criminal.ogg ct= cors='' icy=None hls= ice= sc= err=HTTP Error 403: Forbidden
+
+OK  Fred Film Radio-24 lietuvių kalba [fredfilmradio24lietuviukalba] clicks=0 home=https://www.fred.fm/
+     https://s10.webradio-hosting.com/proxy/fredradiolt/stream ct=audio/mpeg cors='*' icy='2020 VENICE 27 TIMES CINEMA - Pijus Mačiulskis - Lietuva' hls= ice= sc= err=
+
+--  Fréquence Protestante [frquenceprotestante] clicks=0 home=https://frequenceprotestante.com/
+     https://freqpro.streamakaci.com/frequenceprotestante.mp3 ct=audio/mpeg cors='' icy='' hls= ice= sc= err=
+        > allowTracking
+        > apiUrl
+        > api_nonce
+        > buy_track
+        > download_track
+        > https://api.w.org/
+        > https://frequenceprotestante.com/wp-content/plugins/mailchimp-for-woocommerce/blocks/build/pixel-tracking.js?ver=ab97fb72a1cb3221f208
+        > https://frequenceprotestante.com/wp-content/plugins/mailchimp-for-woocommerce/public/js/mailchimp-woocommerce-pixel-tracking.js?ver=6.4
+        > https://meet.jit.si/external_api.js?ver=5.1.2
+        > https://player.audiomeans.fr/player-v2/linterview-culturelle-2ff4da0a/episodes/59f723f5-66dd-4d62-bb7c-20776c3ea808?mp=0&amp;leadin=0&amp;embed=0&amp;
+        > https://tracker.metricool.com/resources/be.js
+        > jeg_meta_date
+        > jeg_post_meta
+        > mailchimp-woocommerce-pixel-tracking-blocks-js
+        > mailchimp-woocommerce-pixel-tracking-js
+        > mailchimp-woocommerce-pixel-tracking-js-extra
+        > mc4wp-forms-api-js
+        > open_track_lyrics
+        > toggle_track_repeat
+        > {&quot;accord&quot;:&quot;no&quot;,&quot;bottom_nav&quot;:&quot;no&quot;,&quot;cal_id&quot;:&quot;&quot;,&quot;cal_init_nonajax&quot;:&quot;no&quot;,&
+
+OK  Rock Radio [rockradio] clicks=0 home=https://rockradio.lt/
+     http://65.21.202.84:8026/stream ct=audio/mpeg cors='' icy='Unknown - Cafe del Mar Chill Luxury Lounge' hls= ice=[('autodj', 'Unknown - Cafe del Mar Chill Luxury Lounge'), ('live', None), ('stream', None)] sc= err=
+
+--  radio.audiomastering.lt [radioaudiomasteringlt] clicks=0 home=https://radio.audiomastering.lt/
+     https://transliacija.audiomastering.lt/pure ct=audio/ogg cors='' icy=None hls= ice=[('guest', 'Neck Funk (feat. Saxxon & Balistik)'), ('hq', 'Neck Funk (feat. Saxxon & Balistik)'), ('live', None), ('ogg', 'Neck Funk (feat. Saxxon & Balistik)'), ('pure', None), ('radiovilnius-mp3', '„Sukasi planetos“')] sc= err=
+        > on_air.php
+
+OK  Tau [tau] clicks=0 home=http://www.tau.lt/
+     http://radijas.tau.lt:8000/stream ct=audio/mpeg cors='' icy='ENISA - BLAME IT ON ME' hls= ice= sc= err=
+
+OK  Radio Fiesta [radiofiesta] clicks=0 home=https://radiofiesta.lt/
+     https://stream2.radiofiesta.lt/rfs128.mp3 ct=audio/mpeg cors='*' icy='FONSECA, SILVESTRE DANGOND - Cartagena' hls= ice= sc= err=
+
+OK  Kapsai [kapsai] clicks=0 home=https://www.facebook.com/radijaskapsai/
+     http://91.211.246.42:8000/Kapsai-HD ct=audio/mpeg cors='*' icy='\ufeffRadijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 ' hls= ice=[('Kapsai-HD', 'ï»¿Radijo stotis Kapsai 100,2 MHz Tel. 0 698 48272 Lady Gaga - Million Reasons 2017 '), ('Mazeikiai', 'Mazeikiu radijas 105,6 MHz Tel. 0 698 48272 AISTE - Ar Tu Meile '), ('XXL-FM', '03. Muzikine premjera Radijo stotis XXL FM'), ('XXL-FM2', '03. Muzikine premjera Radijo stotis XXL FM'), ('manofm', 'MANO FM 94,4 MHz - KAUNO NAUJIENOS')] sc= err=
+
+OK  Kelyje Klaipėda  [kelyjeklaipeda] clicks=0 home=https://www.radijaskelyje.lt/
+     http://212.95.45.82:8024/stream ct=audio/mpeg cors='' icy='Kelyje Klaipeda' hls= ice=[('live', 'Kelyje Klaipeda'), ('stream', None)] sc= err=
+
+OK  Geras2 FM [geras2fm] clicks=0 home=http://www.gerasfm.lt/
+     https://stream.goldfm.lt/gerasfm.mp3 ct=audio/mpeg cors='' icy='Lupe Fiasco - Superstar (Feat. Matthew Santos)' hls= ice=[('gerasfm.aac', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('gerasfm.mp3', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('goldfm.aac', 'Falco - Der Kommissar'), ('goldfm.mp3', 'Falco - Der Kommissar')] sc= err=
+
+OK  Gold FM [goldfm] clicks=0 home=http://goldfm.lt/
+     https://stream.goldfm.lt/goldfm.mp3 ct=audio/mpeg cors='' icy='Falco - Der Kommissar' hls= ice=[('gerasfm.aac', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('gerasfm.mp3', 'Lupe Fiasco - Superstar (Feat. Matthew Santos)'), ('goldfm.aac', 'Falco - Der Kommissar'), ('goldfm.mp3', 'Falco - Der Kommissar')] sc= err=
+
+OK  Power LT [powerlt] clicks=0 home=https://powerradio.yourwebsitespace.com/
+     http://cast1.my-control-panel.com:8527/; ct=audio/mpeg cors='*' icy='Benny Blanco, BTS, Snoop Dogg - Bad Decisions (Ayur Tsyrenov DFM Remix)' hls= ice= sc=Ember Island - Need You (D!Avolo Remix) err=

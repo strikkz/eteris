@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Samsung Internet PWA diegimą blokuoja Play Protect (jo WebAPK turi seną targetSdk),
+         todėl ten manifest'ą nuimam — dingsta „įdiegti" mygtukas adreso juostoje.
+         Chrome/kitos naršyklės diegia normaliai. -->
+    <script>
+      if (/SamsungBrowser/i.test(navigator.userAgent)) {
+        new MutationObserver((_, obs) => {
+          const link = document.querySelector('link[rel="manifest"]');
+          if (link) {
+            link.remove();
+            obs.disconnect();
+          }
+        }).observe(document.documentElement, { childList: true, subtree: true });
+      }
+    </script>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <link href="/assets/favicon-I5oIiz4M.png" rel="icon" media="(prefers-color-scheme: light)" />
+    <link href="/assets/favicon_w-VahvIWFJ.png" rel="icon" media="(prefers-color-scheme: dark)" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="EASY FM" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>EASY FM - Gyvenk be įtampos</title>
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="EASY FM - Gyvenk be įtampos" />
+    <meta
+      property="og:description"
+      content="Easy FM - muzikinė radijo stotis, skirta klausytis tiek darbo, tiek poilsio metu. Gyvenk be įtamos - su tokiu šūkiu ir lengvo klausymo muzika kviečiame  praleisti kiekvieną savo dieną. Mūsų eteryje – 90 proc. muzikos ir 10 proc. naudingos informacijos. Be to, tai vienintelė radijo stotis, kuri transliuoja programą nemiegantiems. Naktimis galima klausytis ne tik muzikos, bet ir sužinoti daug įdomių dalykų."
+    />
+    <meta property="og:image" content="https://easyfm.lt/assets/social_cover.png" />
+    <meta property="og:url" content="https://easyfm.lt" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="lt_LT" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EASY FM - Gyvenk be įtampos" />
+    <meta
+      name="twitter:description"
+      content="Easy FM - muzikinė radijo stotis, skirta klausytis tiek darbo, tiek poilsio metu. Gyvenk be įtamos - su tokiu šūkiu ir lengvo klausymo muzika kviečiame  praleisti kiekvieną savo dieną. Mūsų eteryje – 90 proc. muzikos ir 10 proc. naudingos informacijos. Be to, tai vienintelė radijo stotis, kuri transliuoja programą nemiegantiems. Naktimis galima klausytis ne tik muzikos, bet ir sužinoti daug įdomių dalykų."
+    />
+    <meta name="twitter:image" content="https://easyfm.lt/assets/social_cover.png" />
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6GN0MCQ75K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-6GN0MCQ75K');
+    </script>
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://easyfm.lt" />
+
+    <!-- Structured Data: RadioBroadcastService + BroadcastEvent -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RadioBroadcastService",
+        "name": "EASY FM",
+        "alternateName": "Easy FM",
+        "description": "Easy FM - muzikinė radijo stotis, skirta klausytis tiek darbo, tiek poilsio metu. Gyvenk be įtampos.",
+        "url": "https://easyfm.lt",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://easyfm.lt/assets/social_cover.png"
+        },
+        "broadcastDisplayName": "EASY FM",
+        "broadcastTimezone": "Europe/Vilnius",
+        "broadcastAffiliateOf": {
+          "@type": "Organization",
+          "name": "EASY FM"
+        },
+        "potentialAction": {
+          "@type": "ListenAction",
+          "target": [
+            {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://easyfm.lt",
+              "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+            }
+          ],
+          "expectsAcceptanceOf": {
+            "@type": "Offer",
+            "eligibleRegion": {
+              "@type": "Country",
+              "name": "LT"
+            }
+          }
+        },
+        "hasBroadcastChannel": {
+          "@type": "BroadcastChannel",
+          "broadcastChannelId": "easyfm.lt",
+          "broadcastServiceTier": "Free",
+          "genre": "Easy Listening",
+          "inBroadcastLineup": {
+            "@type": "CableOrSatelliteService",
+            "name": "EASY FM Online"
+          }
+        }
+      }
+    </script>
+
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    <script src="https://cmp.setupcmp.com/cmp/cmp/cmp-stub.js" data-prop-id="7838"></script>
+    <script src="https://cmp.setupcmp.com/cmp/cmp/cmp-v1.js" data-prop-stpd-cmp-id="7838" async></script>
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      googletag.cmd.push(function () {
+          googletag.setConfig({
+              targeting: {
+                  category: [
+                      "finance",
+                      "politics",
+                      "business",
+                      "local_news",
+                      "national_news",
+                  ],
+              },
+          });
+      });
+    </script>
+    <script type="module" crossorigin src="/assets/index-BtWVILZk.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/axios-C7Gxc51T.js">
+    <link rel="modulepreload" crossorigin href="/assets/api-pGHKsqnP.js">
+    <link rel="modulepreload" crossorigin href="/assets/fetchShow-BVGT80Yi.js">
+    <link rel="modulepreload" crossorigin href="/assets/PlayerContextProvider-ux6rxCgw.js">
+    <link rel="modulepreload" crossorigin href="/assets/UIContextProvider-D00cu6QY.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-kPGjzqYf.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      stpd = window.stpd || { que: [] };
+      window.googletag = window.googletag || {};
+      googletag.cmd = googletag.cmd || [];
+      googletag.cmd.push(function () {
+        if (window.innerWidth > 1000) {
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_970x250_1',
+              [
+                [970, 250],
+                [970, 90],
+                [728, 90],
+                [970, 200],
+                [970, 120],
+                [950, 90],
+                [728, 100],
+                [728, 250],
+              ],
+              'easyfm_lt_970x250_1',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_970x250_2',
+              [
+                [970, 250],
+                [970, 90],
+                [728, 90],
+                [970, 200],
+                [970, 120],
+                [950, 90],
+                [728, 100],
+                [728, 250],
+              ],
+              'easyfm_lt_970x250_2',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_970x250_3',
+              [
+                [970, 250],
+                [970, 90],
+                [728, 90],
+                [970, 200],
+                [970, 120],
+                [950, 90],
+                [728, 100],
+                [728, 250],
+              ],
+              'easyfm_lt_970x250_3',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_970x90_desktop_sticky',
+              [
+                [970, 90],
+                [728, 90],
+                [970, 50],
+                [960, 90],
+                [950, 90],
+              ],
+              'easyfm_lt_970x90_desktop_sticky',
+            )
+            .addService(googletag.pubads());
+        } else {
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_300x250_mobile_1',
+              [
+                [300, 250],
+                [336, 280],
+              ],
+              'easyfm_lt_300x250_mobile_1',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_300x250_mobile_2',
+              [
+                [300, 250],
+                [336, 280],
+              ],
+              'easyfm_lt_300x250_mobile_2',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_300x250_mobile_3',
+              [
+                [300, 250],
+                [336, 280],
+              ],
+              'easyfm_lt_300x250_mobile_3',
+            )
+            .addService(googletag.pubads());
+          googletag
+            .defineSlot(
+              '/147246189,102138044/easyfm.lt_320x100_mobile_sticky',
+              [
+                [320, 100],
+                [320, 50],
+                [300, 100],
+                [300, 50],
+              ],
+              'easyfm_lt_320x100_mobile_sticky',
+            )
+            .addService(googletag.pubads());
+        }
+
+        // non-responsive positions
+
+        // interstitial
+        var interstitialSlot = googletag.defineOutOfPageSlot(
+          '/147246189,102138044/easyfm.lt_interstitial',
+          googletag.enums.OutOfPageFormat.INTERSTITIAL,
+        );
+        if (interstitialSlot) interstitialSlot.addService(googletag.pubads());
+
+        googletag.pubads().enableSingleRequest();
+        googletag.pubads().disableInitialLoad();
+        googletag.enableServices();
+        if (interstitialSlot) googletag.display(interstitialSlot);
+      });
+    </script>
+    <script async src="https://stpd.cloud/saas/9688"></script>
+  </body>
+  <style>
+    .stpd_cmp_form {
+      width: 650px !important;
+    }
+
+    .stpd_inner_wrapper {
+      padding: 0 10px 0 0 !important;
+    }
+
+    .stpd_front_title {
+      display: none !important;
+    }
+
+    .stpd_submit_btn {
+      background: #4f4054 !important;
+      color: #fff !important;
+      transition: ease-in-out 500ms;
+    }
+
+    .stpd_submit_btn:hover {
+      background: #fff !important;
+      color: #4f4054 !important;
+      transition: ease-in-out 500ms;
+    }
+
+    .stpd_flexed_btns .stpd_submit_btn:active,
+    .stpd_flexed_btns .stpd_submit_btn:focus,
+    .stpd_flexed_btns .stpd_submit_btn:hover {
+      filter: brightness(100%) !important;
+    }
+
+    .stpd_cmp input:checked + .stpd_slider {
+      background: #6a9ec1 !important;
+    }
+
+    .stpd_return_btn:hover {
+      color: #6a9ec1 !important;
+    }
+    .stpd_cmp a {
+      color: #4f4054 !important;
+      font-weight: 600 !important;
+    }
+
+    .stpd_manual_resurface_br {
+      bottom: 15px !important;
+      right: 15px !important;
+    }
+    .stpd_manual_resurface .stpd_tooltiptext {
+      padding: 5px 10px !important;
+    }
+
+    .stpd_manual_resurface button {
+      background: none !important;
+    }
+
+    .stpd_manual_resurface button:focus,
+    .stpd_manual_resurface button:hover {
+      background: #6a9ec1 !important;
+    }
+  </style>
+</html>

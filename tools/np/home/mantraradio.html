@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+	<head>
+		<meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+		<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+		<meta http-equiv="Pragma" content="no-cache"/>
+		<meta http-equiv="Expires" content="0"/>
+		<title>Mantra Radio</title>
+		
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="">
+		<meta name="author" content="">
+		<meta http-equiv="cache-control" content="no-cache" />
+		<script type="text/javascript" src="https://code.jquery.com/jquery.js"></script>
+		<script type="text/javascript" src="scripts/core.js?v=1"></script>
+		
+		<link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+		<link href="bootstrap/css/bootstrap-responsive.css" rel="stylesheet">
+		<link href="css/site.css?v=1" rel="stylesheet">
+		<link rel="shortcut icon" href="/favicon.ico">
+		<link rel="canonical" href="http://www.mantraradio.eu"/>
+		
+		<script type="text/javascript">
+			$(document).ready(function () {
+				mr.Menu.init('home', 'en');
+				mr.ViewHome.init('');
+				mr.Core.init();
+			});		
+		</script>
+	
+		<script type="text/javascript">
+			var _gaq = _gaq || [];
+			_gaq.push(['_setAccount', 'UA-25395007-1']);
+			_gaq.push(['_trackPageview']);
+
+			(function() {
+				var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+				ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+				var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+			})();
+		</script>
+	</head>
+
+	<body>
+		<div class="container">
+			<div id="topMenu" class="row"></div>
+			
+			<div class="row">
+				<!-- <div class="alert alert-warning" role="alert">
+					Hare Krishna dear listeners, <br>
+					we are very sorry for the technical difficulties we recently experienced. <br>
+					Broadcaster we worked with many years just stoped working without any warnings. <br>
+					We renewed the bradcasting and hope it will not happen again. <br>
+					Chant Hare Krishna and spread a word about Mantra Radio <span>&hearts;</span> 
+				</div> -->
+				<div class="span2">
+					<span>Listen in browser:</span></br>
+					<a href="#">
+						<img id="playLink" src="images/play.png" class="width64" alt="play" />
+					</a>
+				</div>
+				<div class="span2">
+					<span>Listen on Mobile:</span></br>
+					<a href="http://tunein.com/radio/Mantra-Radio-s161839/" target="_blank" rel="nofollow">
+						<img src="images/tunein.jpg" class="width64" alt="tuneIn" />
+					</a>
+				</div>
+				<div class="span5" >
+					<span>Listen in your favorite player:</span><br />
+					<a href="players/wmp.asx"><img src="images/MediaPlayer.png" alt="Windows Media Player" border="0" class="width64" ></a>
+					<a href="players/quicktime.qtl"><img src="images/QuicktimePlayer.png" alt="QuickTime" border="0" class="width64"></a>
+					<a href="players/realplayer.ram"><img src="images/RealPlayer.png" alt="RealPlayer" border="0" class="width64"></a>
+					<a href="players/winamp.pls"><img src="images/Winamp.png" alt="Winamp" border="0" class="width64"></a>
+				</div>
+			</div>
+			<div class="row" >
+				<hr>
+				<div class="span6" >
+					<span>Currenty play:</span><br />
+					<b class="cc_streaminfo" data-type="song" data-username="gsedemag">Loading ...</b><br /><br />
+				</div>
+				<div class="span3" >
+					<span>Now listening:</span>
+					<b class="cc_streaminfo" data-type="listeners" data-username="gsedemag"></b>
+				</div>
+				<div class="span9" >
+					<div class="cc_gmaps_map" data-username="gsedemag" style="width: 100%; height: 300px"></div>
+				</div>
+			</div>
+			
+			<div class="row" >
+				<hr>
+				<div class="span9">
+					<h1 class="mainTitle">Mantra Meditation Music Radio</h1>
+				</div>
+				<div class="span6">
+					<p class="center">Welcome to the new Online Hare Krishna Music Radio Station. We play spiritual and transcendental music by A.C. Bhaktivedanta Swami Prabhupada and his humble devotees.</p>
+					<p class="center">The main objective of this project is to bring you spiritual music, played by holy people who are devoted to God. It said in Holy Manuscripts that listening to such kind of music can transform one&rsquo;s life, bring them closer to God and even help to clean up their Karma.</p>
+					<p class="center">So thank you for visiting us. We truly hope that this music will calm you down, brings joy to your heart and peace to your mind and soul.</p>
+					<p class="center">We are open to any comments or suggestions of improvement. Please send them to<img src="images/mail.png"></p>
+				</div>
+				<div class="span3">
+					<div class="fb-like-box" data-href="http://www.facebook.com/mantraradio.eu" data-width="300" data-height="220" data-show-faces="true" data-stream="false" data-header="true"></div>
+				</div>
+			</div>
+			
+			<div class="footer row">
+				<hr>
+				<p>&copy; Mantra Radio, 2011-<span id='copyrightYear'></span> &nbsp;&nbsp;</p>
+			</div>
+
+		</div> 
+		
+		<div id="playerDiv"></div>
+		<div id="fb-root"></div>
+		<script language="javascript" type="text/javascript" src="https://whsh4u-panel.com:2199/system/streaminfo.js"></script>
+		<script language="javascript" type="text/javascript" src="https://maps.google.com/maps/api/js?key=AIzaSyAN4h9NSXbbJ9FccWrRRvzmF9X1NFwTRn4"></script>
+		<script language="javascript" type="text/javascript" src="https://cc2.whsh4u.com:2199/system/googlemaps.js"></script>
+		<script language="javascript" type="text/javascript" src="https://whsh4u-panel.com:2199/system/googlemaps.js"></script>
+
+		<script>(function(d, s, id) {
+		  var js, fjs = d.getElementsByTagName(s)[0];
+		  if (d.getElementById(id)) return;
+		  js = d.createElement(s); js.id = id;
+		  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=389484197778423";
+		  fjs.parentNode.insertBefore(js, fjs);
+		}(document, 'script', 'facebook-jssdk'));
+		</script>
+	</body>
+</html>

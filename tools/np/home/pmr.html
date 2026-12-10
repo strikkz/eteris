@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>PMR</title>
+
+<link href="/vendor/bootstrap-3.3.7/fonts/glyphicons-halflings-regular.woff2" rel="preload" as="font" type="font/woff2" crossorigin="1"/>
+<link rel="stylesheet" type="text/css" href="/vendor/bootstrap-3.3.7/css/bootstrap.min.css"/>
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/vendor/html5shiv-3.7.3/html5shiv-3.7.3.min.js"></script>
+<script type="text/javascript" src="/vendor/respond-1.4.2/respond-1.4.2.min.js"></script>
+<![endif]-->
+
+<link rel="stylesheet" type="text/css" href="/css/site.css"/>
+
+
+<link rel="icon" type="image/png" href="/favicons/favicon-16x16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="/favicons/favicon-72x72.png" sizes="72x72">
+<link rel="icon" type="image/png" href="/favicons/favicon-144x144.png" sizes="144x144">
+<link rel="icon" type="image/png" href="/favicons/favicon-194x194.png" sizes="194x194">
+<link rel="apple-touch-icon" sizes="72x72" href="/favicons/favicon-72x72.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/favicons/favicon-144x144.png">
+<link rel="apple-touch-icon" sizes="194x194" href="/favicons/favicon-194x194.png">
+<meta name="msapplication-TileColor" content="#03476c">
+<meta name="msapplication-TileImage" content="/favicons/favicon-194x194.png">
+<meta name="theme-color" content="#ffffff">
+
+<link href="/favicon.ico" sizes="16x16" type="image/x-icon" rel="icon"/><link href="/favicon.ico" sizes="16x16" type="image/x-icon" rel="shortcut icon"/>
+<meta property="og:url" content="https://pmr.lt/">
+<meta property="og:image" content="https://pmr.lt/img/pmr-logo-lt-800.png">
+<meta property="og:title" content="Pasaulio muzikos radijas">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="PMR">
+<meta property="og:locale" content="lt_LT">
+<meta property="og:type" content="website">
+</head>
+<body>
+<div class="site-container">
+
+    <header>
+        <div id="Head">
+            <div class="container section section-narrow">
+                <div class="row">
+                    <div class="col logo">
+                        <h1><a href="/"><img
+                            src="/img/pmr-logo-lt-400.png"
+                            alt="PMR: Pasaulio muzikos radijas"
+                            srcset="/img/pmr-logo-lt-400.png 400w, /img/pmr-logo-lt-800.png 800w, /img/pmr-logo-lt-1200.png 1200w"
+                            sizes="(max-width: 429px) 270px, 400px"/></a></h1>
+                    </div>
+                    <div class="lang">
+                        <a href="/en" class="navigation-default">english</a>                    </div>
+                    <nav>
+                        <div class="col menu">
+                            <ul>
+                                <li><a href="/#News">naujienos</a></li>
+                                <li><a href="/#About">apie</a></li>
+                                <li><a href="/#Donate">parama</a></li>
+                                <li><a href="/#Contacts">kontaktai</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <div id="Play">
+            <div class="container section section-no-title">
+                <div class="row">
+                    <div class="col-xs-12">
+                            <div id="Player">
+        <div class="player-container">
+            <div class="covers">
+                <div class="cover">
+                    <div class="overlay"></div>
+                </div>
+            </div>
+            <div class="playback-control">
+                <button class="control playback-play" aria-label="Groti"><span class="glyphicon glyphicon-play" aria-hidden="true"></span></button>
+                <button class="control playback-pause" aria-label="Negroti"><span class="glyphicon glyphicon-pause" aria-hidden="true"></span></button>
+            </div>
+            <div class="songs">
+                <div class="song">
+                    <div class="artist"></div>
+                    <div class="title"></div>
+                </div>
+            </div>
+        </div>
+        <div class="misc-controls hidden-xs">
+            <div class="volume-control">
+                <div class="volume-slider">
+                    <div class="volume-slider-rail"><div class="volume-slider-fill"></div><div class="volume-slider-grip"></div></div>
+                </div>
+                <button class="control volume-toggle" aria-label="Garsas" title="Garsas">
+                    <span class="glyphicon glyphicon-volume-up volume-up" aria-hidden="true"></span>
+                    <span class="glyphicon glyphicon-volume-down volume-down" aria-hidden="true"></span>
+                    <span class="glyphicon glyphicon-volume-off volume-off" aria-hidden="true"></span>
+                </button>
+            </div>
+            <div class="download-control">
+                <a class="control download-link navigation-default" href="javascript:void(0)" title="Klausyti savo grotuve" onclick="fetch('/streams/pmr.m3u').then(r => r.text()).then(t => { const b = new Blob([t], {type: 'audio/x-mpegurl'}); const url = window.URL.createObjectURL(b); const a = document.createElement('a'); a.href = url; a.download = 'pmr.m3u'; document.body.appendChild(a); a.click(); window.URL.revokeObjectURL(url); document.body.removeChild(a); });">
+                    <span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+                </a>
+            </div>
+                            <div class="popup-control">
+                    <button class="control popup-link" title="Atidaryti grotuvą iššokančiame lange">
+                        <span class="glyphicon glyphicon-new-window" aria-hidden="true"></span>
+                    </button>
+                </div>
+                    </div>
+    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-container">
+        
+
+    <div id="News">
+        <div class="container section">
+            <div class="row">
+                <div class="col-xs-12">
+                    <h2 class="section-title">naujienos</h2>
+                </div>
+
+                
+                                                                                                            <div class="col-xxs-12 col-xs-6 col-md-4 col-news">
+                            <a href="/naujienos/gpm-pmr">
+                                <img class="img-responsive" src="/files/news_articles/GPM.jpg" alt="">
+                                GPM(LT) = PMR.LT                                <div class="text-muted"></div>
+                            </a>
+                        </div>
+                                                                                            <div class="col-xxs-12 col-xs-6 col-md-4 col-news">
+                            <a href="/naujienos/juke-train">
+                                <img class="img-responsive" src="/files/news_articles/juke_train.jpg" alt="">
+                                Juke Train                                <div class="text-muted"></div>
+                            </a>
+                        </div>
+                                                                        <div class="visible-xs-block visible-sm-block clearfix"></div>
+                                                                        <div class="col-xxs-12 col-xs-6 col-md-4 col-news">
+                            <a href="/naujienos/pmr-radio-garden">
+                                <img class="img-responsive" src="/files/news_articles/RadioGarden.jpg" alt="">
+                                Radio Garden                                <div class="text-muted"></div>
+                            </a>
+                        </div>
+                                    
+            </div>
+        </div>
+    </div>
+
+    <div id="About">
+        <div class="container section">
+            <div class="row">
+                <div class="col-xs-12 col-md-7">
+                    <h2 class="section-title">apie</h2>
+                    <div class="long-text">
+                        <p>Pasaulio muzika – tai kūryba be sienų, jungianti skirtingų tautų etninius motyvus ir viso pasaulio muzikines tradicijas.</p>
+<p>„Pasaulio muzikos radijas“ kviečia pažinti kultūrinę įvairovę ir atrasti dar negirdėtus garsus. Tai pirmoji ne pelno siekianti pasaulio muzikos radijo stotis Baltijos šalyse.</p>                    </div>
+                    <div class="social-buttons">
+    <div class="fb-like" data-layout="button" data-action="like" data-show-faces="true" data-share="true"></div>
+</div>
+                </div>
+                <div class="col-xs-12 col-md-4 col-md-offset-1">
+                    <h2 class="section-title">draugai</h2>
+                    <div class="row friends-container">
+                        <div class="col-xxs-6 col-xs-4 col-md-12"><a href="https://jaunasmenuo.lt" target="_blank"><img src="/files/friends/JaunasMenuo.png" class="img-responsive" alt="Stovykla Jaunas mėnuo"/></a></div><div class="col-xxs-6 col-xs-4 col-md-12"><a href="https://www.gmgyvai.lt" target="_blank"><img src="/files/friends/GMgyvai.png" class="img-responsive" alt="Gera muzika gyvai"/></a></div><div class="col-xxs-6 col-xs-4 col-md-12"><a href="https://juketrain.com" target="_blank"><img src="/files/friends/JukeTrain.png" class="img-responsive" alt="Juke Train"/></a></div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Donate">
+        <div class="container section">
+            <div class="row">
+                <div class="col-xs-12 col-sm-3">
+                    <h2 class="section-title">parama</h2>
+                    <div class="long-text">
+                        <p>
+  Palaikydami mus, Jūs tiesiogiai prisidedate prie legalių transliacijų, autorinio atlygio kūrėjams ir patikimo serverių darbo. Be Jūsų pagalbos radijo veikla ir plėtra būtų neįmanoma. <span style="font-weight: bold;">Ačiū!</span>
+</p>                    </div>
+                </div>
+                <div class="col-xxs-12 col-xs-3 col-sm-3 col-sm-offset-1">
+                    <h2 class="section-title">paypal</h2>
+                    <div class="long-text">
+                        <form target="_blank" action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="4K3SXX73QJXTC">
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - saugus ir greitas būdas pervedimams internetu!">
+</form>                    </div>
+                </div>
+                <div class="col-xxs-12 col-xs-8 col-xs-offset-1 col-sm-4 col-sm-offset-1">
+                    <h2 class="section-title">pavedimu</h2>
+                    <div class="long-text">
+                        VšĮ „Pasaulio muzikos radijas“<br>
+Juridinio asmens kodas: <kbd>303902852</kbd><br>
+Sąskaitos numeris: <kbd>LT767189900011700211</kbd><br>
+Bankas: Artea bankas, AB<br>
+Skirkite <kbd>1,2 %</kbd> pajamų mokesčio: <a href="https://pmr.lt/files/news_articles/GPM-instrukcija.jpg" target="_blank">instrukcija</a>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Contacts">
+        <div class="container section">
+            <div class="row">
+                <div class="col-xs-12 col-sm-4 col-sm-push-8">
+                    <h2 class="section-title">kontaktai</h2>
+                    <div class="long-text">
+                        VšĮ „Pasaulio muzikos radijas“<br>
+Įmonės kodas: 303902852<br>
+<span class="glyphicon glyphicon-envelope"></span> <a href="mailto:info@pmr.lt">info@pmr.lt</a><br>
+<span class="facebook-icon"></span> <a href="https://www.facebook.com/Radio.PMR.LT" target="_blank">Facebook</a>
+
+<div style="text-align: left; margin: 5px 0 20px 0;">
+  <a target="_blank" href="https://www.buymeacoffee.com/radiopmr" style="display: inline-block; background-color: #06476d; color: #ffffff !important; font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; text-decoration: none; padding: 15px 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.15);">
+    Palaikykite mus ☕
+  </a>
+</div>                    </div>
+                </div>
+                <div class="col-xs-12 col-sm-7 col-sm-pull-4">
+                    <h2 class="section-title">rašykite mums</h2>
+                    <div class="message-container">
+                        
+
+<form action="/messages/send" class="message-send-form" id="MessageSendForm" method="post" accept-charset="utf-8"><div style="display:none;"><input type="hidden" name="_method" value="POST"/></div>    <div class="row">
+        <div class="col-sm-6 from-name">
+            <div class="form-group required"><input name="data[Message][from_name]" placeholder="Vardas" class="form-control" maxlength="255" type="text" id="MessageFromName" required="required"/></div>        </div>
+        <div class="col-sm-6 from-email">
+            <div class="form-group required"><input name="data[Message][from_email]" placeholder="El. pašto adresas" class="form-control" maxlength="255" type="email" id="MessageFromEmail" required="required"/></div>        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 body">
+            <div class="form-group required"><textarea name="data[Message][body]" placeholder="Žinute" class="form-control" cols="30" rows="6" id="MessageBody" required="required"></textarea></div>        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-12">
+            <div class="send-check">
+                <div class="form-group"><input type="hidden" name="data[Message][send]" id="MessageSend_" value="0"/><input type="checkbox" name="data[Message][send]" class="send" tabindex="-1" value="1" id="MessageSend"/><label for="MessageSend">Nesiųsti</label></div>            </div>
+            <div class="submit">
+                <input type="hidden" name="data[Message][token]" value="2efd2f96bb030cd68e43b3c1aae52f8ddb06afdd$3b3d727b$502702cd" id="MessageToken"/>                <button class="btn btn-primary" type="submit">Siųsti</button>            </div>
+        </div>
+    </div>
+</form>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer>
+        <div id="Foot" class="slide-footer">
+            <div class="container section section-narrow">
+                <div class="row">
+                    <div class="col-xxs-12 col-xs-4 col-xs-push-8">
+                        <div class="rights-associations-container">
+                            <p>Šioje interneto svetainėje esanti muzika tapo prieinama su <a href="https://www.latga.lt/" target="_blank" rel="nofollow">LATGA</a> ir <a href="https://www.agata.lt/" target="_blank" rel="nofollow">AGATA</a> leidimu.</p>
+                        </div>
+                     </div>
+                     <div class="col-xxs-12 col-xs-8 col-xs-pull-4">
+                         <p>&copy; 2026 Pasaulio muzikos radijas</p>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+
+<script type="text/javascript" src="/vendor/jquery-1.12.4/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="/vendor/bootstrap-3.3.7/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/vendor/nprogress-0.2/nprogress.js"></script>
+<script type="text/javascript" src="/js/site.js"></script>
+<script>
+$(function(){
+    site(null, window, $, NProgress).start({
+        player: {
+            $container: $('#Player'),
+            $background: $('#Play'),
+            stateUrl: "https:\/\/pmr.lt\/player\/state",
+            popupUrl: "https:\/\/pmr.lt\/player\/popup",
+            sources: [
+                {type: 'audio/mpeg', src: "https:\/\/pmr.lt\/streams\/pmr-web?{now}"}
+            ]
+        },
+        navigation: {
+            $container: $('.content-container'),
+            baseHref: "https:\/\/pmr.lt\/"
+        },
+        messages: {
+            containerSelector: '#Contacts .message-container'
+        }
+    });
+});
+</script>
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-73888556-1', 'auto');
+  ga('send', 'pageview');
+</script>
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/lt_LT/sdk.js#xfbml=1&version=v2.5";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+

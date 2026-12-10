@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radijo-Musikií</title>
+    <link rel="stylesheet" href="/style.css?v=1.0.5" />
+    <meta name="description" content="Radijo-Musikií is a chaotic DIY platform housed in Berlin and Vilnius. Established by Oscar Olias and Matas Labasauskas in 2018. The radio embodies avant-garde approach, presenting the artists that create music in home type studios and streaming the history of sub-cultural music." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Radijo-Musikií" />
+    <meta property="og:description" content="Radijo-Musikií is a chaotic DIY platform housed in Berlin and Vilnius. Established by Oscar Olias and Matas Labasauskas in 2018. The radio embodies avant-garde approach, presenting the artists that create music in home type studios and streaming the history of sub-cultural music." />
+    <meta property="og:url" content="https://www.radijo-musikii.net/" />
+    <meta property="og:site_name" content="Radijo-Musikií" />
+    <meta property="og:image" content="https://www.radijo-musikii.net/images/musikii-logo.jpg" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-83783995-5"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','UA-83783995-5')</script>
+</head>
+<body>
+<div class="site">
+    <main class="main">
+        <section class="main__col main__col--center">
+            <header class="header">
+                <img class="header__logo" src="/images/musikii-logo.jpg" alt="Radijo Musikií">
+            </header>
+            <div class="block-btn radio">
+                <img id="radio-cta" src="/images/radio-listen-start.png" alt="Listen" data-play="/images/radio-listen-start.png" data-stop="/images/radio-listen-stop.png">
+                <audio id="radio" preload="none">
+                    <source id="radio-source" src="https://stream.radijo-musikii.net/radio/8000/radio.mp3?1796894906" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+        <aside class="main__col main__col--left">
+            <div class="block-btn info" data-action="add" data-class="state--info-is-active">
+                <img src="/images/info.png" data-active="/images/info-active.png" data-inactive="/images/info.png" alt="Info">
+            </div>
+        </aside>
+        <aside class="main__col main__col--right">
+            <div class="block-btn catalogue">
+                <a href="https://catalog.radijo-musikii.net/" target="_blank" rel="me noopener nofollow">
+                    <img src="/images/catalogue.png" data-active="/images/catalogue-active.png" data-inactive="/images/catalogue.png" alt="Catalogue">
+                </a>
+            </div>
+            <div class="block-btn donations" data-action="add" data-class="state--donations-is-active">
+                <img src="/images/donations.png" data-active="/images/donations-active.png" data-inactive="/images/donations.png" alt="Donations">
+            </div>
+        </aside>
+    </main>
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li><a href="https://emptybrainresalt.us/" target="_blank" rel="noopener nofollow">venue</a></li>
+                <li><a href="https://braille-satellite.pro/" target="_blank" rel="noopener nofollow">festival</a></li>
+                <li><a href="https://bigbandalone.com/" target="_blank" rel="noopener nofollow">label</a></li>
+                <li><a href="https://catalog.radijo-musikii.net/" target="_blank" rel="noopener nofollow">sub-label</a></li>
+                <li><a href="https://radiomusikii.com/" target="_blank" rel="noopener nofollow">blog</a></li>
+            </ul>
+        </nav>
+    </footer>
+</div>
+<div class="modal" id="modal-info">
+    <div class="modal__overlay" data-action="remove" data-class="state--info-is-active"></div>
+    <section class="modal__wrapper">
+        <header class="modal__header">
+            <button aria-label="Close" class="modal__close" data-action="remove" data-class="state--info-is-active">Close</button>
+        </header>
+        <article class="modal__content">
+            <p>The unique radio shows "MUSIKII" hosted by Oscar and Matas are presenting contemporary and past music artists who are creating music outside the mainstream industries constantly. All radio shows are being recorded live and archived in the radio server to be streamed again anytime.</p>
+            <p>You are welcome to send us your music, radio piece, sound art, collage, field recording, whispering; whatever comes from your inward! Does not matter if you are making music with a friend or alone, in your room or in a basement, send it over and we will do the presentation on the radio. E-mail files (preferable wav or mp3) to <a href="mailto:s.o.g.brain@gmail.com">s.o.g.brain@gmail.com</a>. Feel free to add the description or at least few words about what are you sending. Don't forget your artist name, otherwise we would need to improvise.</p>
+        </article>
+    </section>
+</div>
+<div class="modal" id="modal-maintenance">
+    <div class="modal__overlay" data-action="remove" data-class="state--maintenance-is-active"></div>
+    <section class="modal__wrapper">
+        <header class="modal__header">
+            <button aria-label="Close" class="modal__close" data-action="remove" data-class="state--maintenance-is-active">Close</button>
+        </header>
+        <article class="modal__content">
+            <p>Technical maintenance, it will be back as soon as possible. Sorry.</p>
+        </article>
+    </section>
+</div>
+<div class="modal" id="modal-donations">
+    <div class="modal__overlay" data-action="remove" data-class="state--donations-is-active"></div>
+    <section class="modal__wrapper">
+        <header class="modal__header">
+            <button aria-label="Close" class="modal__close" data-action="remove" data-class="state--donations-is-active">Close</button>
+        </header>
+        <article class="modal__content">
+            <p>Due to the situation in which we find ourselves, we have no choice but to create the Donations button. Musikií is a platform that does not receive financial support or subsidies (even we've tried..). Nobody is paid for doing it.</p>
+            <p>If you haven't lost your job, and you are financially well, and especially if you support our activities, you could help us to improve the radio and our motivation by donating. If you can't help financially, we ask you to send us radiant energy telepathically (that helps as well).</p>
+            <p>For a donation of more than 40 eur you will receive 2 cassettes made exclusively for you, nobody else will have one like that. And for the donation of 60 eur we will send you 2 special cassettes made for you and 1 more from our catalog. You are welcome to donate any other amount as well and maybe we find a small gift for you.</p>
+            <p>You have to not forget to indicate your address and we will ship your package from Berlin in 3 days after donation.</p>
+            <p><button class="donations" form="donation-form" name="submit" title="Donate with PayPal">Donate</button></p>
+            <form action="https://www.paypal.com/donate" method="post" target="_blank" id="donation-form">
+                <input type="hidden" name="hosted_button_id" value="KCFVVTDLTMHBA" />
+                <input type="hidden" name="currency_code" value="EUR" />
+            </form>
+        </article>
+    </section>
+</div>
+<script src="/NoSleep.min.js"></script>
+<script src="/app.min.js?v=1.0.5"></script>
+<script id="cid0020000274709412985" data-cfasync="false" async src="//st.chatango.com/js/gz/emb.js" style="width:580px;height:400px">{"handle":"radijo-musikii","arch":"js","styles":{"a":"4378b6","b":100,"c":"FFFFFF","d":"FFFFFF","k":"4378b6","l":"4378b6","m":"4378b6","n":"FFFFFF","p":"12","q":"4378b6","r":100,"pos":"bl","cv":1,"cvfnt":"monospace, sans-serif","cvfntsz":"14px","cvbg":"4378b6","cvw":75,"cvh":30,"t":0}}</script>
+</body>
+</html>
