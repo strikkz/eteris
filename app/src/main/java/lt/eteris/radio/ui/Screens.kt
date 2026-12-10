@@ -82,9 +82,17 @@ internal fun TopLine(title: String, onSettings: () -> Unit) {
             contentAlignment = Alignment.Center,
         ) {
             Icon(painterResource(R.drawable.ic_tune), null, tint = Color.Unspecified, modifier = Modifier.size(24.dp))
-            // A new version is waiting: small lime dot on the settings icon.
+            // A new version is waiting: a filled lime badge with a download arrow, cut out from the icon by a dark ring,
+            // so it does not read as a third slider knob.
             if (lt.eteris.radio.Updater.available != null) {
-                Box(Modifier.align(Alignment.TopEnd).padding(top = 9.dp, end = 8.dp).size(9.dp).clip(androidx.compose.foundation.shape.CircleShape).background(Banga.accent))
+                Box(
+                    Modifier.align(Alignment.TopEnd).padding(top = 5.dp, end = 3.dp).size(16.dp)
+                        .clip(androidx.compose.foundation.shape.CircleShape).background(Banga.bg).padding(2.dp)
+                        .clip(androidx.compose.foundation.shape.CircleShape).background(Banga.accent),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(painterResource(R.drawable.ic_update_arrow), null, tint = Banga.bg, modifier = Modifier.size(9.dp))
+                }
             }
         }
     }
