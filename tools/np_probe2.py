@@ -27,8 +27,11 @@ for s in ["de1", "fi1", "nl1"]:
     st, b, _ = get(f"https://{s}.api.radio-browser.info/json/stations/byname/europa%20plus?limit=40&order=clickcount&reverse=true")
     if st == 200:
         ep = json.loads(b); open(f"{OUT}/europaplus_rb.json", "w").write(json.dumps([{k: o.get(k) for k in ("name", "country", "url_resolved", "homepage", "clickcount", "hls", "codec")} for o in ep], ensure_ascii=False, indent=1)); break
-KEY = re.compile(r"""["'`]([^"'`\s]{0,200}(?:now.?playing|nowplay|current.?song|current.?track|currentsong|song.?info|track.?info|onair|on.?air|eteryje|liveTrack|trackHistory|playlist|metadata|revma|/api/|ajax|graphql|\.json|\.php)[^"'`\s]{0,200})["'`]""", re.I)
+KEY = re.compile(rb"""["'`]([^"'`\s]{0,200}(?:now.?playing|nowplay|current.?song|current.?track|currentsong|song.?info|track.?info|onair|on.?air|eteryje|liveTrack|trackHistory|playlist|metadata|revma|/api/|ajax|graphql|\.json|\.php)[^"'`\s]{0,200})["'`]""", re.I)
 def site(name, url):
+  try: return site0(name, url)
+  except Exception as e: return name, {"err": str(e)}
+def site0(name, url):
     st, html, _ = get(url)
     open(f"{OUT}/{name}.html", "wb").write(html)
     srcs = re.findall(rb"""<script[^>]*src=["']([^"']+)["']""", html, re.I)
