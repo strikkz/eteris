@@ -905,7 +905,7 @@ function emg(code){
   });
 }
 /* The "now playing" helper (worker/np-worker.js on Cloudflare): reads songs the browser itself may not. Empty = not set up. */
-const NP_PROXY = "";
+const NP_PROXY = "https://banga-np.strikkz.workers.dev/";
 async function proxied(q){ const j = await (await tfetch(NP_PROXY + "?" + q, 12000)).json(); return j.title; }
 function siteSource(st){
   const m = {"3": () => radio3("extra_fm"), lrtopus: () => rdsLrt("opus"), lrtklasika: () => rdsLrt("klasika")}[st.id];
