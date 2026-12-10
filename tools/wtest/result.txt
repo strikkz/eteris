@@ -1,20 +1,35 @@
-https://radio.m-1.fm/m1/MP3320 -> null 996ms
-https://stream.zipfm.lt/zipfm128.mp3 -> "ERR getaddrinfo ENOTFOUND stream.zipfm.lt" 186ms
-http://netradio.ziniur.lt:8000/ziniur.mp3 -> "" 852ms
-http://ep256.hostingradio.ru:8052/europaplus256.mp3 -> "" 4055ms
-http://185.8.60.5:8000/; -> "" 596ms
-https://stream.m-1.fm/m1/aacp64 -> "M1" 1951ms
-https://stream1.relaxfm.lt/relaxfm128.mp3 -> "ROBBIE WILLIAMS - The Road To Mandalay" 1481ms
-https://stream2.zipfm.lt/zipfm128.mp3 -> "ALESSO, NATE SMITH - I Like It" 1190ms
-http://radio.m-1.fm/m1plius/mp3 -> "BROOKE LEE - Driver Drive" 1016ms
-https://stream.m-1.fm/lietus/mp3 -> "CAMISHE, MAX OAZO - STAND BY ME" 1349ms
-https://stream2.rc.lt/rc128.mp3 -> "KATY PERRY, SKIP MARLEY - Chained To The Rhythm" 1122ms
-https://stream1.unknownclient.com/radio-lenta.mp3 -> "" 1041ms
-http://radio.m-1.fm/laluna/mp3 -> "CLEAN BANDIT FT LOUISA JOHNSON - Tears" 856ms
-https://stream.palanga.live:8443/palanga128.mp3 -> "Palanga Street Radio - OFFICE CUBICLE" 1673ms
-http://217.20.120.23:8000/stream -> "Dalida - L amour qui grandit [oB]" 487ms
-https://stream.zeno.fm/xevy5qiypbqvv -> "Tele Bim Bam - Greit Užgrius Kalėdos!" 561ms
-https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live -> "I've heard it ON - Neringa FM" 1162ms
-powerhit -> "goddard. - Lillies"
-powergold -> "Sylver - Turn the Tide"
-jazz -> "JAZZ’o ritmu"
+== src=powerhit
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"Ten Walls feat. Jonatan Backelie - Clarity"}
+
+== src=powergold
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"Luniz - I Got 5 On It"}
+
+== src=jazz
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"JAZZ’o ritmu"}
+
+== url=https%3A%2F%2Fstream2.zipfm.lt%2Fzipfm128.mp3
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"ALESSO, NATE SMITH - I Like It"}
+
+== url=https%3A%2F%2Fstream.m-1.fm%2Flietus%2Fmp3
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"ZYGGA - ISEINU"}
+
+== url=http%3A%2F%2F217.20.120.23%3A8000%2Fstream
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"Laura Fygi - Laura Fygi - _Divine Biguine_ ( Begin The Beguine ) Rendez-vous CD [gV]"}
+
+== url=https%3A%2F%2Fstream1.relaxfm.lt%2Frelaxfm128.mp3
+HTTP/2 200 
+access-control-allow-origin: https://strikkz.github.io
+{"title":"ROBBIE WILLIAMS - The Road To Mandalay"}
+
