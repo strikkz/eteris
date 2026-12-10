@@ -7,9 +7,17 @@ def req(url, headers=None, timeout=12):
     h = {"User-Agent": UA}; h.update(headers or {})
     return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout, context=ctx)
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower().translate(str.maketrans("ąčęėįšųūž", "aceeisuuz")))
+import time
+def rd(r, n, limit=20):
+    t0 = time.time(); out = b""
+    while len(out) < n and time.time() - t0 < limit:
+        c = r.read(min(16384, n - len(out)))
+        if not c: break
+        out += c
+    return out
 def get(url, n=400000, headers=None):
     try:
-        r = req(url, headers); return r.status, dict(r.headers), r.read(n)
+        r = req(url, headers); return r.status, dict(r.headers), rd(r, n)
     except Exception as e: return None, {}, str(e).encode()
 raw = None
 for s in ["de1", "de2", "fi1", "at1", "nl1"]:
@@ -33,11 +41,11 @@ def icy(url):
         info = {"ctype": h.get("content-type", ""), "cors": h.get("access-control-allow-origin", ""), "server": h.get("server", "")}
         mi = int(h.get("icy-metaint", "0") or 0)
         if "mpegurl" in info["ctype"] or url.split("?")[0].endswith(".m3u8"):
-            info["hls"] = True; info["hls_id3"] = hls_id3(url, r.read(200000).decode("utf-8", "replace")); return info
+            info["hls"] = True; info["hls_id3"] = hls_id3(url, rd(r, 200000).decode("utf-8", "replace")); return info
         if not mi: info["icy"] = None; return info
         titles = []
         for _ in range(2):
-            r.read(mi); ln = r.read(1)[0] * 16
+            rd(r, mi); ln = r.read(1)[0] * 16
             meta = r.read(ln) if ln else b""
             try: t = meta.decode("utf-8")
             except: t = meta.decode("cp1257", "replace")
@@ -52,11 +60,11 @@ def hls_id3(url, body):
         if not lines: return "empty"
         u = lines[0] if lines[0].startswith("http") else base + lines[0]
         if "#EXT-X-STREAM-INF" in body:
-            b2 = req(u).read(200000).decode("utf-8", "replace"); base = u.rsplit("/", 1)[0] + "/"
+            b2 = rd(req(u), 200000).decode("utf-8", "replace"); base = u.rsplit("/", 1)[0] + "/"
             ls = [l for l in b2.splitlines() if l and not l.startswith("#")]
             if not ls: return "empty2"
             u = ls[-1] if ls[-1].startswith("http") else base + ls[-1]
-        seg = req(u).read(400000)
+        seg = rd(req(u), 400000)
         i = seg.find(b"TIT2"); j = seg.find(b"StreamTitle")
         if i >= 0: return "TIT2:" + seg[i+11:i+90].split(b"\x00")[0].decode("utf-8", "replace")
         if j >= 0: return "ST:" + seg[j:j+90].decode("utf-8", "replace")
@@ -96,7 +104,12 @@ def probe(g):
     r["found"] = found
     r.update(home(g))
     return r
-with cf.ThreadPoolExecutor(16) as ex: res = list(ex.map(probe, groups.values()))
+ex = cf.ThreadPoolExecutor(24); fut = [ex.submit(probe, g) for g in groups.values()]
+res = []
+deadline = time.time() + 600
+for f, g in zip(fut, groups.values()):
+    try: res.append(f.result(timeout=max(1, deadline - time.time())))
+    except Exception as e: res.append({"key": g["key"], "name": g["name"], "clicks": g["clicks"], "home": g["home"], "streams": [{"url": u, "err": "timeout"} for u in g["urls"]], "found": False})
 res.sort(key=lambda r: -r["clicks"])
 json.dump(res, open(f"{OUT}/np_probe.json", "w"), ensure_ascii=False, indent=1)
 with open(f"{OUT}/np_summary.txt", "w") as f:
@@ -106,4 +119,4 @@ with open(f"{OUT}/np_summary.txt", "w") as f:
             f.write(f"     {s.get('url')} ct={s.get('ctype','')} cors={s.get('cors','')!r} icy={s.get('icy')!r} hls={s.get('hls_id3','')} ice={s.get('icecast','')} sc={s.get('shoutcast','')} err={s.get('err','')}\n")
         if not r["found"]:
             for x in r.get("home_hits", []): f.write(f"        > {x}\n")
-print("done", len(res), sum(r["found"] for r in res))
+print("done", len(res), sum(r["found"] for r in res)); sys.stdout.flush(); os._exit(0)
