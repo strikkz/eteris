@@ -1,0 +1,115 @@
+
+https://radio3.tv3.lt/metadata.php?station=power_hit_radio
+   200 ct=application/json; charset=utf-8 acao='*' metaint=
+      '{"status":"success","station":"f31w7e0fveuvv","title":"Tiesioginė transliacija","artist":"Power Hit Radio","station_id":"power_hit_radio","active_program":null}'
+
+https://radio3.tv3.lt/metadata.php?station=power_gold
+   200 ct=application/json; charset=utf-8 acao='*' metaint=
+      '{"status":"success","station":"asdpz3qfbhuvv","title":"Tiesioginė transliacija","artist":"Power Gold","station_id":"power_gold","active_program":null}'
+
+https://radio3.tv3.lt/metadata.php?station=extra_fm
+   200 ct=application/json; charset=utf-8 acao='*' metaint=
+      '{"status":"success","station":"RADIO3","title":"Santa Claus Is Coming To Town","artist":"Gwen Stefani","station_id":"extra_fm","active_program":null}'
+
+https://www.lrt.lt/api/json/rds?station=opus
+   200 ct=application/json acao='*' metaint=
+      '{"rds":[{"dt":"2026.12.10 11:39","song":"WAU WAU COLLECTIF-SI TU SAVAIS JUSTE(2021)"},{"song":"Hania RANI-HELLO(2023)","dt":"2026.12.10 11:33"},{"song":"BEAT BITELA-PASIDORA CIUTO(2026)","dt":"2026.12.10 11:27"},{"dt":"2026.12.10 11:23","song":"KAMILE LE TRIX-AUDRA(2026)"},{"song":"PIJUS-IS YOU?","dt":"2026.12.10 11:18"},{"dt":"2026.12.10 11:14","song":"KABLOONAK-FAME(2025)"},{"song":"Phoebe BRIDGERS-SILENT NIGHT(2019)","dt":"2026.12.10 11:12"},{"song":"MATT LEN-OH LORD(2026)","dt":"2026.12.10 11:09"},{"song":"KAMANIU SILELIS-BANGA(2023)","dt":"2026.12.10 11:06"},{"song":"SLEDDING-COVERT STATION(2026)","dt":"2026.12.10 11:00"},{"song":"ACID KLAUS/Philly PIPER-YOU\'RE A FREAK(2023)","dt":"2026'
+
+https://www.lrt.lt/api/json/rds?station=Opus
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=klasika
+   200 ct=application/json acao='*' metaint=
+      '{"rds":[{"dt":"2026.12.10 11:19","song":"- Trio Orelon"},{"song":"- Trio Orelon","dt":"2026.12.10 11:07"},{"song":"ansamblis Il giardino armonico, dir. Giovanni Antonini - Simfonija Nr.8 G-dur (Vakaras): I Allegro molto","dt":"2026.12.10 09:55"},{"song":"Patrice Maginnis (sopranas), instrumentinis ansamblis, dir. Nicole Paiement - Chansons populaires francaises: I La Pernette Se Leve","dt":"2026.12.10 09:52"},{"dt":"2026.12.10 09:43","song":"Piere Amoyal (smuikas), Pascal Roge (fortepijonas) - Sonata smuikui ir fortepijonui: II Allegro"},{"song":"orkestras Sinfonia of London, dir. John Wilson - Uvertiūra iš k/f The Private Lives of Elizabeth and Essex","dt":"2026.12.10 09:36"},{"dt":"2026.'
+
+https://www.lrt.lt/api/json/rds?station=Klasika
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=radijas
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=LR
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=lr
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=lrt-opus
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=lrt-radijas
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=lrt-klasika
+   ERR HTTP Error 404: Not Found
+
+https://www.lrt.lt/api/json/rds?station=LRT_OPUS
+   ERR HTTP Error 404: Not Found
+
+https://europaplus.ru/online/air/1.json
+   200 ct=text/html;charset=utf-8 acao='' metaint=
+      '<!DOCTYPE html><html  data-capo=""><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<script src="https://yandex.ru/ads/system/context.js" async></script>\n<script src="https://yandex.ru/ads/system/header-bidding.js" async></script>\n<script src="https://cdn.digitalcaramel.com/caramel.sdk.js" async></script>\n<link rel="stylesheet" href="/prerol/instreamatic.min.css">\n<style>*{box-sizing:border-box;margin:0;padding:0}.v-enter-active,.v-leave-active{transition:opacity .2s ease}.v-enter-from,.v-leave-to{opacity:0}body{background-color:#f8f9fc;color:#000;font-family:Rubik,sans-serif}.container{padding:0 26px}@media (max-width:1279px){.container{paddi'
+
+https://www.europaplus.ru/online/air/1.json
+   200 ct=text/html;charset=utf-8 acao='' metaint=
+      '<!DOCTYPE html><html  data-capo=""><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<script src="https://yandex.ru/ads/system/context.js" async></script>\n<script src="https://yandex.ru/ads/system/header-bidding.js" async></script>\n<script src="https://cdn.digitalcaramel.com/caramel.sdk.js" async></script>\n<link rel="stylesheet" href="/prerol/instreamatic.min.css">\n<style>*{box-sizing:border-box;margin:0;padding:0}.v-enter-active,.v-leave-active{transition:opacity .2s ease}.v-enter-from,.v-leave-to{opacity:0}body{background-color:#f8f9fc;color:#000;font-family:Rubik,sans-serif}.container{padding:0 26px}@media (max-width:1279px){.container{paddi'
+
+https://admin.europaplus.ru/api/main
+   200 ct=application/json acao='https://strikkz.github.io' metaint=
+      '{"data":{"novelties":[{"image":"https:\\/\\/admin.europaplus.ru\\/mf\\/p\\/361943\\/songs\\/352\\/035235\\/singer-list\\/330d65210b1aee9acdce9654ab783a6f.webp","artists":[{"artist_id":20546,"artist":"Tate Mcrae"}],"name":"Housewife","id":35235,"hook":"https:\\/\\/meta.hostingradio.ru\\/files\\/elements\\/previews\\/origin\\/4fe5e9e0-576a-415e-831f-e4b8b00c323b.m4a","liked":false},{"image":"https:\\/\\/admin.europaplus.ru\\/mf\\/p\\/361944\\/songs\\/352\\/035268\\/singer-list\\/95ef9ddd3770a5d171795c4d82dadea6.webp","artists":[{"artist_id":27573,"artist":"Dj Elynzoo"}],"name":"My life, My rules","id":35268,"hook":"https:\\/\\/meta.hostingradio.ru\\/files\\/elements\\/previews\\/origin\\/3238b060-41f2-4455-aca1-9d755ddd7ce9.m4'
+
+https://europaplus.ru/api/onair
+   ERR HTTP Error 404: Not Found
+
+https://admin.europaplus.ru/api/programs
+   200 ct=application/json acao='https://strikkz.github.io' metaint=
+      '{"data":[{"id":21,"name":"\\u0411\\u0440\\u0438\\u0433\\u0430\\u0434\\u0430 \\u0423","slug":"brigadau","url":"https:\\/\\/europaplus.ru\\/programs\\/brigadau","digest":null,"onair":{"\\u041f\\u043e \\u0431\\u0443\\u0434\\u043d\\u044f\\u043c":"\\u0441\\u00a007:00 \\u0434\\u043e\\u00a010:00"},"image":"https:\\/\\/admin.europaplus.ru\\/mf\\/p\\/356915\\/programs\\/021\\/program-detail-m\\/5ea141e525319ec6db632ffe28000ff8.webp","category":{"id":1,"name":"\\u0428\\u043e\\u0443","slug":"show"}},{"id":204,"name":"\\u0420\\u0430\\u0434\\u0438\\u043e\\u0410\\u043a\\u0442\\u0438\\u0432\\u043d\\u043e\\u0435 \\u0428\\u043e\\u0443","slug":"rash","url":"https:\\/\\/europaplus.ru\\/programs\\/rash","digest":null,"onair":{"\\u041f\\u043e \\u0431\\u0443\\u0434\\u043d\\u0'
+
+https://ep256.hostingradio.ru:8052/status-json.xsl
+   ERR HTTP Error 404: Not Available
+
+http://ep256.hostingradio.ru:8052/status-json.xsl
+   ERR HTTP Error 404: Not Available
+
+https://rcs.revma.com/api/stations/f31w7e0fveuvv/now_playing/
+   ERR <urlopen error [Errno -5] No address associated with hostname>
+
+https://www.revma.com/api/stations/f31w7e0fveuvv/now_playing/
+   200 ct=application/json acao='' metaint=
+      '{"guid": null, "artist": null, "title": "PWR", "album": null, "thumb": "", "buy_urls": "", "info_urls": "", "duration": 0, "sku": "", "show": {}, "live": false, "call_in_allowed": true}\n'
+
+https://jazzfm.lt/wp-admin/admin-ajax.php?action=get_laidos
+   200 ct=application/json; charset=UTF-8 acao='' metaint=
+      '{"current":{"id":58,"title":"JAZZ&#8217;o ritmu","start":"11:00","end":"15:00","image":"https:\\/\\/jazzfm.lt\\/wp-content\\/uploads\\/2025\\/10\\/jazzfm-jazz-rtimu-300x300-1.jpg"},"upcoming":[{"id":59,"title":"Su JAZZ&#8217;u  lengviau","start":"15:00","end":"19:00"},{"id":60,"title":"Vakaro improvizacijos","start":"19:00","end":"00:00"},{"id":61,"title":"Naktis su JAZZ&#8217;u","start":"00:00","end":"07:30"},{"id":56,"title":"Kylam su JAZZ FM","start":"07:30","end":"11:00"}]}'
+
+ICY http://ep256.hostingradio.ru:8052/europaplus256.mp3
+   b"StreamTitle='';\x00"
+
+ICY https://ep128.hostingradio.ru:8030/ep128
+   b"StreamTitle='';\x00"
+
+ICY https://stream.rcs.revma.com/f31w7e0fveuvv
+   b''
+
+ICY https://ep256.hostingradio.ru:8052/europaplus256.mp3
+   b"StreamTitle='';\x00"
+EP 6" viewbox="0 0 16 16" fill="none" aria-hidden="true" data-v-ad17ff9b data-v-c695ed63><!----><use href="/_nuxt/interface.BWWAzYmp.svg#mic" data-v-c695ed63></use></svg> Программы</a><a href="/playlist" class="link" data-v-ad17ff9b><!----> Плейлист</a><a aria-current="page" href="/?openModal=podcast-list" class="router-link-active router-link-exact-active link" data-v-ad17ff9b><!----> По�
+EP <!----><use href="/_nuxt/interface.BWWAzYmp.svg#arrow-mini" data-v-c695ed63></use></svg></div><div class="drop-down" data-v-cfd537a8><div class="other-links" data-v-cfd537a8><!--[--><!--[--><a href="/playlist" class="link" data-v-cfd537a8>Плейлист</a><!--]--><!--[--><a href="/live" class="link" data-v-cfd537a8>Прямая трансляция</a><!--]--><!--[--><a href="/app" class="link" data-v-
+EP <!----><use href="/_nuxt/interface.BWWAzYmp.svg#arrow-mini" data-v-c695ed63></use></svg></div><div class="drop-down" data-v-cfd537a8><div class="other-links" data-v-cfd537a8><!--[--><!--[--><a href="/playlist" class="link" data-v-cfd537a8>Плейлист</a><!--]--><!--[--><a href="/live" class="link" data-v-cfd537a8>Прямая трансляция</a><!--]--><!--[--><a href="/app" class="link" data-v-
+EP �и","ratings",{"id":103,"name":104,"slug":105},12,"Игры","games",{"data":107},[108,118,127,136,144,154,162,171,182,190,197,205,214,223,231],{"id":30,"name":109,"slug":110,"url":111,"digest":112,"onair":113,"image":115,"category":116},"Бригада У","brigadau","https://europaplus.ru/programs/brigadau",null,{"По будням":114},"с 07:00 до 10:00","https://admin.europaplus.ru/mf/p/3569
+EP 15/programs/021/program-detail-m/5ea141e525319ec6db632ffe28000ff8.webp",{"id":7,"name":117,"slug":9},"Шоу",{"id":119,"name":120,"slug":121,"url":122,"digest":112,"onair":123,"image":125,"category":126},204,"РадиоАктивное Шоу","rash","https://europaplus.ru/programs/rash",{"По будням":124},"с 19:00 до 21:00","https://admin.europaplus.ru/mf
+EP /p/356981/programs/204/program-detail-m/2cfb1c45399e528253fe4106437f4731.webp",{"id":7,"name":117,"slug":9},{"id":128,"name":129,"slug":130,"url":131,"digest":112,"onair":132,"image":134,"category":135},303,"Week & Star","week-and-star","https://europaplus.ru/programs/week-and-star",{"Воскресенье":133},"с 17:00 до 18:00","https://admin.europaplus.ru/m
+EP f/p/307359/programs/303/program-detail-m/8ab1e97b5de36385b86cc51d83f787f6.webp",{"id":7,"name":117,"slug":9},{"id":137,"name":138,"slug":139,"url":140,"digest":112,"onair":141,"image":142,"category":143},391,"Крутой Уикенд","krutoy-uikend","https://europaplus.ru/programs/krutoy-uikend",{"По выходным":114},"https://admin.europaplus.ru/mf/p/358084/
+EP programs/391/program-detail-m/5a978e3700dfb0ac9408d2ed7877ab0c.webp",{"id":7,"name":117,"slug":9},{"id":57,"name":145,"slug":146,"url":147,"digest":112,"onair":148,"image":151,"category":152},"ЕвроХит Топ 40","top40","https://europaplus.ru/programs/top40",{"Пятница":149,"Суббота":150},"с 14:00 до 16:00","с 16:00 до 18:00 \
+EP uropaplus.ru/mf/p/266980/programs/008/program-detail-m/f8d29d5ebce0c2d8923dab85aa604946.webp",{"id":15,"name":153,"slug":17},"Программы",{"id":7,"name":155,"slug":156,"url":157,"digest":112,"onair":158,"image":160,"category":161},"Play Box","play-box","https://europaplus.ru/programs/play-box",{"Понедельник - Вторник, Четверг - Пятница":159},"с 13:03 до 14:0
+EP 0","https://admin.europaplus.ru/mf/p/230140/programs/001/program-detail-m/3d6fffffb4bf314f2ec806a05726a675.webp",{"id":15,"name":153,"slug":17},{"id":163,"name":164,"slug":165,"url":166,"digest":112,"onair":167,"image":169,"category":170},297,"ResiDANCE","residance","https://europaplus.ru/programs/residance",{"Суббота":168},"22:00","https://admin.europaplus.ru/mf/p/339473/programs/297/program-de
+EP tail-m/af9e1e051c6f2467d2d6f9b7c4409fed.webp",{"id":15,"name":153,"slug":17},{"id":40,"name":172,"slug":173,"url":174,"digest":112,"onair":175,"image":178,"category":179},"Гороскоп","horoscope","https://europaplus.ru/programs/horoscope",{"По будням":176,"По выходным":177},"07:29, 08:29, 09:29","08:30, 09:30","
+EP .ru/mf/p/229955/programs/007/program-detail-m/6f78f909be5545b40e94e70879c1bb62.webp",{"id":22,"name":180,"slug":181},"Рубрики","rubrics",{"id":183,"name":184,"slug":185,"url":186,"digest":112,"onair":187,"image":188,"category":189},409,"FOOD TIME","food-time","https://europaplus.ru/programs/food-time",[],"https://admin.europaplus.ru/mf/p/356871/programs/409/program-detail-m/b6b9043db2fee97d4c290
+EP 1d8033a6f36.webp",{"id":15,"name":153,"slug":17},{"id":84,"name":191,"slug":192,"url":193,"digest":112,"onair":194,"image":195,"category":196},"КиноКайф","kinokayf","https://europaplus.ru/programs/kinokayf",[],"https://admin.europaplus.ru/mf/p/164916/programs/015/program-detail-m/95e97a60e01f74afc47a
+EP d2a20f193513.webp",{"id":15,"name":153,"slug":17},{"id":13,"name":198,"slug":199,"url":200,"digest":112,"onair":201,"image":203,"category":204},"Афиша","afisha","https://europaplus.ru/programs/afisha",{"По будням":202,"По выходным":202},"13:30","https://admin.europaplus.ru/mf/p/164918/p
+EP rograms/006/program-detail-m/2ab30d70277093f2e854a56bce8f5f25.webp",{"id":22,"name":180,"slug":181},{"id":206,"name":207,"slug":208,"url":209,"digest":112,"onair":210,"image":212,"category":213},22,"StarNews","star-news","https://europaplus.ru/programs/star-news",{"По будням":211},"17:00","https://admin.europaplus.ru/mf/p/230409/programs/022/program-d
+EP etail-m/3e0427623c0a088549212b9df665b5a1.webp",{"id":22,"name":180,"slug":181},{"id":95,"name":215,"slug":24,"url":216,"digest":112,"onair":217,"image":221,"category":222},"Новости","https://europaplus.ru/programs/news",{"По будням":218,"Всю неделю":219,"По выходным":220},"07:00, 09:00, 10:00, 13:00, 17
+EP 00","https://admin.europaplus.ru/mf/p/164920/programs/011/program-detail-m/e39dfee237103c1a145e7a72216c98e4.webp",{"id":15,"name":153,"slug":17},{"id":99,"name":224,"slug":225,"url":226,"digest":112,"onair":227,"image":229,"category":230},"Пробки","probki","https://europaplus.ru/programs/probki",{"По будням":228},"09:20, 09:35, 10:20, 17:35, 18:20, 18:35, 19:20","https://admin.europaplus.
+EP ru/mf/p/164921/programs/018/program-detail-m/1f7e8a14f7160e25e2e69f82eae14d94.webp",{"id":22,"name":180,"slug":181},{"id":65,"name":232,"slug":233,"url":234,"digest":112,"onair":235,"image":239,"category":240},"Погода","pogoda","https://europaplus.ru/programs/pogoda",{"По будням":236,"По выходным":237,"Всю неделю":238},"05:35, 06:35, 07:35, 
+EP � ответы, выходят каждый вторник. Слушай и смотри то, что точно не попадёт в эфир!\u003C/p>\n\n\u003Cp>\u003Ca href=\"https://vkvideo.ru/playlist/-19043_55283398\" target=\"_blank\">Видеоверсия подкаста\u003C/a>\u003C/p>\n\n\u003Cp>&nbsp;\u003C/p>","2020-09-29 10:42:59","https://admin.europaplus.ru/mf/p/278111/podcasts/010/p
+EP ve",28],["Ref",4138],["Reactive",4139],[],{"categories":4141},["Ref",4142],["Reactive",5],{"tags":4144},["Ref",4145],["Reactive",1158],{"mainPageData":4147},["Ref",4148],["Reactive",242],{"isShowWriteOnAirButton":4150},["EmptyRef",4151],"false",{"selectedCity":4153},["EmptyRef",4154],"null",{"channelsByBrand":4156},["EmptyRef",4154],{"player":4158,"isAdInProcess":4159,"selectedChannel":4160},["EmptyRef
