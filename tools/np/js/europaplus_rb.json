@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Europa Plus",
+  "country": "The Russian Federation",
+  "url_resolved": "http://ep256.hostingradio.ru:8052/europaplus256.mp3",
+  "homepage": "http://www.europaplus.ru/",
+  "clickcount": 19,
+  "hls": 0,
+  "codec": "MP3"
+ },
+ {
+  "name": "EUROPA PLUS EKB URAL",
+  "country": "The Russian Federation",
+  "url_resolved": "https://online2.gkvr.ru:8001/europa_eka_64.aac",
+  "homepage": "https://online2.gkvr.ru:8001/europa_eka_64.aac",
+  "clickcount": 7,
+  "hls": 0,
+  "codec": "AAC+"
+ },
+ {
+  "name": "Europa Plus (UAE)",
+  "country": "The United Arab Emirates",
+  "url_resolved": "https://ep128.hostingradio.ru:8030/ep128?type=.mp3",
+  "homepage": "",
+  "clickcount": 5,
+  "hls": 0,
+  "codec": "MP3"
+ },
+ {
+  "name": "Europa Plus 128aac",
+  "country": "The Russian Federation",
+  "url_resolved": "http://hls-02-europaplus.emgsound.ru/11/128/playlist.m3u8",
+  "homepage": "http://www.europaplus.ru/",
+  "clickcount": 5,
+  "hls": 1,
+  "codec": "AAC"
+ },
+ {
+  "name": "EUROPA PLUS 101.6FM",
+  "country": "The Russian Federation",
+  "url_resolved": "https://online2.gkvr.ru:8001/europa_che_64.aac",
+  "homepage": "https://online2.gkvr.ru:8001/europa_che_64.aac",
+  "clickcount": 4,
+  "hls": 0,
+  "codec": "AAC+"
+ },
+ {
+  "name": "Europa plus НН",
+  "country": "The Russian Federation",
+  "url_resolved": "https://ep128.hostingradio.ru:8030/ep128",
+  "homepage": "",
+  "clickcount": 3,
+  "hls": 0,
+  "codec": "MP3"
+ },
+ {
+  "name": "Europa Plus Kyrgyzstan",
+  "country": "Kyrgyzstan",
+  "url_resolved": "https://cdn.radioplayer.kg:8443/europa64",
+  "homepage": "https://europaplus.kg/",
+  "clickcount": 3,
+  "hls": 0,
+  "codec": "AAC"
+ },
+ {
+  "name": "СВЕЖЕЕ Europa Plus",
+  "country": "The Russian Federation",
+  "url_resolved": "http://hls-01-fresh.emgsound.ru/9/playlist.m3u8",
+  "homepage": "http://www.europaplus.ru/",
+  "clickcount": 2,
+  "hls": 1,
+  "codec": "AAC"
+ },
+ {
+  "name": "Europa Plus K-Pop",
+  "country": "The Russian Federation",
+  "url_resolved": "https://hls-01-europaplus-kpop.emgsound.ru/europaplus-kpop/112/playlist.m3u8",
+  "homepage": "https://www.europaplus.ru/",
+  "clickcount": 2,
+  "hls": 1,
+  "codec": "AAC"
+ },
+ {
+  "name": "Europa Plus (128 kbps)",
+  "country": "The Russian Federation",
+  "url_resolved": "http://ep128.streamr.ru/",
+  "homepage": "http://www.europaplus.ru/",
+  "clickcount": 1,
+  "hls": 0,
+  "codec": "MP3"
+ },
+ {
+  "name": "Europa Plus Moldova",
+  "country": "The Republic Of Moldova",
+  "url_resolved": "http://217.26.167.180:8081/broadwave.mp3",
+  "homepage": "",
+  "clickcount": 1,
+  "hls": 0,
+  "codec": "MP3"
+ },
+ {
+  "name": "Europa Plus Light",
+  "country": "The Russian Federation",
+  "url_resolved": "http://emg02.hostingradio.ru/ep-light128.mp3",
+  "homepage": "https://europaplus.ru/playlist?channel=light",
+  "clickcount": 0,
+  "hls": 0,
+  "codec": "MP3"
+ }
+]

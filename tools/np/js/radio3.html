@@ -1,0 +1,395 @@
+﻿<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio 3 - Hitas po hito! | 88.5 FM Vilnius</title>
+
+    <meta name="description"
+        content="Radio 3 - klausykitės geriausių dainų tiesiogiai internetu. Lietuvos radijas su muzika 24/7. Vilnius 88.5 FM, Kaunas 105.4 FM, Klaipėda 89.1 FM ir kiti miestai.">
+    <meta name="keywords"
+        content="Radio 3, radijas, muzika internetu, live radio, Lietuvos radijas, klausyti radijo, 88.5 FM, dainos internetu">
+    <meta name="author" content="Radio 3">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://radio3.tv3.lt/">
+    <meta property="og:title" content="Radio 3 - Hitas po hito!">
+    <meta property="og:description"
+        content="Klausykitės Radio 3 tiesiogiai internetu! Hitas po hito 24/7. Vilnius 88.5 FM, Kaunas 105.4 FM, Klaipėda 89.1 FM.">
+    <meta property="og:image" content="https://radio3.tv3.lt/og_image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Radio 3">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://radio3.tv3.lt/">
+    <meta name="twitter:title" content="Radio 3 - Hitas po hito!">
+    <meta name="twitter:description" content="Klausykitės Radio 3 tiesiogiai internetu! Hitas po hito 24/7. Vilnius 88.5 FM, Kaunas 105.4 FM, Klaipėda 89.1 FM.">
+    <meta name="twitter:image" content="https://radio3.tv3.lt/og_image.png">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <meta name="apple-itunes-app" content="app-id=6791075311">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e60000">
+
+    <link rel="canonical" href="https://radio3.tv3.lt/">
+    <link rel="radioepg" type="application/xml" href="https://radio3.tv3.lt/radiodns/spi/3.1/SI.xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    <script async src="https://imasdk.googleapis.com/js/sdkloader/ima3.js"></script>
+    <script>
+        window.googletag = window.googletag || { cmd: [] };
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LGXV3RLN50"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied',
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'wait_for_update': 500
+        });
+        gtag('js', new Date());
+        gtag('config', 'G-LGXV3RLN50');
+    </script>
+<link rel="stylesheet" href="assets/css/style.css?v=20261111_web_audio">
+</head>
+
+<body>
+
+    <header class="station-header old-header">
+        <div class="station-nav">
+            <div class="stations-list">
+                <button class="station-btn active" onclick="switchStation('extra_fm', this)" aria-label="Radio 3">
+                    <img src="Radio3-red-black.svg" alt="Radio 3 Logo" class="station-logo" style="height:32px;vertical-align:middle;" data-logo-light="Radio3-red-black.svg" data-logo-dark="Radio3-white.png">
+                </button>
+                <button class="station-btn" onclick="switchStation('power_hit_radio', this)" aria-label="Power Hit Radio">
+                    <img src="PWR-Power-Hit-Radio-Logo-pozityvas-RGB.png" alt="PWR" class="station-logo">
+                </button>
+                <button class="station-btn" onclick="switchStation('power_gold', this)" aria-label="Power Gold">
+                    <img src="logo-GOLD.png" alt="PWR Gold" class="station-logo">
+                </button>
+            </div>
+
+            <label class="theme-switch" aria-label="Šviesus / tamsus režimas" title="Šviesus / tamsus režimas">
+                <input type="checkbox" id="themeToggleInputLegacy" onchange="toggleTheme()">
+                <span class="slider round">
+                    <span class="theme-icon theme-icon-light" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zM1 13h3v-2H1v2zm10-9h2V1h-2v3zm7.45.46l-1.41-1.41-1.8 1.79 1.42 1.42 1.79-1.8zM17.24 19.16l1.8 1.79 1.41-1.41-1.79-1.8-1.42 1.42zM20 11v2h3v-2h-3zM11 20h2v3h-2v-3zm-7.45-2.46l1.41 1.41 1.8-1.79-1.42-1.42-1.79 1.8zM12 6a6 6 0 100 12 6 6 0 000-12z"/></svg>
+                    </span>
+                    <span class="theme-icon theme-icon-dark" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M9.37 5.51A7 7 0 0012 19a7 7 0 006.49-4.37A9 9 0 119.37 5.51z"/></svg>
+                    </span>
+                </span>
+            </label>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-shell">
+            <div class="top-header">
+                <div class="top-header-brand">
+                    <a href="index.html" class="compact-brand" aria-label="Radio 3 Home">
+                        <img src="Radio3-red-black.svg" alt="Radio 3 Logo" class="compact-brand-logo" data-logo-light="Radio3-red-black.svg" data-logo-dark="Radio3-white.png" />
+                    </a>
+                    <span class="compact-brand-tagline">Hitas po hito!</span>
+                </div>
+
+                <label id="themeToggle" class="theme-switch" aria-label="Šviesus / tamsus režimas" title="Šviesus / tamsus režimas">
+                    <input type="checkbox" id="themeToggleInput" onchange="toggleTheme()">
+                    <span class="slider round">
+                        <span class="theme-icon theme-icon-light" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zM1 13h3v-2H1v2zm10-9h2V1h-2v3zm7.45.46l-1.41-1.41-1.8 1.79 1.42 1.42 1.79-1.8zM17.24 19.16l1.8 1.79 1.41-1.41-1.79-1.8-1.42 1.42zM20 11v2h3v-2h-3zM11 20h2v3h-2v-3zm-7.45-2.46l1.41 1.41 1.8-1.79-1.42-1.42-1.79 1.8zM12 6a6 6 0 100 12 6 6 0 000-12z"/></svg>
+                        </span>
+                        <span class="theme-icon theme-icon-dark" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M9.37 5.51A7 7 0 0012 19a7 7 0 006.49-4.37A9 9 0 119.37 5.51z"/></svg>
+                        </span>
+                    </span>
+                </label>
+            </div>
+
+            <div class="station-carousel" aria-label="Station Carousel">
+                <button class="station-btn active" onclick="switchStation('extra_fm', this)" aria-label="Radio 3">
+                    <img src="Radio3-red-black.svg" alt="Radio 3 Logo" class="station-logo" data-logo-light="Radio3-red-black.svg" data-logo-dark="Radio3-white.png">
+                    <span class="station-card-label">Radio 3</span>
+                </button>
+                <button class="station-btn" onclick="switchStation('power_hit_radio', this)" aria-label="Power Hit Radio">
+                    <img src="PWR-Power-Hit-Radio-Logo-pozityvas-RGB.png" alt="PWR" class="station-logo">
+                    <span class="station-card-label">Power Hit Radio</span>
+                </button>
+                <button class="station-btn" onclick="switchStation('power_gold', this)" aria-label="Power Gold">
+                    <img src="logo-GOLD.png" alt="PWR Gold" class="station-logo">
+                    <span class="station-card-label">Power Gold</span>
+                </button>
+            </div>
+
+            <div class="player-section">
+                <div class="visualizer-container" id="visualizer"></div>
+                <div class="player-main">
+                    <div class="album-art" id="albumArt">
+                        <span class="album-art-placeholder">🎵</span>
+                        <button id="playBtn" class="play-btn play-btn-overlay" aria-label="Groti / Pristabdyti">
+                            <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="track-info" id="liveTrackInfo">
+                        <p class="track-title" id="trackTitle">Radio 3</p>
+                        <p class="track-artist track-placeholder" id="trackArtist">Kraunama...</p>
+                    </div>
+
+                    <div class="player-controls-stack">
+                        <div class="live-track-rating" id="liveRating">
+                            <button class="rating-btn upvote" data-rating="upvote" title="Patinka">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 5l8 14H4z"/></svg>
+                            </button>
+                            <span class="rating-count">•</span>
+                            <button class="rating-btn downvote" data-rating="downvote" title="Nepatinka">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 19L4 5h16z"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="info-icon" id="liveInfoIcon"></div>
+
+                        <div class="volume-control">
+                            <button class="volume-btn" id="volumeBtn" aria-label="Nutildyti">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                                </svg>
+                            </button>
+                            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.01" value="1" aria-label="Garsumas">
+                        </div>
+
+                        <div class="ios-volume-note">iPhone: garsą keiskite telefono mygtukais</div>
+                    </div>
+
+                </div>
+
+                <audio id="audio-stream" preload="none"></audio>
+                <div id="audio-ad-container" aria-hidden="true" style="display:none"></div>
+                <div id="audio-ad-notice" class="audio-ad-notice" role="status" hidden>
+                    <span>Reklama</span>
+                    <button id="audio-ad-skip" type="button" hidden>Praleisti reklamą</button>
+                </div>
+
+                <div class="status-bar">
+                    <div class="status-text" id="statusText">
+                        <span class="live-dot"></span>
+                        <span id="statusLabel">Paspauskite groti</span>
+                    </div>
+                </div>
+
+                <div class="error-msg" id="errorMsg">
+                    Nepavyko prisijungti prie transliacijos. Pabandykite vėliau.
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="content-wrapper">
+
+            <div class="card recently-played-section">
+                <h2>Neseniai grojo</h2>
+                <div class="history-toolbar">
+                    <form class="history-search-form" id="historySearchForm" novalidate>
+                        <label class="history-search-field" for="historyTimeFrom">
+                            <span>Nuo</span>
+                            <input type="text" id="historyTimeFrom" class="history-search-input" inputmode="numeric" autocomplete="off" placeholder="07:00" maxlength="5" aria-label="Laikas nuo">
+                        </label>
+                        <label class="history-search-field" for="historyTimeTo">
+                            <span>Iki</span>
+                            <input type="text" id="historyTimeTo" class="history-search-input" inputmode="numeric" autocomplete="off" placeholder="08:30" maxlength="5" aria-label="Laikas iki">
+                        </label>
+                        <div class="history-search-actions">
+                            <button type="submit" class="history-search-btn">Ieškoti</button>
+                            <button type="button" class="history-clear-btn" id="historySearchClear">Atstatyti</button>
+                        </div>
+                    </form>
+                    <div class="history-search-status" id="historySearchStatus" aria-live="polite"></div>
+                </div>
+                <div class="track-list" id="trackHistory">
+                    <div class="empty-history">Kraunama...</div>
+                </div>
+            </div>
+
+            <div class="news-section" id="newsSection">
+                <div class="news-header">
+                    <h2>Naujienos</h2>
+                    <div class="news-header-actions">
+                        <div class="news-carousel-nav" aria-label="Naujienu navigacija">
+                            <button class="news-nav-btn" id="newsPrevBtn" type="button" aria-label="Ankstesnes naujienos">
+                                &#8592;
+                            </button>
+                            <button class="news-nav-btn" id="newsNextBtn" type="button" aria-label="Kitos naujienos">
+                                &#8594;
+                            </button>
+                        </div>
+                        <a href="https://www.tv3.lt" target="_blank">Visos naujienos &rarr;</a>
+                    </div>
+                </div>
+                <div class="news-carousel" id="newsContainer">
+                    <div class="loading-spinner">Kraunama naujienas...</div>
+                </div>
+            </div>
+
+            <div class="card top-tracks-section">
+                <h2>Šios savaitės Top 15 dainų</h2>
+                <div class="top-tracks-grid" id="topTracks">
+                    <div class="empty-history">Kraunama šios savaitės Top 15...</div>
+                </div>
+            </div>
+
+            <div class="card frequencies-section">
+                <h2>Klausykitės visoje Lietuvoje</h2>
+                <div class="freq-grid" id="frequenciesGrid" aria-live="polite">
+                    <div class="empty-history">Kraunama dažnius...</div>
+                </div>
+            </div>
+
+            <div class="card info-section">
+                <a href="zurnalistu-namai.html" class="link-item">
+                    <span>🎙️</span>
+                    <strong>Žurnalistų namai - Laidos ir interviu</strong>
+                </a>
+                <a href="https://www.facebook.com/people/Radijo-stotis-EXTRA-FM/100070520287296/" target="_blank"
+                    rel="noopener noreferrer" class="link-item social-link">
+                    <span>👍</span>
+                    <strong>Sekite mus Facebook</strong>
+                </a>
+                <a href="https://apps.apple.com/in/app/radio-3-lithuania/id6791075311" target="_blank"
+                    rel="noopener noreferrer" class="link-item app-store-link app-store-link-ios">
+                    <span class="app-store-icon" aria-hidden="true">iOS</span>
+                    <strong>Atsisiųskite „Radio 3“ iš „App Store“</strong>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=lt.tv3.radio3&amp;hl=lt" target="_blank"
+                    rel="noopener noreferrer" class="link-item app-store-link app-store-link-android">
+                    <span class="app-store-icon" aria-hidden="true">▶</span>
+                    <strong>Atsisiųskite „Radio 3“ iš „Google Play“</strong>
+                </a>
+            </div>
+
+            <div class="card info-section">
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960" width="18">
+                        <path
+                            d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z" />
+                    </svg>
+                    <a href="mailto:info@radio3.lt">info@radio3.lt</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Radio 3. Visos teisės saugomos. | 
+        <a href="privatumo-politika.html" style="color: inherit; text-decoration: underline;">Privatumo politika</a>
+        · <button id="audio-privacy" type="button" class="audio-privacy">Privatumo nustatymai</button>
+    </div>
+
+    <div class="sticky-player" id="stickyPlayer">
+        <div class="sticky-content">
+            <div class="sticky-left">
+                <div class="sticky-art" id="stickyArt">
+                    <span class="album-art-placeholder" style="display:flex;justify-content:center;align-items:center;height:100%;font-size:24px;">🎵</span>
+                </div>
+                <div class="sticky-info" id="stickyTrackInfo">
+                    <div class="sticky-title" id="stickyTitle">Radio 3</div>
+                    <div class="sticky-artist" id="stickyArtist">Tiesiogiai</div>
+                </div>
+            </div>
+
+            <div class="sticky-controls">
+                <div class="sticky-rating" id="stickyRatingBox" style="display:none;">
+                    <button class="rating-btn upvote" id="stickyUpvote" aria-label="Patinka">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 5l8 14H4z"/></svg>
+                    </button>
+                    <button class="rating-btn downvote" id="stickyDownvote" aria-label="Nepatinka">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 19L4 5h16z"/></svg>
+                    </button>
+                </div>
+
+                <div class="sticky-volume-control">
+                    <button class="volume-btn" id="stickyVolumeBtn" aria-label="Nutildyti">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                        </svg>
+                    </button>
+                    <input type="range" id="stickyVolumeSlider" class="volume-slider" min="0" max="1" step="0.01" value="1" aria-label="Garsumas">
+                </div>
+
+                <button class="sticky-play-btn" id="stickyPlayBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="trackModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Track Info</h2>
+                <p id="modalArtist">Artist</p>
+                <button class="modal-close" onclick="closeTrackModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <div class="loading-spinner">Kraunama</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="android-app-promo" aria-live="polite" aria-label="Radio 3 programėlė">
+        <img src="Radio3-white.png" alt="Radio 3" class="app-promo-icon">
+        <div class="app-promo-copy">
+            <div class="app-promo-title">Radio 3 visada su tavimi</div>
+            <div class="app-promo-text">Klausykitės per naują Radio 3 programėlę.</div>
+        </div>
+        <div class="app-promo-actions">
+            <a id="android-app-promo-link" href="https://play.google.com/store/apps/details?id=lt.tv3.radio3&amp;hl=lt" target="_blank" rel="noopener noreferrer">Google Play</a>
+            <button id="android-app-promo-dismiss" type="button" aria-label="Uždaryti programėlės pasiūlymą">Ne, ačiū</button>
+        </div>
+    </div>
+
+    <script src="assets/js/audio-consent.js?v=20261111_web_audio"></script>
+    <script src="assets/js/audio-preroll.js?v=20261118_audio_load"></script>
+    <script src="assets/js/app.js?v=20261116_security_render"></script>
+
+<!-- (C)2000-2026 Gemius SA - gemiusPrism  / tv3.lt/Radijas/PowerHitRadio -->
+<script type="text/javascript">
+window.googlefc = window.googlefc || {};
+window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+window.googlefc.callbackQueue.push({
+    'CONSENT_API_READY': function() {
+        window.pp_gemius_identifier = 'ogU63z8IywNwn6pVxcalhsch33l8lnr45ZG3KCZLfiv.b7';
+        window.pp_gemius_get_title = false;
+        window.pp_gemius_use_cmp = true;
+        window.pp_gemius_cmp_timeout = 20000;
+
+        // lines below shouldn't be edited
+        function gemius_pending(i) { window[i] = window[i] || function() {var x = window[i+'_pdata'] = window[i+'_pdata'] || []; x[x.length]=Array.prototype.slice.call(arguments, 0);};}
+        (function(cmds) { var c; while(c = cmds.pop()) gemius_pending(c)})(['gemius_cmd', 'gemius_hit', 'gemius_event', 'gemius_init', 'pp_gemius_hit', 'pp_gemius_event', 'pp_gemius_init']);
+        window.pp_gemius_cmd = window.pp_gemius_cmd || window.gemius_cmd;
+        (function(d,t) {try {var gt=d.createElement(t),s=d.getElementsByTagName(t)[0],l='http'+((location.protocol=='https:')?'s':''); gt.setAttribute('async','async');
+        gt.setAttribute('defer','defer'); gt.src=l+'://galt.hit.gemius.pl/xgemius.min.js'; s.parentNode.insertBefore(gt,s);} catch (e) {}})(document,'script');
+    }
+});
+</script>
+
+</body>
+
+</html>
