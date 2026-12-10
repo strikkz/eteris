@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-10-update-badge",
+    "notes": {
+      "lt": [
+        "Naujos versijos ženklelis ant nustatymų mygtuko dabar geriau matomas."
+      ],
+      "en": [
+        "The new-version badge on the Settings button is now easier to see."
+      ],
+      "uk": [
+        "Значок нової версії на кнопці налаштувань тепер краще помітний."
+      ],
+      "ru": [
+        "Значок новой версии на кнопке настроек теперь лучше заметен."
+      ]
+    }
+  },
+  {
     "id": "2026-12-10-announce-songs",
     "notes": {
       "lt": [
