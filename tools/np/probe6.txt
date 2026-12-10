@@ -1,9 +1,21 @@
-WS[https://europaplus.ru] {"error":"Subscription to station ep with subformat current failed. emg/ep not found"}
-WS[https://europaplus.ru] {"error":"Fetch from station ep with subformat current failed. emg/ep not found"}
-WS[None] {"error":"Subscription to station ep with subformat current failed. emg/ep not found"}
-WS[None] {"error":"Fetch from station ep with subformat current failed. emg/ep not found"}
-WS[https://strikkz.github.io] {"error":"Subscription to station ep with subformat current failed. emg/ep not found"}
-WS[https://strikkz.github.io] {"error":"Fetch from station ep with subformat current failed. emg/ep not found"}
+WS[https://europaplus.ru] {"europaplus":{"generatedTime":"2026-12-10T12:45:54+03:00","current":{"id":933308,"artistIds":[16567],"startTime":"2026-12-10T12:45:49+03:00","type":3,"runtime":153966,"artist":"Мари Краймбрери","title":"Красиво","album":"Красиво - Single","genres":"Поп","coverImageUrl100":"https://meta.hostingradio.ru/files/elements/cover-images/100x100/f4229bbe-1ebb-414a-8a0e-2820b47c8136.jpg","coverImageUrl300":"https://meta.hostingradio.ru/files/elements/cover-images/300x300/f4229bbe-1ebb-414a-8a0e-2820b47c8136.jpg","coverImageUrl600":"https://meta.hostingradio.ru/files/elements/cover-images/600x600/f4229bbe-1ebb-414a-8a0e-2820b47c8136.jpg","coverImageWebpUrl100":"https://meta.hostingradio.ru/files/elements/cover-images/100x100/f4229bbe-1ebb-414a-8a0e-2820b47c8136.webp","coverImageWebpUrl300":"https://meta.hostingradio.ru/files/elements/cover-images/300x300/f4229bbe-1ebb-414a-8a0e-2820b47c8136.webp","coverImageWebpUrl600":"https://meta.hostingradio.ru/files/elements/cover-images/600x600/f4229bbe-1ebb-414a-8a0e-2820b47c8136.webp","previewUrl":"https://meta.hostingradio.ru/files/elements/previews/origin/720e6b54-9988-4e57-95cb-8f7051fc8211..mp3","youtubeUrl":"https://www.youtube.com/watch?v=rewm1pWpWDo","itunesUrl":"https://music.apple.com/ru/album/%D0%BA%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%BE/6830090532?i=6830090929&uo=4","digispot_idNumber":117346}}}
+WS[https://europaplus.ru] {"error":"Fetch from station eplus with subformat current failed. emg/eplus not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station 11 with subformat current failed. emg/11 not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station ep_main with subformat current failed. emg/ep_main not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station europa with subformat current failed. emg/europa not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station europa_plus with subformat current failed. emg/europa_plus not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station ep_top40 with subformat current failed. emg/ep_top40 not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station eplusMsk with subformat current failed. emg/eplusMsk not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station main with subformat current failed. emg/main not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station EP with subformat current failed. emg/EP not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station ep256 with subformat current failed. emg/ep256 not found"}
+WS[https://europaplus.ru] {"error":"Fetch from station europaplus256 with subformat current failed. emg/europaplus256 not found"}
+PL ?channel=ep {"data":[],"filterDateStart":["2026-12-10T09:00:00.000000Z","2026-12-10 12:00:00","2026-12-10T09:00:00Z"],"filterDateFinish":["2026-12-10T09:59:00.000000Z","2026-12-10 12:59:00","2026-12-10T09:59:00Z"]}
+PL ?channel_id=1 {"data":[],"filterDateStart":["2026-12-10T09:00:00.000000Z","2026-12-10 12:00:00","2026-12-10T09:00:00Z"],"filterDateFinish":["2026-12-10T09:59:00.000000Z","2026-12-10 12:59:00","2026-12-10T09:59:00Z"]}
+PL ?channel=1 ERR HTTP Error 404: Not Found
+PL ?code=ep {"data":[],"filterDateStart":["2026-12-10T09:00:00.000000Z","2026-12-10 12:00:00","2026-12-10T09:00:00Z"],"filterDateFinish":["2026-12-10T09:59:00.000000Z","2026-12-10 12:59:00","2026-12-10T09:59:00Z"]}
+PL ?station=ep {"data":[],"filterDateStart":["2026-12-10T09:00:00.000000Z","2026-12-10 12:00:00","2026-12-10T09:00:00Z"],"filterDateFinish":["2026-12-10T09:59:00.000000Z","2026-12-10 12:59:00","2026-12-10T09:59:00Z"]}
+PL ?channel_code=ep {"data":[],"filterDateStart":["2026-12-10T09:00:00.000000Z","2026-12-10 12:00:00","2026-12-10T09:00:00Z"],"filterDateFinish":["2026-12-10T09:59:00.000000Z","2026-12-10 12:59:00","2026-12-10T09:59:00Z"]}
 CH ep ep Основной эфир https://hls-02-europaplus.emgsound.ru/11/playlist.m3u8
 CH top40 ep_top40 TOP 40 https://hls-01-europaplus-top40.emgsound.ru/21/playlist.m3u8
 CH party ep_party Party https://hls-01-europaplus-party.emgsound.ru/22/playlist.m3u8
