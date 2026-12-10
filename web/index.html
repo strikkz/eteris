@@ -904,9 +904,13 @@ function emg(code){
     ws.onerror = () => { clearTimeout(tm); done(null); };
   });
 }
+/* The "now playing" helper (worker/np-worker.js on Cloudflare): reads songs the browser itself may not. Empty = not set up. */
+const NP_PROXY = "";
+async function proxied(q){ const j = await (await tfetch(NP_PROXY + "?" + q, 12000)).json(); return j.title; }
 function siteSource(st){
   const m = {"3": () => radio3("extra_fm"), lrtopus: () => rdsLrt("opus"), lrtklasika: () => rdsLrt("klasika")}[st.id];
   if(m) return m;
+  if(NP_PROXY && ["powerhit", "powergold", "jazz"].includes(st.id)) return () => proxied("src=" + st.id);
   if(norm(st.name) === "europaplus" || st.vars.some(v => /europaplus/i.test(v.url))) return () => emg("europaplus");
   return null;
 }
@@ -916,7 +920,12 @@ function npStart(st, v){
     const loop = async () => { if(tok !== NP.token) return; try{ const x = await site(); if(tok !== NP.token) return; if(x != null) setSong(x); }catch{} NP.timer = setTimeout(loop, 20000); };
     loop(); return;
   }
-  if(v.hls) return; let methods = npMethod[st.id] ? [npMethod[st.id]] : ["icecast", "shoutcast", "icy"]; let misses = 0;
+  if(v.hls) return;
+  if(NP_PROXY){
+    const loop = async () => { if(tok !== NP.token) return; try{ const x = await proxied("url=" + encodeURIComponent(v.url)); if(tok !== NP.token) return; if(x != null) setSong(x); }catch{} NP.timer = setTimeout(loop, 20000); };
+    loop(); return;
+  }
+  let methods = npMethod[st.id] ? [npMethod[st.id]] : ["icecast", "shoutcast", "icy"]; let misses = 0;
   const loop = async () => {
     if(tok !== NP.token) return; let found = false;
     for(const m of methods){
