@@ -47,6 +47,8 @@ import org.json.JSONObject
 class RadioService : MediaLibraryService() {
 
     companion object {
+        /** Connection hint of the phone screen's controller. */
+        const val UI_HINT = "banga_ui"
         private val STEP_COMMANDS = setOf(
             Player.COMMAND_SEEK_TO_NEXT, Player.COMMAND_SEEK_TO_PREVIOUS,
             Player.COMMAND_SEEK_TO_NEXT_MEDIA_ITEM, Player.COMMAND_SEEK_TO_PREVIOUS_MEDIA_ITEM,
@@ -125,7 +127,7 @@ class RadioService : MediaLibraryService() {
             this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
-        session = MediaLibrarySession.Builder(this, RadioPlayer(player), LibraryCallback())
+        session = MediaLibrarySession.Builder(this, RadioPlayer(player, ::onStationStep), LibraryCallback())
             .setSessionActivity(openApp)
             .build()
         sessionCompatToken = session?.sessionCompatToken
@@ -543,6 +545,16 @@ class RadioService : MediaLibraryService() {
 
     /** Set when the car or a steering-wheel button asks for the next/previous station: its name is then said aloud. */
     private var announceUntil = 0L
+    private var uiStepUntil = 0L
+
+    /** Every next/previous station step passes here: the steering wheel (media buttons), the car screen and the phone. */
+    private fun onStationStep() {
+        val now = SystemClock.elapsedRealtime()
+        if (now < uiStepUntil) { uiStepUntil = 0L; return }
+        if (!Settings.announce(this)) return
+        announceUntil = now + 3000
+        announcer()
+    }
     private var announcerInstance: Announcer? = null
     private fun announcer() = announcerInstance ?: Announcer(this, player).also { announcerInstance = it }
 
@@ -554,9 +566,9 @@ class RadioService : MediaLibraryService() {
             controller: MediaSession.ControllerInfo,
             playerCommand: Int,
         ): Int {
-            if (playerCommand in STEP_COMMANDS && controller.packageName != packageName && Settings.announce(this@RadioService)) {
-                announceUntil = SystemClock.elapsedRealtime() + 3000
-                announcer()
+            // The phone's own screen marks its steps, so only the car and the steering wheel get announcements.
+            if (playerCommand in STEP_COMMANDS && controller.connectionHints.getBoolean(UI_HINT, false)) {
+                uiStepUntil = SystemClock.elapsedRealtime() + 1500
             }
             @Suppress("DEPRECATION")
             return super.onPlayerCommandRequest(session, controller, playerCommand)

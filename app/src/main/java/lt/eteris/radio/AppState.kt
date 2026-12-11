@@ -147,7 +147,9 @@ class AppState(private val ctx: Context) {
         online = isOnlineNow()
         runCatching { ctx.getSystemService(ConnectivityManager::class.java)?.registerDefaultNetworkCallback(netCallback) }
         val token = SessionToken(ctx, ComponentName(ctx, RadioService::class.java))
-        val f = MediaController.Builder(ctx, token).buildAsync()
+        val f = MediaController.Builder(ctx, token)
+            .setConnectionHints(android.os.Bundle().apply { putBoolean(RadioService.UI_HINT, true) })
+            .buildAsync()
         future = f
         f.addListener({
             controller?.addListener(playerListener)

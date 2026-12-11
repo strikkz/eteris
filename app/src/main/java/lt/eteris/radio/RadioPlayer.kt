@@ -14,7 +14,7 @@ import androidx.media3.common.util.UnstableApi
  * Podcast episodes are ordinary recordings: time bar, rewinding; "next/previous" jump 15 seconds forward / back.
  */
 @OptIn(UnstableApi::class)
-class RadioPlayer(player: Player) : ForwardingPlayer(player) {
+class RadioPlayer(player: Player, private val onStationStep: () -> Unit = {}) : ForwardingPlayer(player) {
 
     private var pausedAt = 0L
 
@@ -90,6 +90,7 @@ class RadioPlayer(player: Player) : ForwardingPlayer(player) {
     private fun step(direction: Int) {
         val count = mediaItemCount
         if (count == 0) return
+        onStationStep()
         val index = ((currentMediaItemIndex + direction) % count + count) % count
         seekToDefaultPosition(index)
         if (playbackState == Player.STATE_IDLE) prepare()

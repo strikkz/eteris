@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-11-wheel-announce",
+    "notes": {
+      "lt": [
+        "Stoties pavadinimas dabar pasakomas ir perjungus stotį vairo mygtukais."
+      ],
+      "en": [
+        "The station name is now also spoken when you switch stations with the steering-wheel buttons."
+      ],
+      "uk": [
+        "Назва станції тепер звучить і під час перемикання кнопками на кермі."
+      ],
+      "ru": [
+        "Название станции теперь произносится и при переключении кнопками на руле."
+      ]
+    }
+  },
+  {
     "id": "2026-12-10-update-badge",
     "notes": {
       "lt": [
