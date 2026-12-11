@@ -1,0 +1,89 @@
+{
+ "latest": {
+  "code": 93,
+  "name": "2.0.93",
+  "apk": "https://strikkz.github.io/eteris/banga.apk?v=93"
+ },
+ "history": [
+  {
+   "id": "2026-12-11-wheel-announce",
+   "code": 93,
+   "name": "2.0.93",
+   "notes": {
+    "lt": [
+     "Stoties pavadinimas dabar pasakomas ir perjungus stotį vairo mygtukais."
+    ],
+    "en": [
+     "The station name is now also spoken when you switch stations with the steering-wheel buttons."
+    ],
+    "uk": [
+     "Назва станції тепер звучить і під час перемикання кнопками на кермі."
+    ],
+    "ru": [
+     "Название станции теперь произносится и при переключении кнопками на руле."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-update-badge",
+   "code": 91,
+   "name": "2.0.91",
+   "notes": {
+    "lt": [
+     "Naujos versijos ženklelis ant nustatymų mygtuko dabar geriau matomas."
+    ],
+    "en": [
+     "The new-version badge on the Settings button is now easier to see."
+    ],
+    "uk": [
+     "Значок нової версії на кнопці налаштувань тепер краще помітний."
+    ],
+    "ru": [
+     "Значок новой версии на кнопке настроек теперь лучше заметен."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-announce-songs",
+   "code": 88,
+   "name": "2.0.88",
+   "notes": {
+    "lt": [
+     "Perjungus stotį vairo mygtukais ar automobilio ekrane, balsu pasakomas jos pavadinimas (galima išjungti nustatymuose).",
+     "Daina dabar rodoma ir Europa Plus, Radio 3, LRT Opus bei LRT Klasika; Jazz FM rodoma eteryje esanti laida."
+    ],
+    "en": [
+     "When you switch stations from the steering wheel or the car screen, the station name is spoken (can be turned off in Settings).",
+     "Songs are now shown for Europa Plus, Radio 3, LRT Opus and LRT Klasika; Jazz FM shows the show on air."
+    ],
+    "uk": [
+     "Під час перемикання станції кнопками на кермі чи на екрані авто її назва звучить голосом (можна вимкнути в налаштуваннях).",
+     "Пісня тепер показується також для Europa Plus, Radio 3, LRT Opus і LRT Klasika; для Jazz FM — передача в ефірі."
+    ],
+    "ru": [
+     "При переключении станции кнопками на руле или на экране машины её название произносится голосом (можно выключить в настройках).",
+     "Песня теперь показывается и для Europa Plus, Radio 3, LRT Opus и LRT Klasika; для Jazz FM — передача в эфире."
+    ]
+   }
+  },
+  {
+   "id": "2026-11-21-updates",
+   "code": 81,
+   "name": "2.0.81",
+   "notes": {
+    "lt": [
+     "Programėlę dabar galima atnaujinti tiesiai iš nustatymų: čia matysite, kas naujo kiekvienoje versijoje."
+    ],
+    "en": [
+     "The app can now be updated right from Settings, where you can also see what is new in each version."
+    ],
+    "uk": [
+     "Тепер застосунок можна оновити прямо в налаштуваннях і там же побачити, що нового в кожній версії."
+    ],
+    "ru": [
+     "Теперь приложение можно обновить прямо в настройках и там же увидеть, что нового в каждой версии."
+    ]
+   }
+  }
+ ]
+}
