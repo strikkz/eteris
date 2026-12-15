@@ -17,7 +17,7 @@ def window(u):
         return f"{d/60:7.1f} min segs={t.count('#EXTINF')} {pdt} cors={cors!r}"
     except Exception as e: return "ERR "+str(e)[:80]
 C=[]
-for n in "dance_audio.stream laluna_audio.stream lietus_audio.stream ".split(): C.append("https://video.m-1.fm/m-1_audio/%s/playlist.m3u8"%n)
+for n in "dance_audio.stream laluna_audio.stream lietus_audio.stream m-1_audio.stream m-1plius_audio.stream ".split(): C.append("https://video.m-1.fm/m-1_audio/%s/playlist.m3u8"%n)
 C+=["https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8","https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8"]
 for s in ["opus","radijas","klasika"]:
     C.append(f"https://stream-live.lrt.lt/{s}/master.m3u8")
