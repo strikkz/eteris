@@ -5,26 +5,47 @@ https://video.m-1.fm/m-1_audio/laluna_audio.stream/playlist.m3u8
    live:     0.1 min segs=3  cors='*'
    ?DVR: ERR HTTP Error 404: Not Found
 https://video.m-1.fm/m-1_audio/lietus_audio.stream/playlist.m3u8
-   live:     0.0 min segs=0  cors='*'
+   live:     0.1 min segs=3  cors='*'
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/m-1_audio/m-1_audio.stream/playlist.m3u8
+   live:     0.1 min segs=3  cors='*'
+   ?DVR:   180.0 min segs=1075  cors='*'
+https://video.m-1.fm/m-1_audio/m-1plius_audio.stream/playlist.m3u8
+   live:     0.1 min segs=3  cors='*'
    ?DVR: ERR HTTP Error 404: Not Found
 https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8
    live:     0.1 min segs=3  cors='*'
    ?DVR:   180.2 min segs=1081  cors='*'
 https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8
    live:     0.1 min segs=3  cors='*'
-   ?DVR:   180.1 min segs=1076  cors='*'
-https://stream-live.lrt.lt/opus/master.m3u8
-   live:    60.0 min segs=900 PDT cors='*'
-   ?DVR:    60.0 min segs=900 PDT cors='*'
-   ?dvr=1:    60.0 min segs=900 PDT cors='*'
-https://stream-live.lrt.lt/radijas/master.m3u8
-   live:    60.0 min segs=900 PDT cors='*'
-   ?DVR:    60.0 min segs=900 PDT cors='*'
-   ?dvr=1:    60.0 min segs=900 PDT cors='*'
-https://stream-live.lrt.lt/klasika/master.m3u8
-   live:    60.0 min segs=900 PDT cors='*'
-   ?DVR:    60.0 min segs=900 PDT cors='*'
-   ?dvr=1:    60.0 min segs=900 PDT cors='*'
-https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8
-   live:     0.5 min segs=3  cors='*'
-   ?DVR:     0.5 min segs=3  cors='*'
+   ?DVR:   181.6 min segs=1085  cors='*'
+https://video.m-1.fm/dance/smil:dance.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/laluna/smil:laluna.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/m-1plius/smil:m-1plius.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/m1plius/smil:m1plius.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/plius/smil:plius.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/m-1dance/smil:m-1dance.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/laluna_lounge/smil:laluna_lounge.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/lietus_lab/smil:lietus_lab.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/m1_hitai/smil:m1_hitai.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
+https://video.m-1.fm/hitai/smil:hitai.smil/playlist.m3u8
+   live: ERR HTTP Error 404: Not Found
+   ?DVR: ERR HTTP Error 404: Not Found
