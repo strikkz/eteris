@@ -1,0 +1,3 @@
+lt.eteris.radio.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

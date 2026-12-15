@@ -1,0 +1,6 @@
+lt.eteris.radio.test.app-uiautomator-2.3.0-0 /home/runner/.gradle/caches/8.9/transforms/2a0b7fafb1bd6717fb29cb8daf1bbb73/transformed/uiautomator-2.3.0/res
+lt.eteris.radio.test.app-core-1.6.1-1 /home/runner/.gradle/caches/8.9/transforms/86cc99b357be0fc48dd10ef552d1aa19/transformed/core-1.6.1/res
+lt.eteris.radio.test.app-androidTest-2 /home/runner/work/eteris/eteris/app/build/generated/res/resValues/androidTest/debug
+lt.eteris.radio.test.app-mergeDebugAndroidTestResources-3 /home/runner/work/eteris/eteris/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+lt.eteris.radio.test.app-mergeDebugAndroidTestResources-4 /home/runner/work/eteris/eteris/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+lt.eteris.radio.test.app-debugAndroidTest-5 /home/runner/work/eteris/eteris/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

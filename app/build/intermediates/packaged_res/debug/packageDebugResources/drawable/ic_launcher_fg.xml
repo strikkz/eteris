@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BANGA wave mark (assets/banga-icon.svg), kept inside the adaptive-icon safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="512" android:viewportHeight="512">
+    <group android:scaleX="0.62" android:scaleY="0.62" android:pivotX="256" android:pivotY="256">
+        <path
+            android:pathData="M86,248c42,0 42,-75 84,-75s42,150 84,150 42,-150 84,-150 42,75 88,75"
+            android:strokeColor="#DFFF63"
+            android:strokeWidth="45"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

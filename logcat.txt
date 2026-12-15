@@ -1,0 +1,65 @@
+12-15 13:11:22.671  2420  2420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 13:11:22.703  2420  2420 I AndroidRuntime: Using default boot image
+12-15 13:11:22.703  2420  2420 I AndroidRuntime: Leaving lock profiling enabled
+12-15 13:11:23.156  2420  2420 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-15 13:11:31.499  2485  2728 I BangaTest: stations loaded: 84
+12-15 13:11:31.869  2485  2485 I ExoPlayerImpl: Init f3e8e41 [AndroidXMedia3/1.4.1] [emulator64_x86_64_arm64, sdk_gphone64_x86_64, Google, 31]
+12-15 13:11:37.237  2485  2728 I BangaTest: LRT Opus station: lrtopus
+12-15 13:11:37.237  2485  2728 I BangaTest: === m1
+12-15 13:11:38.395   523  1868 I ActivityManager: Background started FGS: Allowed [callingPackage: lt.eteris.radio; callingUid: 10145; uidState: FGS ; intent: Intent { act=androidx.media3.session.MediaSessionService cmp=lt.eteris.radio/.RadioService }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+12-15 13:11:39.089   797   856 D MediaResumeListener: Testing if we can connect to ComponentInfo{lt.eteris.radio/lt.eteris.radio.RadioService}
+12-15 13:11:42.695   797   856 E MediaBrowser: onConnectFailed for ComponentInfo{lt.eteris.radio/lt.eteris.radio.RadioService}
+12-15 13:11:42.744   797   856 D ResumeMediaBrowser: Connection failed for ComponentInfo{lt.eteris.radio/lt.eteris.radio.RadioService}
+12-15 13:11:42.750   797   856 E MediaResumeListener: Cannot resume with ComponentInfo{lt.eteris.radio/lt.eteris.radio.RadioService}
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal: Playback error
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$InvalidResponseCodeException: Response code: 404
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.datasource.DefaultHttpDataSource.open(DefaultHttpDataSource.java:397)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.datasource.DefaultDataSource.open(DefaultDataSource.java:275)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.ProgressiveMediaPeriod$ExtractingLoadable.load(ProgressiveMediaPeriod.java:1045)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-15 13:11:43.700  2485  2949 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-15 13:11:46.397  2485  2728 I BangaTest: PASS m1 plays live
+12-15 13:11:48.398  2485  2728 I BangaTest: m1 live: playing=true state=3 err=null ts.station=m1 window=180min behind=0s title=KANDIS, IGORIS KOFAS — MERGAITES NORI MYLET
+12-15 13:11:48.398  2485  2728 I BangaTest: PASS m1: rewinding offered
+12-15 13:11:48.398  2485  2728 I BangaTest: PASS m1: starts at live
+12-15 13:11:53.882  2485  2728 I BangaTest: m1 after -10 min (0s): playing=false state=2 err=null ts.station=m1 window=180min behind=600s title=M-1
+12-15 13:11:53.882  2485  2728 I BangaTest: PASS m1: plays 10 min behind live
+12-15 13:11:58.882  2485  2728 I BangaTest: m1 5 s later: playing=true state=3 err=null ts.station=m1 window=180min behind=597s title=M-1
+12-15 13:11:58.883  2485  2728 I BangaTest: PASS m1: keeps playing 10 min behind
+12-15 13:12:02.826  2485  2728 I BangaTest: m1 -15 s: before=596s after=609s playing=true state=3 err=null ts.station=m1 window=180min behind=609s title=M-1
+12-15 13:12:02.826  2485  2728 I BangaTest: PASS m1: −15 s moves back about 15 s
+12-15 13:12:19.496  5172  5188 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-15 13:12:21.375  5340  5354 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-15 13:12:24.886  2485  2728 I BangaTest: m1 after 20 s pause: playing=true state=3 err=null ts.station=m1 window=180min behind=627s title=M-1
+12-15 13:12:24.886  2485  2728 I BangaTest: PASS m1: pause keeps the place (behind grew to 627s)
+12-15 13:12:28.082  2485  2728 I BangaTest: m1 back to live: playing=true state=3 err=null ts.station=m1 window=180min behind=0s title=DEDES KALEDOS + RIMI 4 +DOVANOS -
+12-15 13:12:28.082  2485  2728 I BangaTest: PASS m1: back to live
+12-15 13:12:30.925  2485  2728 I BangaTest: === lrtopus
+12-15 13:12:33.562  2485  2728 I BangaTest: PASS lrtopus plays live
+12-15 13:12:35.712  2485  2728 I BangaTest: lrtopus live: playing=true state=3 err=null ts.station=lrtopus window=60min behind=0s title=kellyviewcontrol — STAR CROSSED
+12-15 13:12:35.875  2485  2728 I BangaTest: PASS lrtopus: rewinding offered
+12-15 13:12:35.956  2485  2728 I BangaTest: PASS lrtopus: starts at live
+12-15 13:12:41.646  2485  2728 I BangaTest: lrtopus after -10 min (0s): playing=true state=3 err=null ts.station=lrtopus window=60min behind=600s title=LRT Opus
+12-15 13:12:41.647  2485  2728 I BangaTest: PASS lrtopus: plays 10 min behind live
+12-15 13:12:46.795  2485  2728 I BangaTest: lrtopus 5 s later: playing=true state=3 err=null ts.station=lrtopus window=60min behind=603s title=LRT Opus
+12-15 13:12:46.795  2485  2728 I BangaTest: PASS lrtopus: keeps playing 10 min behind
+12-15 13:12:53.861  2485  2728 I BangaTest: lrtopus -15 s: before=602s after=623s playing=true state=3 err=null ts.station=lrtopus window=60min behind=623s title=LRT Opus
+12-15 13:12:53.865  2485  2728 I BangaTest: PASS lrtopus: −15 s moves back about 15 s
+12-15 13:13:15.999  2485  2728 I BangaTest: lrtopus after 20 s pause: playing=true state=3 err=null ts.station=lrtopus window=60min behind=641s title=LRT Opus
+12-15 13:13:15.999  2485  2728 I BangaTest: PASS lrtopus: pause keeps the place (behind grew to 641s)
+12-15 13:13:20.420  2485  2728 I BangaTest: lrtopus back to live: playing=true state=3 err=null ts.station=lrtopus window=60min behind=0s title=kellyviewcontrol — STAR CROSSED
+12-15 13:13:20.420  2485  2728 I BangaTest: PASS lrtopus: back to live
+12-15 13:13:29.289  2485  2728 I BangaTest: zip: playing=true state=3 err=null ts.station=null window=0min behind=0s title=ALESSO, NATE SMITH — I Like It
+12-15 13:13:29.289  2485  2728 I BangaTest: PASS zip: no rewinding offered
+12-15 13:13:29.298  2485  2728 I BangaTest: RESULT failures=0
+12-15 13:13:31.106  2420  2420 I AndroidRuntime: VM exiting with result code 0.
