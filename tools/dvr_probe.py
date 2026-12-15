@@ -18,10 +18,10 @@ def window(u):
     except Exception as e: return "ERR "+str(e)[:80]
 C=[]
 for n in "dance_audio.stream laluna_audio.stream lietus_audio.stream m-1_audio.stream m-1plius_audio.stream ".split(): C.append("https://video.m-1.fm/m-1_audio/%s/playlist.m3u8"%n)
-C+=["https://video.m-1.fm/m-1/smil:m-1.smil/playlist.m3u8","https://video.m-1.fm/lietus/smil:lietus.smil/playlist.m3u8"]
-for s in ["opus","radijas","klasika"]:
+C+=["https://video.m-1.fm/%s/smil:%s.smil/playlist.m3u8"%(n,n) for n in ["m-1","lietus","dance","laluna","m-1plius","m1plius","plius","m-1dance","laluna_lounge","lietus_lab","m1_hitai","hitai"]]
+for s in []:
     C.append(f"https://stream-live.lrt.lt/{s}/master.m3u8")
-C.append("https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8")
+
 with open("tools/np/dvr.txt","w") as f:
     for u in C:
         f.write(f"{u}\n   live: {window(u)}\n")
