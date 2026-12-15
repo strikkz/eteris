@@ -17,6 +17,7 @@ android {
         targetSdk = 34
         versionCode = buildNumber
         versionName = "2.0.$buildNumber"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     // A fixed signing key: every new build installs over the old one without deleting it.
@@ -77,6 +78,11 @@ dependencies {
     // Podcast covers
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    // Checks on an emulated phone (GitHub), not part of the app
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test.uiautomator:uiautomator:2.3.0")
 
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
