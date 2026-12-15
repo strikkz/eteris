@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-15-rewind",
+    "notes": {
+      "lt": [
+        "M-1 eterį galima atsukti iki 3 valandų atgal, LRT Radijo, LRT Klasikos ir LRT Opus – iki 1 valandos: laiko juosta, ±15 s ir „Grįžti į eterį“."
+      ],
+      "en": [
+        "M-1 can be rewound up to 3 hours, LRT Radijas, LRT Klasika and LRT Opus up to 1 hour: time bar, ±15 s and “Back to live”."
+      ],
+      "uk": [
+        "Ефір M-1 можна перемотати до 3 годин назад, LRT Radijas, LRT Klasika та LRT Opus — до 1 години: шкала часу, ±15 с і «Повернутися в ефір»."
+      ],
+      "ru": [
+        "Эфир M-1 можно отмотать до 3 часов назад, LRT Radijas, LRT Klasika и LRT Opus — до 1 часа: шкала времени, ±15 с и «Вернуться в эфир»."
+      ]
+    }
+  },
+  {
     "id": "2026-12-11-wheel-announce",
     "notes": {
       "lt": [
