@@ -54,7 +54,11 @@ class TimeshiftDeviceTest {
 
     @Test
     fun rewindLive() {
-        val stations = runBlocking { StationRepository.ensureLoaded(ctx) }
+        runBlocking { StationRepository.ensureLoaded(ctx) }
+        // The first answer may be the short built-in list; the full catalogue follows from the internet.
+        val end = SystemClock.elapsedRealtime() + 60_000
+        while (StationRepository.stations.size < 50 && SystemClock.elapsedRealtime() < end) Thread.sleep(1000)
+        val stations = StationRepository.stations
         log("stations loaded: ${stations.size}")
         val token = SessionToken(ctx, ComponentName(ctx, RadioService::class.java))
         val c = MediaController.Builder(ctx, token).setApplicationLooper(Looper.getMainLooper()).buildAsync().get()
@@ -76,7 +80,7 @@ class TimeshiftDeviceTest {
         check(main { Timeshift.stationId == null && Timeshift.windowMs == 0L }, "${zip.id}: no rewinding offered")
 
         main { c.pause() }
-        MediaController.releaseFuture(com.google.common.util.concurrent.Futures.immediateFuture(c))
+        main { c.release() }
         log("RESULT failures=$failures")
     }
 

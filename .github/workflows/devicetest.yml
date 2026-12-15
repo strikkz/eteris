@@ -28,6 +28,7 @@ jobs:
           api-level: 31
           arch: x86_64
           target: google_apis
+          profile: pixel_6
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim
           disable-animations: true
           script: |

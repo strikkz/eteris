@@ -219,7 +219,7 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
             PlayStatus.CONNECTING -> stringResource(R.string.connecting)
             PlayStatus.BUFFERING -> stringResource(R.string.buffering)
             PlayStatus.ERROR -> stringResource(if (app.online) R.string.stream_unavailable else R.string.offline)
-            else -> app.song ?: listOfNotNull(genre, stringResource(R.string.live)).joinToString(" · ")
+            else -> app.song ?: listOfNotNull(genre, if (rewound) null else stringResource(R.string.live)).joinToString(" · ")
         }
         Text(
             line,
@@ -230,7 +230,7 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
             modifier = Modifier.fillMaxWidth(),
         )
         if (Timeshift.stationId == st.id && Timeshift.windowMs > 0) {
-            Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(6.dp))
             TimeshiftBar()
         } else {
             Spacer(Modifier.height(20.dp))
@@ -243,6 +243,8 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
             horizontalArrangement = Arrangement.SpaceEvenly,
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            val canRewind = Timeshift.stationId == st.id && Timeshift.windowMs > 0
+            if (canRewind) IconButton48(R.drawable.ic_replay15, stringResource(R.string.skip_back), { Timeshift.listenBehind(Timeshift.behindMs + 15_000L) })
             IconButton48(R.drawable.ic_prev, stringResource(R.string.previous), app::previous, big = true)
             if (app.status == PlayStatus.ERROR) {
                 Pill(stringResource(R.string.retry), app::retry, accent = true)
@@ -250,6 +252,9 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
                 PlayButton(app.status, 80.dp, app::toggle)
             }
             IconButton48(R.drawable.ic_next, stringResource(R.string.next), app::next, big = true)
+            if (canRewind) IconButton48(R.drawable.ic_forward15, stringResource(R.string.skip_forward), {
+                Timeshift.listenBehind((Timeshift.behindMs - 15_000L).let { if (it < 20_000L) 0L else it })
+            })
         }
         Row(Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             Pill(stringResource(R.string.other_stations), onOtherStations, small = true)
@@ -261,7 +266,7 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
 
 /**
  * Rewinding live radio (stations whose server keeps the broadcast, see [Timeshift]):
- * the bar ends at "now" on the right; −15 / +15 seconds and back to live below.
+ * the bar ends at "now" on the right; "back to live" next to it; −15 / +15 seconds sit beside the play controls.
  */
 @Composable
 private fun TimeshiftBar() {
@@ -285,25 +290,16 @@ private fun TimeshiftBar() {
         ),
         modifier = Modifier.fillMaxWidth().height(32.dp),
     )
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().height(36.dp), verticalAlignment = Alignment.CenterVertically) {
         Text("−" + clock(window), style = Banga.supporting, color = Banga.textSecondary)
         Spacer(Modifier.weight(1f))
-        Text(
-            if (shown > 0) "−" + clock(shown) else stringResource(R.string.live),
-            style = Banga.supporting,
-            color = if (shown > 0) Banga.text else Banga.accent,
-        )
-    }
-    Row(
-        Modifier.fillMaxWidth().padding(top = 4.dp),
-        horizontalArrangement = Arrangement.SpaceEvenly,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        IconButton48(R.drawable.ic_replay15, stringResource(R.string.skip_back), { Timeshift.listenBehind(behind + 15_000L) })
-        Pill(stringResource(R.string.back_to_live), { Timeshift.listenBehind(0L) }, accent = behind > 0, small = true)
-        IconButton48(R.drawable.ic_forward15, stringResource(R.string.skip_forward), {
-            Timeshift.listenBehind((behind - 15_000L).let { if (it < 20_000L) 0L else it })
-        })
+        if (shown > 0) {
+            Text("−" + clock(shown), style = Banga.supporting, color = Banga.text)
+            Spacer(Modifier.size(10.dp))
+            Pill(stringResource(R.string.back_to_live), { Timeshift.listenBehind(0L) }, accent = true, small = true)
+        } else {
+            Text(stringResource(R.string.live), style = Banga.supporting, color = Banga.accent)
+        }
     }
 }
 
