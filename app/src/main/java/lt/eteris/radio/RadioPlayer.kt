@@ -14,7 +14,12 @@ import androidx.media3.common.util.UnstableApi
  * Podcast episodes are ordinary recordings: time bar, rewinding; "next/previous" jump 15 seconds forward / back.
  */
 @OptIn(UnstableApi::class)
-class RadioPlayer(player: Player, private val onStationStep: () -> Unit = {}) : ForwardingPlayer(player) {
+class RadioPlayer(
+    player: Player,
+    private val onStationStep: () -> Unit = {},
+    /** True while the listener is behind live on purpose (rewound): then a pause keeps the place. */
+    private val keepPlace: () -> Boolean = { false },
+) : ForwardingPlayer(player) {
 
     private var pausedAt = 0L
 
@@ -113,7 +118,7 @@ class RadioPlayer(player: Player, private val onStationStep: () -> Unit = {}) : 
     }
 
     private fun jumpToLiveIfPausedLong() {
-        if (episode) { pausedAt = 0; return }
+        if (episode || keepPlace()) { pausedAt = 0; return }
         if (pausedAt > 0 && SystemClock.elapsedRealtime() - pausedAt > 15_000 && mediaItemCount > 0) {
             seekToDefaultPosition()
         }

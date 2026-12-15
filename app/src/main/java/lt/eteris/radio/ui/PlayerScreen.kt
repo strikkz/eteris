@@ -40,6 +40,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import lt.eteris.radio.Timeshift
+import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.Slider
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -193,12 +196,18 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
                 .padding(horizontal = 12.dp, vertical = 8.dp),
         )
 
+        val rewound = Timeshift.stationId == st.id && Timeshift.behindMs > 0
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(7.dp).clip(CircleShape).background(if (app.status == PlayStatus.ERROR) Banga.error else Banga.accent))
+            val liveColor = when {
+                app.status == PlayStatus.ERROR -> Banga.error
+                rewound -> Color(0xFFC4D0C5)
+                else -> Banga.accent
+            }
+            Box(Modifier.size(7.dp).clip(CircleShape).background(liveColor))
             Text(
-                "  " + stringResource(R.string.live).uppercase(),
+                "  " + (if (rewound) stringResource(R.string.behind_live, clock(Timeshift.behindMs)) else stringResource(R.string.live)).uppercase(),
                 style = Banga.eyebrow,
-                color = if (app.status == PlayStatus.ERROR) Banga.error else Banga.accent,
+                color = liveColor,
                 modifier = Modifier.weight(1f),
             )
             HeartButton(st.id in app.favorites, { app.toggleFavorite(st.id) }, tint = Banga.text)
@@ -220,8 +229,13 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.fillMaxWidth(),
         )
-        Spacer(Modifier.height(20.dp))
-        LiveWave(playing = app.status == PlayStatus.PLAYING, modifier = Modifier.fillMaxWidth().height(22.dp))
+        if (Timeshift.stationId == st.id && Timeshift.windowMs > 0) {
+            Spacer(Modifier.height(10.dp))
+            TimeshiftBar()
+        } else {
+            Spacer(Modifier.height(20.dp))
+            LiveWave(playing = app.status == PlayStatus.PLAYING, modifier = Modifier.fillMaxWidth().height(22.dp))
+        }
 
         Spacer(Modifier.weight(1f))
         Row(
@@ -242,6 +256,54 @@ fun PlayerScreen(app: AppState, onClose: () -> Unit, onOtherStations: () -> Unit
             Spacer(Modifier.weight(1f))
             SleepTimerButton()
         }
+    }
+}
+
+/**
+ * Rewinding live radio (stations whose server keeps the broadcast, see [Timeshift]):
+ * the bar ends at "now" on the right; −15 / +15 seconds and back to live below.
+ */
+@Composable
+private fun TimeshiftBar() {
+    val window = Timeshift.windowMs.coerceAtLeast(1L)
+    val behind = Timeshift.behindMs
+    var dragging by remember { mutableStateOf<Float?>(null) }
+    val shown = dragging?.let { ((1f - it) * window).toLong() } ?: behind
+    Slider(
+        value = (1f - shown.toFloat() / window).coerceIn(0f, 1f),
+        onValueChange = { dragging = it },
+        onValueChangeFinished = {
+            dragging?.let { v ->
+                val b = ((1f - v) * window).toLong()
+                Timeshift.listenBehind(if (b < 20_000L) 0L else b)
+            }
+            dragging = null
+        },
+        colors = SliderDefaults.colors(
+            thumbColor = Banga.accent, activeTrackColor = Banga.accent,
+            inactiveTrackColor = Color.White.copy(alpha = 0.15f),
+        ),
+        modifier = Modifier.fillMaxWidth().height(32.dp),
+    )
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Text("−" + clock(window), style = Banga.supporting, color = Banga.textSecondary)
+        Spacer(Modifier.weight(1f))
+        Text(
+            if (shown > 0) "−" + clock(shown) else stringResource(R.string.live),
+            style = Banga.supporting,
+            color = if (shown > 0) Banga.text else Banga.accent,
+        )
+    }
+    Row(
+        Modifier.fillMaxWidth().padding(top = 4.dp),
+        horizontalArrangement = Arrangement.SpaceEvenly,
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        IconButton48(R.drawable.ic_replay15, stringResource(R.string.skip_back), { Timeshift.listenBehind(behind + 15_000L) })
+        Pill(stringResource(R.string.back_to_live), { Timeshift.listenBehind(0L) }, accent = behind > 0, small = true)
+        IconButton48(R.drawable.ic_forward15, stringResource(R.string.skip_forward), {
+            Timeshift.listenBehind((behind - 15_000L).let { if (it < 20_000L) 0L else it })
+        })
     }
 }
 

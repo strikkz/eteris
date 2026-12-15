@@ -125,4 +125,6 @@
     <string name="allow_install">Leiskite BANGA diegti programėles ir paspauskite „Atnaujinti“ dar kartą.</string>
     <string name="announce">Pasakyti stoties pavadinimą</string>
     <string name="announce_hint">Perjungus stotį vairo mygtukais ar automobilio ekrane, balsu pasakomas jos pavadinimas</string>
+    <string name="back_to_live">Grįžti į eterį</string>
+    <string name="behind_live">Įrašas · prieš %s</string>
 </resources>

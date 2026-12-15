@@ -124,4 +124,6 @@
     <string name="allow_install">Дозвольте BANGA встановлювати застосунки і натисніть «Оновити» ще раз.</string>
     <string name="announce">Оголошувати станцію</string>
     <string name="announce_hint">Під час перемикання кнопками на кермі чи на екрані авто назва станції звучить голосом</string>
+    <string name="back_to_live">Повернутися в ефір</string>
+    <string name="behind_live">Запис · %s тому</string>
 </resources>

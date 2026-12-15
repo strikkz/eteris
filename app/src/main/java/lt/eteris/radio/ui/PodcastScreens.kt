@@ -94,7 +94,7 @@ private fun dateText(ms: Long): String {
     return SimpleDateFormat(pattern, Locale.getDefault()).format(Date(ms))
 }
 
-private fun clock(ms: Long): String {
+internal fun clock(ms: Long): String {
     val s = (ms / 1000).coerceAtLeast(0)
     val h = s / 3600
     val m = (s % 3600) / 60

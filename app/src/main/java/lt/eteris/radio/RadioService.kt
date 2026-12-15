@@ -16,6 +16,8 @@ import androidx.media3.extractor.metadata.icy.IcyInfo
 import androidx.media3.extractor.metadata.id3.TextInformationFrame
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.MimeTypes
+import androidx.media3.common.Timeline
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultDataSource
 import androidx.media3.datasource.DefaultHttpDataSource
@@ -127,7 +129,7 @@ class RadioService : MediaLibraryService() {
             this, 0, Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
-        session = MediaLibrarySession.Builder(this, RadioPlayer(player, ::onStationStep), LibraryCallback())
+        session = MediaLibrarySession.Builder(this, RadioPlayer(player, ::onStationStep, keepPlace = { Timeshift.behindMs > 0 && Timeshift.stationId == player.currentMediaItem?.mediaId }), LibraryCallback())
             .setSessionActivity(openApp)
             .build()
         sessionCompatToken = session?.sessionCompatToken
@@ -135,6 +137,8 @@ class RadioService : MediaLibraryService() {
         StationRepository.addListener(repoListener)
         handler.postDelayed(ticker, TICK_MS)
         handler.postDelayed(progressTicker, 5_000L)
+        handler.post(timeshiftTicker)
+        Timeshift.jump = ::jumpBehind
         updateFavoriteButton()
         SleepTimer.onFire = ::fadeOutAndPause
     }
@@ -173,6 +177,8 @@ class RadioService : MediaLibraryService() {
     }
 
     override fun onDestroy() {
+        Timeshift.jump = null
+        Timeshift.stationId = null
         announcerInstance?.release()
         announcerInstance = null
         sessionCompatToken = null
@@ -216,6 +222,14 @@ class RadioService : MediaLibraryService() {
             }
         }
 
+        override fun onTimelineChanged(timeline: Timeline, reason: Int) {
+            if (pendingBehind >= 0 && liveWindow() != null) {
+                val ms = pendingBehind
+                pendingBehind = -1L
+                seekBehind(ms)
+            }
+        }
+
         override fun onPlaybackStateChanged(playbackState: Int) {
             if (playbackState == Player.STATE_READY) retries = 0
             if (playbackState == Player.STATE_ENDED) saveEpisodeProgress(ended = true)
@@ -225,6 +239,7 @@ class RadioService : MediaLibraryService() {
             if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED) {
                 attempts.clear()
                 retries = 0
+                pendingBehind = -1L
             }
             val id = mediaItem?.mediaId
             if (SystemClock.elapsedRealtime() < announceUntil && id != null && !PodcastRepository.isEpisode(id)) {
@@ -349,6 +364,8 @@ class RadioService : MediaLibraryService() {
     private fun setSong(st: Station, song: String) {
         val item = player.currentMediaItem ?: return
         if (item.mediaId != st.id) return
+        // Listening back in time: the station's "now playing" is not what is heard, so show only the station.
+        val song = if (Timeshift.stationId == st.id && Timeshift.behindMs > 60_000L) "" else song
         val newTitle = song.ifEmpty { st.name }
         if (newTitle == item.mediaMetadata.title?.toString()) return
         // Song playing: title = song, second line = station. No song: only the station name (shown once).
@@ -385,6 +402,85 @@ class RadioService : MediaLibraryService() {
         if (t.equals(st.name, ignoreCase = true) || StationRepository.norm(t) == st.id) return ""
         if (Regex("^(unknown|n/a|null|undefined)$", RegexOption.IGNORE_CASE).matches(t)) return ""
         return t.replace(Regex("\\s+-\\s+"), " — ")
+    }
+
+    // ---------- Rewinding live radio (see Timeshift) ----------
+
+    /** Wanted distance behind live, applied once the recording stream has loaded; -1 = none. */
+    private var pendingBehind = -1L
+
+    private fun playingUri(): String? = player.currentMediaItem?.localConfiguration?.uri?.toString()
+
+    /** The live window of what plays now, if the stream has one. */
+    private fun liveWindow(): Timeline.Window? {
+        val tl = player.currentTimeline
+        if (tl.isEmpty || player.currentMediaItemIndex >= tl.windowCount) return null
+        val w = tl.getWindow(player.currentMediaItemIndex, Timeline.Window())
+        return if (w.isLive() && w.durationMs != C.TIME_UNSET && w.durationMs > 0) w else null
+    }
+
+    private val timeshiftTicker = object : Runnable {
+        override fun run() {
+            updateTimeshift()
+            handler.postDelayed(this, 1000L)
+        }
+    }
+
+    private fun updateTimeshift() {
+        val st = StationRepository.byId(player.currentMediaItem?.mediaId)
+        val src = Timeshift.sourceFor(st, playingUri())
+        if (st == null || src == null) {
+            Timeshift.stationId = null
+            Timeshift.windowMs = 0L
+            Timeshift.behindMs = 0L
+            return
+        }
+        Timeshift.stationId = st.id
+        Timeshift.windowMs = src.windowMs
+        if (pendingBehind >= 0) { Timeshift.behindMs = pendingBehind; return }
+        if (playingUri() != src.uri) { Timeshift.behindMs = 0L; return }
+        val w = liveWindow() ?: return
+        val behind = (w.defaultPositionMs - player.currentPosition).coerceAtLeast(0L)
+        Timeshift.behindMs = if (behind < 5_000L) 0L else behind
+    }
+
+    /** Called by the player screen: listen [ms] behind live (0 = live). */
+    private fun jumpBehind(ms: Long) {
+        val st = StationRepository.byId(player.currentMediaItem?.mediaId) ?: return
+        val src = Timeshift.sourceFor(st, playingUri()) ?: return
+        val inRecording = playingUri() == src.uri
+        val index = player.currentMediaItemIndex
+        if (ms > 60_000L) setSong(st, "")
+        when {
+            // Back to live on M-1: the ordinary stream again (lighter, and it carries the song titles).
+            ms == 0L && src.separate -> {
+                pendingBehind = -1L
+                if (inRecording) {
+                    val title = player.currentMediaItem?.mediaMetadata
+                    var item = st.toMediaItem(attempts[st.id] ?: 0)
+                    if (title != null) item = item.buildUpon().setMediaMetadata(title).build()
+                    player.replaceMediaItem(index, item)
+                    if (player.playbackState == Player.STATE_IDLE) player.prepare()
+                }
+                player.play()
+            }
+            // First rewind on M-1: switch to its recording stream, then jump once it has loaded.
+            !inRecording -> {
+                val item = player.currentMediaItem ?: return
+                pendingBehind = ms
+                player.replaceMediaItem(index, item.buildUpon().setUri(src.uri).setMimeType(MimeTypes.APPLICATION_M3U8).build())
+                if (player.playbackState == Player.STATE_IDLE) player.prepare()
+                player.play()
+            }
+            else -> { seekBehind(ms); player.play() }
+        }
+        updateTimeshift()
+    }
+
+    private fun seekBehind(ms: Long) {
+        val w = liveWindow()
+        if (ms <= 0L || w == null) { player.seekToDefaultPosition(); return }
+        player.seekTo((w.defaultPositionMs - ms).coerceAtLeast(0L))
     }
 
     // ---------- Library: what Android Auto shows ----------
